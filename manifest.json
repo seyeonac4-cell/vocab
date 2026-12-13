@@ -1,0 +1,42 @@
+{
+  "id": "/vocab/",
+  "name": "윤진 영단어 암기·시험",
+  "short_name": "영단어",
+  "description": "단어장 사진을 올리면 암기 카드·한영/영한 시험지·받아쓰기 모의시험이 만들어지는 영단어 앱. 새 단어 세트는 자동으로 반영.",
+  "start_url": "/vocab/",
+  "scope": "/vocab/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#F4FEF9",
+  "theme_color": "#0FA968",
+  "lang": "ko",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./assets/vocab/vocab-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/vocab/vocab-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/vocab/vocab-icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
