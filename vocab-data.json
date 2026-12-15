@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "sets": [
     {
       "id": "2026-11-17",
@@ -2179,6 +2179,610 @@
           "pos": "phr.",
           "ko": "이루다, 구성하다; *지어내다",
           "forms": "make – made – made"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16",
+      "label": "12월 16일 · 24단어 + 문장 33",
+      "date": "2026-12-16",
+      "unit": "DAY 19",
+      "title": "DAY 19",
+      "source": "능률 VOCA · DAY 19 (p.118~123, 0433~0456) — 문장까지 시험 범위",
+      "words": [
+        {
+          "no": "0433",
+          "en": "none",
+          "ipa": "[nʌn]",
+          "pos": "pron.",
+          "ko": "아무(하나)도 … 없다",
+          "forms": null,
+          "ex": "None of us went to the party.",
+          "exKo": "우리 중 아무도 그 파티에 가지 않았다.",
+          "exs": [
+            {
+              "en": "None of us went to the party.",
+              "ko": "우리 중 아무도 그 파티에 가지 않았다.",
+              "hide": "None",
+              "tag": null
+            }
+          ],
+          "tip": "none of + 복수명사 → “아무도 … 않다”"
+        },
+        {
+          "no": "0434",
+          "en": "expression",
+          "ipa": "[ɪkspréʃən]",
+          "pos": "n.",
+          "ko": "1. (생각·감정 등의) 표현 2. 표정 3. 표현, 말",
+          "forms": null,
+          "ex": "This gift is an expression of thanks.",
+          "exKo": "이 선물은 감사의 표현이다.",
+          "exs": [
+            {
+              "en": "This gift is an expression of thanks.",
+              "ko": "이 선물은 감사의 표현이다.",
+              "hide": "expression",
+              "tag": null
+            },
+            {
+              "en": "Her expression became serious.",
+              "ko": "그녀의 표정이 심각해졌다.",
+              "hide": "expression",
+              "tag": null
+            },
+            {
+              "en": "Don't use that expression again.",
+              "ko": "다시는 그 표현을 쓰지 마라.",
+              "hide": "expression",
+              "tag": null
+            }
+          ],
+          "rel": "express 0677 동 (감정·의견 등을) 표현하다, 나타내다"
+        },
+        {
+          "no": "0435",
+          "en": "anytime",
+          "ipa": "[éniˌtaɪm]",
+          "pos": "adv.",
+          "ko": "언제든지",
+          "forms": null,
+          "ex": "You can call me anytime.",
+          "exKo": "너는 내게 언제든지 전화해도 된다.",
+          "exs": [
+            {
+              "en": "You can call me anytime.",
+              "ko": "너는 내게 언제든지 전화해도 된다.",
+              "hide": "anytime",
+              "tag": null
+            }
+          ],
+          "rel": "anywhere 0409 부 어디든지",
+          "tip": "any time(두 낱말)은 “어떤 때”, anytime(한 낱말)은 “언제든지”"
+        },
+        {
+          "no": "0436",
+          "en": "shot",
+          "ipa": "[ʃɑt]",
+          "pos": "n.",
+          "ko": "1. (총기의) 발사 2. (농구 등에서) 슛",
+          "forms": null,
+          "ex": "The police took a shot at the car.",
+          "exKo": "경찰은 그 차를 향해 총을 한 발 쏘았다.",
+          "exs": [
+            {
+              "en": "The police took a shot at the car.",
+              "ko": "경찰은 그 차를 향해 총을 한 발 쏘았다.",
+              "hide": "shot",
+              "tag": null
+            },
+            {
+              "en": "That was a good shot!",
+              "ko": "멋진 슛이었어!",
+              "hide": "shot",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "take a shot at ~",
+              "ko": "~을 향해 총을 쏘다"
+            }
+          ],
+          "rel": "shoot 0529 동 (총 등을) 쏘다; (농구 등에서) 슛하다"
+        },
+        {
+          "no": "0437",
+          "en": "death",
+          "ipa": "[deθ]",
+          "pos": "n.",
+          "ko": "죽음",
+          "forms": null,
+          "ex": "She felt really sad about his death.",
+          "exKo": "그녀는 그의 죽음을 정말로 슬퍼했다.",
+          "exs": [
+            {
+              "en": "She felt really sad about his death.",
+              "ko": "그녀는 그의 죽음을 정말로 슬퍼했다.",
+              "hide": "death",
+              "tag": null
+            }
+          ],
+          "rel": "dead 형 죽은",
+          "tip": "반의어 birth 0543 (태어남, 출생)"
+        },
+        {
+          "no": "0438",
+          "en": "ceiling",
+          "ipa": "[síːlɪŋ]",
+          "pos": "n.",
+          "ko": "천장",
+          "forms": null,
+          "ex": "This room has a high ceiling.",
+          "exKo": "이 방은 천장이 높다.",
+          "exs": [
+            {
+              "en": "This room has a high ceiling.",
+              "ko": "이 방은 천장이 높다.",
+              "hide": "ceiling",
+              "tag": null
+            }
+          ],
+          "tip": "발음 [síːlɪŋ] — ceiling 의 ei 는 [iː] 소리"
+        },
+        {
+          "no": "0439",
+          "en": "hug",
+          "ipa": "[hʌg]",
+          "pos": "v./n.",
+          "ko": "1. 껴안다, 포옹하다 2. 껴안기, 포옹",
+          "forms": "hug – hugged – hugged",
+          "ex": "My grandmother hugged me.",
+          "exKo": "할머니는 나를 껴안았다.",
+          "exs": [
+            {
+              "en": "My grandmother hugged me.",
+              "ko": "할머니는 나를 껴안았다.",
+              "hide": "hugged",
+              "tag": null
+            },
+            {
+              "en": "I gave him a warm hug.",
+              "ko": "나는 그를 따뜻하게 안아 주었다.",
+              "hide": "hug",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "give someone a hug",
+              "ko": "~을 껴안다, 포옹하다"
+            }
+          ]
+        },
+        {
+          "no": "0440",
+          "en": "vision",
+          "ipa": "[víʒən]",
+          "pos": "n.",
+          "ko": "1. 시력 2. 전망, 비전",
+          "forms": null,
+          "ex": "She has good vision.",
+          "exKo": "그녀는 시력이 좋다.",
+          "exs": [
+            {
+              "en": "She has good vision.",
+              "ko": "그녀는 시력이 좋다.",
+              "hide": "vision",
+              "tag": null
+            },
+            {
+              "en": "The company needs a clear vision for the future.",
+              "ko": "그 회사는 미래에 대한 명확한 비전이 필요하다.",
+              "hide": "vision",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "a clear vision for the future",
+              "ko": "미래에 대한 명확한 비전"
+            }
+          ]
+        },
+        {
+          "no": "0441",
+          "en": "social",
+          "ipa": "[sóuʃəl]",
+          "pos": "adj.",
+          "ko": "1. 사회의, 사회적인 2. 사교의",
+          "forms": null,
+          "ex": "What kinds of social problems are there in Korea?",
+          "exKo": "한국에는 어떤 종류의 사회 문제들이 있습니까?",
+          "exs": [
+            {
+              "en": "What kinds of social problems are there in Korea?",
+              "ko": "한국에는 어떤 종류의 사회 문제들이 있습니까?",
+              "hide": "social",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "social activities",
+              "ko": "사교 활동"
+            },
+            {
+              "en": "social problems",
+              "ko": "사회 문제"
+            }
+          ],
+          "rel": "society 0386 명 사회",
+          "tip": "SNS는 한국에서 주로 쓰는 말 — 영어로는 보통 social media 라고 해요."
+        },
+        {
+          "no": "0442",
+          "en": "century",
+          "ipa": "[sénʧəri]",
+          "pos": "n.",
+          "ko": "1. 세기 2. 1세기, 100년",
+          "forms": null,
+          "ex": "The picture was painted in the 14th century.",
+          "exKo": "그 그림은 14세기에 그려졌다.",
+          "exs": [
+            {
+              "en": "The picture was painted in the 14th century.",
+              "ko": "그 그림은 14세기에 그려졌다.",
+              "hide": "century",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "three centuries later",
+              "ko": "3세기 후"
+            },
+            {
+              "en": "in the 21st century",
+              "ko": "21세기에"
+            }
+          ]
+        },
+        {
+          "no": "0443",
+          "en": "beard",
+          "ipa": "[bɪərd]",
+          "pos": "n.",
+          "ko": "턱수염",
+          "forms": null,
+          "ex": "My father has a long beard.",
+          "exKo": "우리 아빠는 긴 턱수염이 있다.",
+          "exs": [
+            {
+              "en": "My father has a long beard.",
+              "ko": "우리 아빠는 긴 턱수염이 있다.",
+              "hide": "beard",
+              "tag": null
+            }
+          ],
+          "tip": "beard 는 턱수염, mustache 는 콧수염"
+        },
+        {
+          "no": "0444",
+          "en": "surround",
+          "ipa": "[səráund]",
+          "pos": "v.",
+          "ko": "둘러싸다, 에워싸다",
+          "forms": "surround – surrounded – surrounded",
+          "ex": "The mountains surround the town.",
+          "exKo": "산들이 그 마을을 둘러싸고 있다.",
+          "exs": [
+            {
+              "en": "The mountains surround the town.",
+              "ko": "산들이 그 마을을 둘러싸고 있다.",
+              "hide": "surround",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "be surrounded by",
+              "ko": "…로 둘러싸여 있다"
+            }
+          ]
+        },
+        {
+          "no": "0445",
+          "en": "backward",
+          "ipa": "[bǽkwərd]",
+          "pos": "adv.",
+          "ko": "1. 뒤로, 뒤쪽으로 2. (순서상) 거꾸로, 반대로",
+          "forms": null,
+          "ex": "Slowly stretch your body backward.",
+          "exKo": "천천히 너의 몸을 뒤쪽으로 늘려라.",
+          "exs": [
+            {
+              "en": "Slowly stretch your body backward.",
+              "ko": "천천히 너의 몸을 뒤쪽으로 늘려라.",
+              "hide": "backward",
+              "tag": "교과서"
+            },
+            {
+              "en": "Let's count backward from ten.",
+              "ko": "10부터 거꾸로 세자.",
+              "hide": "backward",
+              "tag": null
+            }
+          ],
+          "tip": "반의어 forward 0524 (앞으로)"
+        },
+        {
+          "no": "0446",
+          "en": "dynasty",
+          "ipa": "[dánəsti]",
+          "pos": "n.",
+          "ko": "왕조, 시대",
+          "forms": null,
+          "ex": "She was a doctor during the Joseon Dynasty.",
+          "exKo": "그녀는 조선 시대의 의사였다.",
+          "exs": [
+            {
+              "en": "She was a doctor during the Joseon Dynasty.",
+              "ko": "그녀는 조선 시대의 의사였다.",
+              "hide": "Dynasty",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "the Joseon Dynasty",
+              "ko": "조선 왕조"
+            }
+          ]
+        },
+        {
+          "no": "0447",
+          "en": "follow",
+          "ipa": "[fɑ́lou]",
+          "pos": "v.",
+          "ko": "1. 따라가다, 따라오다 2. (순서상) 뒤를 잇다 3. (규칙 등을) 따르다",
+          "forms": "follow – followed – followed",
+          "ex": "The boy followed his mom.",
+          "exKo": "그 소년은 엄마를 따라갔다.",
+          "exs": [
+            {
+              "en": "The boy followed his mom.",
+              "ko": "그 소년은 엄마를 따라갔다.",
+              "hide": "followed",
+              "tag": null
+            },
+            {
+              "en": "The steak followed the soup.",
+              "ko": "스테이크가 수프 뒤에 이어 나왔다.",
+              "hide": "followed",
+              "tag": null
+            },
+            {
+              "en": "You should follow the rules.",
+              "ko": "너는 규칙을 따라야 한다.",
+              "hide": "follow",
+              "tag": "교과서"
+            }
+          ],
+          "phr": [
+            {
+              "en": "follow the rules",
+              "ko": "규칙을 따르다"
+            }
+          ]
+        },
+        {
+          "no": "0448",
+          "en": "effort",
+          "ipa": "[éfərt]",
+          "pos": "n.",
+          "ko": "노력, 수고",
+          "forms": null,
+          "ex": "The work took a lot of time and effort.",
+          "exKo": "그 일에는 많은 시간과 노력이 들었다.",
+          "exs": [
+            {
+              "en": "The work took a lot of time and effort.",
+              "ko": "그 일에는 많은 시간과 노력이 들었다.",
+              "hide": "effort",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "make an effort",
+              "ko": "노력하다"
+            },
+            {
+              "en": "take a lot of time and effort",
+              "ko": "많은 시간과 노력이 들다"
+            }
+          ]
+        },
+        {
+          "no": "0449",
+          "en": "impress",
+          "ipa": "[imprés]",
+          "pos": "v.",
+          "ko": "감동을 주다, (강한) 인상을 주다",
+          "forms": "impress – impressed – impressed",
+          "ex": "The man impressed people with his story.",
+          "exKo": "그 남자는 자신의 이야기로 사람들에게 깊은 감동을 주었다.",
+          "exs": [
+            {
+              "en": "The man impressed people with his story.",
+              "ko": "그 남자는 자신의 이야기로 사람들에게 깊은 감동을 주었다.",
+              "hide": "impressed",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "impress people with ~",
+              "ko": "~로 사람들에게 감동을 주다"
+            }
+          ],
+          "rel": "impression 0517 명 인상, 감상"
+        },
+        {
+          "no": "0450",
+          "en": "fair",
+          "ipa": "[fɛər]",
+          "pos": "adj.",
+          "ko": "1. 타당한, 합당한 2. 공정한, 공평한",
+          "forms": null,
+          "ex": "That's a fair price for the ticket.",
+          "exKo": "그건 그 표에 합당한 가격이다.",
+          "exs": [
+            {
+              "en": "That's a fair price for the ticket.",
+              "ko": "그건 그 표에 합당한 가격이다.",
+              "hide": "fair",
+              "tag": null
+            },
+            {
+              "en": "Please give me a fair chance.",
+              "ko": "저에게도 공정한 기회를 주세요.",
+              "hide": "fair",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "a fair price",
+              "ko": "합당한 가격"
+            },
+            {
+              "en": "a fair chance",
+              "ko": "공정한 기회"
+            }
+          ],
+          "tip": "반의어 unfair 0472 (불공정한)"
+        },
+        {
+          "no": "0451",
+          "en": "recycle",
+          "ipa": "[riːsáikəl]",
+          "pos": "v.",
+          "ko": "(폐품을) 재활용하다, 재생하여 이용하다",
+          "forms": "recycle – recycled – recycled",
+          "ex": "Not all wrapping paper is easily recycled.",
+          "exKo": "모든 포장지가 쉽게 재활용되는 것은 아니다.",
+          "exs": [
+            {
+              "en": "Not all wrapping paper is easily recycled.",
+              "ko": "모든 포장지가 쉽게 재활용되는 것은 아니다.",
+              "hide": "recycled",
+              "tag": "미국교과서"
+            }
+          ],
+          "tip": "3R = reduce(줄이기) · reuse(다시 쓰기) · recycle(재활용하기)"
+        },
+        {
+          "no": "0452",
+          "en": "suddenly",
+          "ipa": "[sʌ́dənli]",
+          "pos": "adv.",
+          "ko": "갑자기, 별안간",
+          "forms": null,
+          "ex": "A man suddenly fell in front of us.",
+          "exKo": "한 남자가 갑자기 우리 앞에 쓰러졌다.",
+          "exs": [
+            {
+              "en": "A man suddenly fell in front of us.",
+              "ko": "한 남자가 갑자기 우리 앞에 쓰러졌다.",
+              "hide": "suddenly",
+              "tag": "교과서"
+            }
+          ],
+          "rel": "sudden 0426 형 갑작스러운 (반의어 gradually 0585 서서히)"
+        },
+        {
+          "no": "0453",
+          "en": "imagine",
+          "ipa": "[imǽdʒin]",
+          "pos": "v.",
+          "ko": "상상하다",
+          "forms": "imagine – imagined – imagined",
+          "ex": "Imagine that you can fly.",
+          "exKo": "네가 날 수 있다고 상상해 봐.",
+          "exs": [
+            {
+              "en": "Imagine that you can fly.",
+              "ko": "네가 날 수 있다고 상상해 봐.",
+              "hide": "Imagine",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "imagine that + 문장",
+              "ko": "…라고 상상하다"
+            }
+          ],
+          "rel": "imagination 명 상상(력)"
+        },
+        {
+          "no": "0454",
+          "en": "watch out (for)",
+          "ipa": null,
+          "pos": "phr.",
+          "ko": "(~을) 주의하다, 조심하다",
+          "forms": "watch out – watched out – watched out",
+          "ex": "Watch out for ice on the road.",
+          "exKo": "도로 위의 얼음을 조심해라.",
+          "exs": [
+            {
+              "en": "Watch out for ice on the road.",
+              "ko": "도로 위의 얼음을 조심해라.",
+              "hide": "Watch out for",
+              "tag": null
+            }
+          ],
+          "tip": "watch out for + 명사 = “~을 조심해라”"
+        },
+        {
+          "no": "0455",
+          "en": "not ... at all",
+          "ipa": null,
+          "pos": "phr.",
+          "ko": "전혀 … 아니다",
+          "forms": null,
+          "ex": "I do not know her at all.",
+          "exKo": "나는 그녀를 전혀 모른다.",
+          "exs": [
+            {
+              "en": "I do not know her at all.",
+              "ko": "나는 그녀를 전혀 모른다.",
+              "hide": "at all",
+              "tag": null
+            }
+          ],
+          "tip": "not + 동사 … at all → “전혀 … 않다”"
+        },
+        {
+          "no": "0456",
+          "en": "on time",
+          "ipa": null,
+          "pos": "phr.",
+          "ko": "제시간에, 시간을 어기지 않고",
+          "forms": null,
+          "ex": "Make sure everything is finished on time.",
+          "exKo": "반드시 모든 것이 제시간에 마무리되도록 해라.",
+          "exs": [
+            {
+              "en": "Make sure everything is finished on time.",
+              "ko": "반드시 모든 것이 제시간에 마무리되도록 해라.",
+              "hide": "on time",
+              "tag": "교과서"
+            }
+          ],
+          "tip": "in time 은 “(겨우) 시간 안에”, on time 은 “제시간에”"
         }
       ]
     }

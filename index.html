@@ -77,9 +77,10 @@ body{
 .badge-inbox.on{display:inline-flex}
 
 /* ---------- 탭 ---------- */
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:10px 10px 4px;background:var(--mint-l);position:sticky;top:0;z-index:9}
-.tabs button{font-family:inherit;font-size:11.5px;font-weight:900;letter-spacing:-.04em;color:var(--ink2);
-  background:#fff;border:2px solid var(--line);border-radius:14px;padding:9px 1px;cursor:pointer;white-space:nowrap;
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:9px 8px 4px;background:var(--mint-l);position:sticky;top:0;z-index:9}
+.tabs button{font-family:inherit;font-size:10.5px;font-weight:900;letter-spacing:-.05em;color:var(--ink2);
+  background:#fff;border:2px solid var(--line);border-radius:13px;padding:8px 0;cursor:pointer;white-space:normal;
+  line-height:1.16;word-break:keep-all;
   box-shadow:var(--shadow-s);transition:transform .1s,background .15s,color .15s,border-color .15s}
 .tabs button.on{background:linear-gradient(180deg,#16D194,var(--em));color:#fff;border-color:var(--em-d);box-shadow:0 3px 0 rgba(10,127,79,.35)}
 .tabs button:active{transform:translateY(2px);box-shadow:none}
@@ -224,6 +225,41 @@ body{
 .q-feedback.no{color:var(--coral-d)}
 .q-feedback small{display:block;font-size:12px;font-weight:700;color:var(--ink2);margin-top:3px}
 .q-feedback .hlword{background:linear-gradient(transparent 16%,var(--hl2) 16%,var(--hl2) 84%,transparent 84%);padding:0 3px;border-radius:3px}
+
+/* ---------- 📝 예문 문장 암기 ---------- */
+.s-card{cursor:pointer;gap:9px}
+.s-ko{font-size:clamp(17px,5.1vw,22px);font-weight:900;line-height:1.45;color:#0D2F23;word-break:keep-all}
+.s-word-hint{font-size:12px;font-weight:800;color:var(--muted);display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center}
+.s-word-hint b{font-family:"Nunito",sans-serif;font-size:15px;color:var(--em-d)}
+.s-word-hint .pos{background:var(--mint2);border-radius:100px;padding:1px 8px;font-size:10.5px;color:#0A7F4F;font-weight:900}
+.s-word-hint:empty{display:none}
+.s-en{font-family:"Nunito",sans-serif;font-size:clamp(17px,5.1vw,23px);font-weight:900;line-height:1.4;color:#0A5C3E;
+  background:var(--mint-l);border:1.5px solid #C7EBDB;border-radius:15px;padding:11px 12px;word-break:break-word;text-align:center}
+.s-blank{font-family:"Nunito",sans-serif;font-size:clamp(17px,5.1vw,23px);font-weight:800;line-height:1.55;color:#0D2F23;text-align:center;word-break:break-word}
+.s-blank b.blank{color:var(--coral-d);letter-spacing:.06em}
+.s-tag{font-size:10.5px;font-weight:900;color:#0A7F4F;background:var(--mint2);border-radius:100px;padding:2px 9px}
+.s-tip{font-size:11.5px;font-weight:700;color:var(--muted);line-height:1.5;word-break:keep-all}
+.s-tip:empty{display:none}
+#sFlip{margin-top:10px}
+.s-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;justify-content:center}
+.s-chip{font-family:"Nunito",sans-serif;font-size:15px;font-weight:800;color:var(--ink);background:#fff;
+  border:2px solid var(--line);border-radius:12px;padding:8px 11px;cursor:pointer;box-shadow:var(--shadow-s);line-height:1.2}
+.s-chip:active{transform:translateY(2px);box-shadow:none}
+.s-chip.used{opacity:.28;pointer-events:none}
+.s-built{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;min-height:52px;padding:9px;
+  border:2.5px dashed #A7DFC6;border-radius:16px;background:#F7FEFB;align-content:flex-start}
+.s-built:empty::after{content:"낱말을 차례대로 눌러 보세요";font-size:11.5px;font-weight:700;color:#AFC9BE;align-self:center;margin:0 auto}
+.s-bt{font-family:"Nunito",sans-serif;font-size:15px;font-weight:800;color:#075B39;background:var(--mint2);
+  border:1.5px solid #A7DFC6;border-radius:10px;padding:6px 9px;cursor:pointer}
+.s-bt:active{background:#D3F2E4}
+.s-nav{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-top:12px}
+.s-nav.two{grid-template-columns:1fr 1fr}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.s-mark{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+#sInput{width:100%;font-family:"Nunito",sans-serif;font-size:20px;font-weight:800;text-align:center;color:#0D2F23;
+  border:2.5px solid #A7DFC6;border-radius:15px;padding:11px 12px;background:#F7FEFB;outline:none}
+#sInput:focus{border-color:var(--em);background:#fff}
+#sInput::placeholder{font-family:"Noto Sans KR",sans-serif;font-size:13px;color:#B6CDC3;font-weight:700}
 
 /* ---------- 🎧 받아쓰기 모의시험 ---------- */
 .d-card{background:#fff;border:2.5px solid var(--line);border-radius:22px;padding:15px 13px;box-shadow:var(--shadow-s);margin-bottom:12px}
@@ -498,6 +534,7 @@ body.nb{background:#E6E2D6;background-image:none}
 
   <nav class="tabs" role="tablist">
     <button type="button" data-tab="card" class="on" role="tab">🃏 암기 카드</button>
+    <button type="button" data-tab="sentence" role="tab">📝 문장 암기</button>
     <button type="button" data-tab="quiz" role="tab">✏️ 시험 보기</button>
     <button type="button" data-tab="print" role="tab">🖨️ 인쇄·사진</button>
     <button type="button" data-tab="dictation" role="tab">🎧 받아쓰기</button>
@@ -586,6 +623,9 @@ body.nb{background:#E6E2D6;background-image:none}
           </button>
           <button type="button" class="mode" data-mode="spell">
             <span class="m-ic">✍️</span><b>한국어 → 영어</b><small>직접 철자 쓰기 · 주관식</small>
+          </button>
+          <button type="button" class="mode jump" id="modeJumpSent">
+            <span class="m-ic">📝</span><b>문장까지 외우기</b><small>예문 카드·순서·받아쓰기 →</small>
           </button>
           <button type="button" class="mode jump" id="modeJumpDict">
             <span class="m-ic">🎧</span><b>받아쓰기 모의시험</b><small>선생님이 불러 주고 종이에 쓰기 →</small>
@@ -728,6 +768,97 @@ body.nb{background:#E6E2D6;background-image:none}
           <button type="button" class="btn big" id="dRetryAll">같은 설정으로 처음부터</button>
           <button type="button" class="btn ghost big" id="dBackSetup">⚙️ 설정 바꾸기</button>
           <button type="button" class="btn ghost big" id="dToCards">🃏 암기 카드 화면 열기</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑤ 📝 예문 문장 암기 -->
+    <section class="pane" id="pane-sentence" hidden>
+      <div id="sentSetup">
+        <h2 class="sec-t">📝 예문 문장 암기 <small id="sSetName">—</small></h2>
+        <p class="small">시험에 <b>문장까지</b> 나오는 단어장이에요. 문장을 <b>카드로 먼저 보고 → 낱말 순서로 맞추고 → 빈칸·통째로 쓰기</b>로 확인해요.</p>
+        <h2 class="sec-t">1. 어떻게 연습할까?</h2>
+        <div class="modes" id="sModeList">
+          <button type="button" class="mode on" data-smode="card">
+            <span class="m-ic">🃏</span><b>문장 카드</b><small>한국어 → 영어 문장 · 넘겨 보기</small>
+          </button>
+          <button type="button" class="mode" data-smode="order">
+            <span class="m-ic">🧩</span><b>순서 맞추기</b><small>흩어진 낱말을 차례대로 · 통암기</small>
+          </button>
+          <button type="button" class="mode" data-smode="blank">
+            <span class="m-ic">✍️</span><b>빈칸 채우기</b><small>예문 속 그 단어 직접 쓰기</small>
+          </button>
+          <button type="button" class="mode" data-smode="whole">
+            <span class="m-ic">📝</span><b>통째로 쓰기</b><small>한국어만 보고 영어 문장 전체</small>
+          </button>
+        </div>
+
+        <h2 class="sec-t">2. 이 문장들로</h2>
+        <div class="scopes" id="sScopeList">
+          <button type="button" class="scope on" data-sscope="all">전체 <b id="sScAll">0</b></button>
+          <button type="button" class="scope" data-sscope="hl">🖍️ 형광펜 <b id="sScHl">0</b></button>
+          <button type="button" class="scope" data-sscope="unsure">헷갈린 <b id="sScUnsure">0</b></button>
+        </div>
+
+        <button type="button" class="btn primary big" id="sStart">문장 연습 시작 🚀</button>
+        <p class="tip" id="sLast"></p>
+      </div>
+
+      <div id="sentPlay" hidden>
+        <div class="q-top">
+          <span class="q-mode" id="sModeLabel">문장 카드</span>
+          <span class="q-num"><b id="sIdx">1</b> / <span id="sTotal">0</span></span>
+          <button type="button" class="quit" id="sQuit">그만두기</button>
+        </div>
+        <div class="q-bar"><i id="sBar"></i></div>
+
+        <div class="q-card s-card" id="sCard" tabindex="0" role="button" aria-label="카드를 눌러 영어 문장 보기">
+          <div class="s-tag" id="sTag" hidden></div>
+          <div class="s-ko" id="sKo">—</div>
+          <div class="s-word-hint" id="sWordHint"></div>
+          <div class="s-blank" id="sBlank" hidden>—</div>
+          <div class="s-en" id="sEn" hidden>—</div>
+          <div class="s-tip" id="sTip" hidden></div>
+        </div>
+
+        <button type="button" class="btn primary big" id="sFlip">영어 문장 보기 👆</button>
+
+        <div class="s-chips" id="sChips" hidden></div>
+        <div class="s-built" id="sBuilt" hidden></div>
+
+        <div class="q-input-wrap" id="sInputWrap" hidden>
+          <input id="sInput" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="영어로 써 보세요">
+        </div>
+        <button type="button" class="btn primary big" id="sSubmit" hidden>확인</button>
+        <div class="q-feedback" id="sFeedback"></div>
+
+        <div class="s-nav" id="sNav" hidden>
+          <button type="button" class="btn ghost" id="sPrev">← 이전</button>
+          <button type="button" class="btn" id="sSay">🔊 듣기</button>
+          <button type="button" class="btn ghost" id="sNext">다음 →</button>
+        </div>
+        <div class="s-mark" id="sMark" hidden>
+          <button type="button" class="btn good" id="sKnown">외웠어요 ✅</button>
+          <button type="button" class="btn bad" id="sUnsure">헷갈려요 🙈</button>
+        </div>
+      </div>
+
+      <div id="sentResult" hidden>
+        <div class="res-card">
+          <div class="res-emoji" id="srEmoji">🎉</div>
+          <div class="res-score"><b id="srScore">0</b> / <span id="srTotal">0</span></div>
+          <div class="res-pct" id="srPct">0점</div>
+          <div class="res-msg" id="srMsg"></div>
+        </div>
+        <div class="wrongbox" id="srBox" style="display:none">
+          <h3>다시 볼 문장 <span id="srWrongN">0</span></h3>
+          <div id="srWrongList"></div>
+        </div>
+        <div class="res-btns">
+          <button type="button" class="btn primary big" id="srAgainWrong">틀린 문장만 다시 🔁</button>
+          <button type="button" class="btn big" id="srAgainAll">같은 모드로 처음부터</button>
+          <button type="button" class="btn ghost big" id="srBackSetup">⚙️ 모드 바꾸기</button>
+          <button type="button" class="btn ghost big" id="srToQuiz">✏️ 단어 시험 보러 가기</button>
         </div>
       </div>
     </section>
@@ -1020,6 +1151,7 @@ body.nb{background:#E6E2D6;background-image:none}
     renderNote();
     resetQuizSetup();
     dReset();
+    sReset();
     pullProgress();
   }
 
@@ -1065,6 +1197,7 @@ body.nb{background:#E6E2D6;background-image:none}
     if (h === 0 && curScope === 'hl') setScope('all');
     $('#fcTotal').textContent = n;
     $('#fcBar').style.width = (n ? Math.round(k / n * 100) : 0) + '%';
+    sRefreshCounts();
     var hs = $('#headSub');
     if (hs) {
       hs.innerHTML = '<b>' + n + '단어</b> · 외운 단어 <b>' + k + '개</b>' +
@@ -1202,10 +1335,11 @@ body.nb{background:#E6E2D6;background-image:none}
     var adv = isAdv(SET);
     $('#pane-card').hidden = (t !== 'card') || adv;
     $('#pane-note').hidden = !(t === 'card' && adv);
-    ['quiz', 'print', 'dictation'].forEach(function (k) { $('#pane-' + k).hidden = (t !== k); });
+    ['quiz', 'print', 'dictation', 'sentence'].forEach(function (k) { $('#pane-' + k).hidden = (t !== k); });
     if (t === 'card') {
       if (adv) renderNote(); else renderCard(true);
     } else if (t === 'dictation') dSyncSetup();
+    else if (t === 'sentence') { sSyncSetup(); }
     else dPauseDict('tab');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -1452,6 +1586,9 @@ body.nb{background:#E6E2D6;background-image:none}
   });
   $('#modeJumpDict').addEventListener('click', function () {
     document.querySelector('.tabs button[data-tab="dictation"]').click();
+  });
+  $('#modeJumpSent').addEventListener('click', function () {
+    document.querySelector('.tabs button[data-tab="sentence"]').click();
   });
   document.querySelectorAll('.scope').forEach(function (b) {
     b.addEventListener('click', function () { if (!b.disabled) setScope(b.dataset.scope); });
@@ -2362,6 +2499,441 @@ body.nb{background:#E6E2D6;background-image:none}
     var f = e.target.files && e.target.files[0];
     e.target.value = '';
     if (f) uploadVocab(f);
+  });
+
+  /* ============================================================
+     📝 예문 문장 암기 — 카드 · 순서 · 빈칸 · 통째로 쓰기
+     ============================================================ */
+  var S_MODE = { card: '문장 카드', order: '순서 맞추기', blank: '빈칸 채우기', whole: '통째로 쓰기' };
+  var LS_SENT = 'yoonjin.vocab.sent.v1';
+  var lastSent = loadLS(LS_SENT, {}) || {};
+  var sMode = 'card', sScope = 'all', splay = null, sOrder = [];
+
+  /* 이 단어의 예문 전부 (없으면 ex 하나) */
+  function sAll(w) {
+    var out = [];
+    if (w && w.exs && w.exs.length) {
+      w.exs.forEach(function (x) {
+        if (x && x.en) out.push({ en: x.en, ko: x.ko || '', hide: x.hide || w.en, tag: x.tag || '' });
+      });
+    } else if (w && w.ex) {
+      out.push({ en: w.ex, ko: w.exKo || '', hide: w.en, tag: '' });
+    }
+    return out;
+  }
+  function sNorm(t) { return String(t || '').toLowerCase().replace(/[^a-z0-9]/g, ''); }
+  function sPoolWords() {
+    if (sScope === 'hl') return hlList();
+    if (sScope === 'unsure') return unsureList();
+    return WORDS;
+  }
+  function sItems() {
+    var out = [];
+    sPoolWords().forEach(function (w) {
+      sAll(w).forEach(function (s) { out.push({ w: w, s: s }); });
+    });
+    return out;
+  }
+
+  function sSetMode(m) {
+    if (!S_MODE[m]) m = 'card';
+    sMode = m;
+    document.querySelectorAll('#sModeList .mode').forEach(function (b) {
+      b.classList.toggle('on', b.dataset.smode === sMode);
+    });
+  }
+  function sSetScope(v, silent) {
+    sScope = (v === 'hl' || v === 'unsure') ? v : 'all';
+    document.querySelectorAll('#sScopeList .scope').forEach(function (b) {
+      b.classList.toggle('on', b.dataset.sscope === sScope);
+    });
+    if (!silent) sUpdateStart();
+  }
+  function sRefreshCounts() {
+    var all = document.getElementById('sScAll');
+    if (!all) return;
+    var n = 0, h = 0, u = 0;
+    WORDS.forEach(function (w) {
+      var c = sAll(w).length;
+      if (!c) return;
+      n += c;
+      if (hlOf(w)) h += c;
+      if (markOf(w) === 'unsure') u += c;
+    });
+    all.textContent = n;
+    document.getElementById('sScHl').textContent = h;
+    document.getElementById('sScUnsure').textContent = u;
+    var bh = document.querySelector('#sScopeList .scope[data-sscope="hl"]');
+    var bu = document.querySelector('#sScopeList .scope[data-sscope="unsure"]');
+    if (bh) bh.disabled = h === 0;
+    if (bu) bu.disabled = u === 0;
+    if ((h === 0 && sScope === 'hl') || (u === 0 && sScope === 'unsure')) sSetScope('all', true);
+  }
+  function sUpdateStart() {
+    var b = $('#sStart');
+    if (!b) return;
+    var n = sItems().length;
+    b.disabled = n === 0;
+    b.textContent = n ? ('문장 ' + n + '개 연습 시작 🚀') : '이 범위에는 예문이 없어요';
+  }
+  function sUpdateLast() {
+    var el = $('#sLast');
+    if (!el) return;
+    var r = SET ? lastSent[SET.id] : null;
+    el.textContent = r ? ('지난 문장 연습: ' + r.n + '문장 중 ' + r.wrong + '개 틀림 · ' + r.when) : '';
+  }
+  function sSyncSetup() {
+    if (!SET) return;
+    sSetMode(sMode);
+    sSetScope(sScope, true);
+    $('#sSetName').textContent = (SET.unit ? SET.unit + ' · ' : '') + (SET.label || SET.id);
+    sRefreshCounts();
+    sUpdateStart();
+    sUpdateLast();
+  }
+  function sReset() {
+    splay = null; sOrder = [];
+    $('#sentSetup').hidden = false;
+    $('#sentPlay').hidden = true;
+    $('#sentResult').hidden = true;
+    sSyncSetup();
+  }
+
+  function sConcept() {
+    if (!SET || !window.Weakness) return null;
+    var cid = 'vocab:sent:' + SET.id;
+    Weakness.register({
+      id: cid,
+      label: (SET.unit || SET.label || '단어장') + ' · 문장',
+      why: '단어 뜻은 알아도 문장에서 낱말 순서가 흔들려요. 짧은 문장부터 소리 내어 통째로 익혀요.',
+      prereq: 'vocab-base'
+    });
+    return cid;
+  }
+
+  function sStart(items) {
+    if (!items || !items.length) return;
+    splay = { mode: sMode, scope: sScope, items: shuffle(items.slice()), i: 0, wrong: [], answered: false, flipped: false, cleared: 0 };
+    $('#sentSetup').hidden = true;
+    $('#sentResult').hidden = true;
+    $('#sentPlay').hidden = false;
+    sShow();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function sShow() {
+    var it = splay.items[splay.i];
+    var w = it.w, s = it.s, mode = splay.mode;
+    var toks = s.en.split(/\s+/);
+    splay.answered = false; splay.flipped = false; sOrder = [];
+    $('#sModeLabel').textContent = S_MODE[mode];
+    $('#sModeLabel').classList.toggle('hlmode', hlOf(w));
+    $('#sIdx').textContent = String(splay.i + 1);
+    $('#sTotal').textContent = String(splay.items.length);
+    $('#sBar').style.width = Math.round(splay.i / splay.items.length * 100) + '%';
+    $('#sFeedback').className = 'q-feedback';
+    $('#sFeedback').innerHTML = '';
+    $('#sCard').classList.toggle('hl', hlOf(w));
+    $('#sTag').hidden = !s.tag;
+    $('#sTag').textContent = s.tag || '';
+    $('#sKo').textContent = s.ko || koClean(w.ko);
+    $('#sEn').hidden = true;
+    $('#sEn').textContent = s.en;
+    $('#sBlank').hidden = true;
+    $('#sChips').hidden = true;
+    $('#sBuilt').hidden = true;
+    $('#sChips').innerHTML = '';
+    $('#sBuilt').innerHTML = '';
+    $('#sInputWrap').hidden = true;
+    $('#sSubmit').hidden = true;
+    $('#sNav').hidden = true;
+    $('#sMark').hidden = true;
+    $('#sInput').value = '';
+    $('#sInput').disabled = false;
+    $('#sInput').style.fontSize = '';
+    $('#sSay').hidden = false;
+    $('#sTip').hidden = true;
+    $('#sTip').textContent = w.tip || '';
+
+    if (mode === 'card') {
+      $('#sWordHint').innerHTML = '<b>' + esc(w.en) + '</b>' + (w.pos && w.pos !== 'phr.' ? '<span class="pos">' + esc(w.pos) + '</span>' : '');
+      $('#sFlip').hidden = false;
+      $('#sFlip').textContent = '영어 문장 보기 👆';
+      $('#sNav').hidden = false;
+      $('#sNav').classList.remove('two');
+      $('#sSay').hidden = true;
+      $('#sMark').hidden = false;
+    } else if (mode === 'order') {
+      $('#sWordHint').innerHTML = '<b>' + esc(w.en) + '</b>';
+      $('#sFlip').hidden = false;
+      $('#sFlip').textContent = '정답 보기 🙈';
+      $('#sChips').hidden = false;
+      $('#sBuilt').hidden = false;
+      sChips(toks);
+    } else if (mode === 'blank') {
+      $('#sWordHint').innerHTML = '<span>힌트: <b>"' + esc(String(s.hide).charAt(0)) + '"</b>로 시작</span>';
+      $('#sFlip').hidden = true;
+      $('#sBlank').hidden = false;
+      var at = s.en.indexOf(s.hide);
+      $('#sBlank').innerHTML = esc(s.en.slice(0, at)) + '<b class="blank">______</b>' + esc(s.en.slice(at + s.hide.length));
+      $('#sInputWrap').hidden = false;
+      $('#sSubmit').hidden = false;
+      $('#sInput').placeholder = '빈칸에 들어갈 영어';
+      setTimeout(function () { $('#sInput').focus(); }, 120);
+    } else {
+      $('#sWordHint').innerHTML = '<span>낱말 <b>' + toks.length + '</b>개 · <b>"' + esc(toks[0]) + '"</b>로 시작</span>';
+      $('#sFlip').hidden = true;
+      $('#sInputWrap').hidden = false;
+      $('#sSubmit').hidden = false;
+      $('#sInput').placeholder = '영어 문장 전체를 써 보세요';
+      $('#sInput').style.fontSize = '16px';
+      setTimeout(function () { $('#sInput').focus(); }, 120);
+    }
+  }
+
+  function sChips(toks) {
+    var box = $('#sChips');
+    var bag = shuffle(toks.map(function (t, i) { return { t: t, i: i }; }));
+    box.innerHTML = '';
+    bag.forEach(function (o) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 's-chip';
+      b.textContent = o.t;
+      b.addEventListener('click', function () {
+        if (!splay || splay.answered || b.classList.contains('used')) return;
+        b.classList.add('used');
+        sOrder.push({ t: o.t, el: b });
+        sRenderBuilt();
+        if (sOrder.length === toks.length) sCheckOrder();
+      });
+      box.appendChild(b);
+    });
+  }
+
+  function sRenderBuilt() {
+    var host = $('#sBuilt');
+    host.innerHTML = '';
+    sOrder.forEach(function (o, idx) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 's-bt';
+      b.textContent = o.t;
+      b.addEventListener('click', function () {
+        if (splay && splay.answered) return;
+        o.el.classList.remove('used');
+        sOrder.splice(idx, 1);
+        sRenderBuilt();
+      });
+      host.appendChild(b);
+    });
+  }
+
+  function sCheckOrder() {
+    if (!splay || splay.answered) return;
+    var built = sOrder.map(function (o) { return o.t; }).join(' ');
+    splay.answered = true;
+    sGrade(sNorm(built) === sNorm(splay.items[splay.i].s.en), built);
+  }
+
+  function sSubmitAnswer() {
+    if (!splay || splay.answered) return;
+    var it = splay.items[splay.i];
+    var val = $('#sInput').value;
+    var ok;
+    if (splay.mode === 'blank') ok = sNorm(val) === sNorm(it.s.hide) || sNorm(val) === sNorm(it.w.en);
+    else if (splay.mode === 'whole') ok = sNorm(val) === sNorm(it.s.en);
+    else return;
+    if (!String(val).trim()) { sfxNo(); $('#sFeedback').className = 'q-feedback no'; $('#sFeedback').textContent = '답을 써 보세요 ✍️'; return; }
+    splay.answered = true;
+    sGrade(ok, val);
+  }
+
+  function sGrade(ok, given) {
+    var it = splay.items[splay.i];
+    var w = it.w, s = it.s, fb = $('#sFeedback');
+    $('#sInput').disabled = true;
+    $('#sSubmit').hidden = true;
+    $('#sFlip').hidden = true;
+    $('#sChips').hidden = true;
+    $('#sEn').hidden = false;
+    $('#sEn').textContent = s.en;
+    $('#sTip').hidden = !w.tip;
+    $('#sSay').hidden = false;
+    if (ok) {
+      sfxOK();
+      fb.className = 'q-feedback ok';
+      fb.innerHTML = '정답이에요! 🎉<small>' + esc(s.ko) + '</small>';
+      if (window.Weakness && SET) Weakness.record('vocab', 'yunjin', sConcept(), true);
+      if (hlOf(w) && pref.autoClear !== false) {
+        setHl(w, false);
+        splay.cleared++;
+        fb.innerHTML += '<small>🖍️ 형광펜 지웠어요 · 이제 내 것이에요!</small>';
+      }
+      say(s.en, 0.86);
+      sShowNav('auto');
+      setTimeout(function () { if (splay && splay.answered) sNextItem(); }, 1100);
+    } else {
+      sfxNo();
+      fb.className = 'q-feedback no';
+      fb.innerHTML = '조금 달라요 💪<small>정답: <b class="en">' + esc(s.en) + '</b></small><small>' + esc(s.ko) + '</small>' +
+        (String(given || '').trim() ? '<small>내 답: ' + esc(String(given).trim()) + '</small>' : '');
+      splay.wrong.push({ w: w, s: s, given: String(given || '').trim() });
+      if (window.Weakness && SET) Weakness.record('vocab', 'yunjin', sConcept(), false, { q: s.en, given: String(given || '').trim() });
+      setMark(w, 'unsure');
+      setHl(w, true);
+      say(s.en, 0.86);
+      sShowNav('wait');
+    }
+    refreshCounts();
+  }
+
+  function sShowNav(auto) {
+    var nav = $('#sNav');
+    nav.hidden = false;
+    nav.classList.add('two');
+    $('#sPrev').hidden = true;
+    $('#sNext').hidden = false;
+    $('#sNext').textContent = (splay.i + 1 >= splay.items.length) ? '결과 보기 →' : '다음 →';
+    $('#sMark').hidden = true;
+    $('#sNext').focus();
+  }
+
+  function sNextItem() {
+    if (!splay) return;
+    splay.i++;
+    if (splay.i >= splay.items.length) { sFinish(); return; }
+    sShow();
+  }
+  function sPrevItem() {
+    if (!splay || splay.i === 0) return;
+    splay.i--;
+    sShow();
+  }
+  function sFlipCard() {
+    if (!splay) return;
+    var it = splay.items[splay.i];
+    if (splay.mode === 'order' && !splay.answered) {
+      splay.answered = true;
+      sGrade(false, '');
+      return;
+    }
+    if (splay.mode !== 'card') return;
+    splay.flipped = !splay.flipped;
+    $('#sEn').hidden = !splay.flipped;
+    $('#sFlip').textContent = splay.flipped ? '한국어만 보기 🔄' : '영어 문장 보기 👆';
+    $('#sSay').hidden = !splay.flipped;
+    if (splay.flipped) say(it.s.en, 0.86);
+  }
+
+  function sFinish() {
+    var total = splay.items.length;
+    var right = total - splay.wrong.length;
+    var pct = total ? Math.round(right / total * 100) : 0;
+    var cardMode = splay.mode === 'card';
+    $('#sentPlay').hidden = true;
+    $('#sentResult').hidden = false;
+    if (cardMode) {
+      $('#srEmoji').textContent = '📖';
+      $('#srScore').textContent = String(total);
+      $('#srTotal').textContent = String(total);
+      $('#srPct').textContent = '카드 완료';
+      $('#srMsg').textContent = '문장 카드를 다 봤어요! 이제 🧩 순서 맞추기로 시험 볼까요?';
+      $('#srAgainWrong').textContent = '🧩 순서 맞추기로 시험 보기';
+    } else {
+      if (window.StudyKey && (right >= 5 || pct >= 60)) StudyKey.markDone('yunjin', 'vocab');
+      $('#srEmoji').textContent = pct === 100 ? '🏆' : pct >= 85 ? '🎉' : pct >= 60 ? '👍' : '💪';
+      $('#srScore').textContent = String(right);
+      $('#srTotal').textContent = String(total);
+      $('#srPct').textContent = pct + '점';
+      $('#srMsg').textContent = (pct === 100 ? '문장까지 완벽해요! 윤진이 최고! 🌟'
+        : pct >= 85 ? '아주 잘했어요! 틀린 문장만 한 번 더!'
+        : pct >= 60 ? '좋아요! 틀린 문장을 카드로 다시 읽어 봐요.'
+        : '괜찮아요. 문장 카드부터 소리 내어 읽어 봐요!') +
+        (splay.cleared ? ' (형광펜 ' + splay.cleared + '개 지웠어요 🖍️✨)' : '');
+      var when = new Date();
+      lastSent[SET.id] = {
+        n: total, wrong: splay.wrong.length,
+        when: (when.getMonth() + 1) + '월 ' + when.getDate() + '일 ' +
+          String(when.getHours()).padStart(2, '0') + ':' + String(when.getMinutes()).padStart(2, '0')
+      };
+      saveLS(LS_SENT, lastSent);
+      $('#srAgainWrong').textContent = '틀린 문장만 다시 🔁';
+    }
+    var host = $('#srWrongList');
+    host.innerHTML = '';
+    $('#srWrongN').textContent = String(splay.wrong.length);
+    $('#srBox').style.display = splay.wrong.length ? 'block' : 'none';
+    splay.wrong.forEach(function (e) {
+      var row = document.createElement('div');
+      row.className = 'wrong-item';
+      var le = document.createElement('div');
+      le.className = 'wtop';
+      le.innerHTML = '<div class="wen"></div><div class="wko"></div>';
+      le.querySelector('.wen').textContent = e.s.en;
+      le.querySelector('.wko').textContent = e.s.ko || koClean(e.w.ko);
+      var my = document.createElement('div');
+      my.className = 'my';
+      my.innerHTML = '<small>내 답</small>';
+      my.appendChild(document.createTextNode(e.given || '—'));
+      row.appendChild(le); row.appendChild(my);
+      host.appendChild(row);
+    });
+    refreshCounts();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  document.querySelectorAll('#sModeList .mode').forEach(function (b) {
+    b.addEventListener('click', function () { sSetMode(b.dataset.smode); sUpdateStart(); });
+  });
+  document.querySelectorAll('#sScopeList .scope').forEach(function (b) {
+    b.addEventListener('click', function () { if (!b.disabled) sSetScope(b.dataset.sscope); });
+  });
+  $('#sStart').addEventListener('click', function () { sStart(sItems()); });
+  $('#sCard').addEventListener('click', sFlipCard);
+  $('#sFlip').addEventListener('click', function (e) { e.stopPropagation(); sFlipCard(); });
+  $('#sSay').addEventListener('click', function () {
+    if (splay) say(splay.items[splay.i].s.en, 0.86);
+  });
+  $('#sPrev').addEventListener('click', sPrevItem);
+  $('#sNext').addEventListener('click', sNextItem);
+  $('#sSubmit').addEventListener('click', sSubmitAnswer);
+  $('#sInput').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); sSubmitAnswer(); } });
+  $('#sKnown').addEventListener('click', function () {
+    if (!splay) return;
+    setMark(splay.items[splay.i].w, 'known');
+    sfxOK(); refreshCounts(); sNextItem();
+  });
+  $('#sUnsure').addEventListener('click', function () {
+    if (!splay) return;
+    var w = splay.items[splay.i].w;
+    setMark(w, 'unsure'); setHl(w, true); sfxNo(); refreshCounts(); sNextItem();
+  });
+  $('#sQuit').addEventListener('click', function () {
+    if (!splay) return;
+    if (window.confirm('문장 연습을 그만둘까요? 지금까지 푼 것은 저장되지 않아요.')) sReset();
+  });
+  $('#srAgainWrong').addEventListener('click', function () {
+    if (splay && splay.mode === 'card') {
+      sSetMode('order');
+      sStart(sItems());
+      return;
+    }
+    var it = splay ? splay.wrong.map(function (e) { return { w: e.w, s: e.s }; }) : [];
+    if (!it.length) return;
+    var m = splay.mode;
+    splay = null;
+    sMode = m;
+    sStart(it);
+  });
+  $('#srAgainAll').addEventListener('click', function () {
+    var m = splay ? splay.mode : sMode;
+    sMode = m;
+    sStart(sItems());
+  });
+  $('#srBackSetup').addEventListener('click', sReset);
+  $('#srToQuiz').addEventListener('click', function () {
+    document.querySelector('.tabs button[data-tab="quiz"]').click();
   });
 
   /* 시작 준비 */
