@@ -2676,7 +2676,9 @@ body.nb{background:#E6E2D6;background-image:none}
       $('#sFlip').hidden = true;
       $('#sBlank').hidden = false;
       var at = s.en.indexOf(s.hide);
-      $('#sBlank').innerHTML = esc(s.en.slice(0, at)) + '<b class="blank">______</b>' + esc(s.en.slice(at + s.hide.length));
+      $('#sBlank').innerHTML = at < 0
+        ? esc(s.en) + ' <b class="blank">______</b>'
+        : esc(s.en.slice(0, at)) + '<b class="blank">______</b>' + esc(s.en.slice(at + s.hide.length));
       $('#sInputWrap').hidden = false;
       $('#sSubmit').hidden = false;
       $('#sInput').placeholder = '빈칸에 들어갈 영어';
@@ -2741,16 +2743,19 @@ body.nb{background:#E6E2D6;background-image:none}
     if (!splay || splay.answered) return;
     var it = splay.items[splay.i];
     var val = $('#sInput').value;
-    var ok;
-    if (splay.mode === 'blank') ok = sNorm(val) === sNorm(it.s.hide) || sNorm(val) === sNorm(it.w.en);
-    else if (splay.mode === 'whole') ok = sNorm(val) === sNorm(it.s.en);
-    else return;
+    var ok, near = false;
+    if (splay.mode === 'blank') {
+      ok = sNorm(val) === sNorm(it.s.hide);
+      near = !ok && sNorm(val) === sNorm(it.w.en);
+    } else if (splay.mode === 'whole') {
+      ok = sNorm(val) === sNorm(it.s.en);
+    } else return;
     if (!String(val).trim()) { sfxNo(); $('#sFeedback').className = 'q-feedback no'; $('#sFeedback').textContent = '답을 써 보세요 ✍️'; return; }
     splay.answered = true;
-    sGrade(ok, val);
+    sGrade(ok, val, near);
   }
 
-  function sGrade(ok, given) {
+  function sGrade(ok, given, near) {
     var it = splay.items[splay.i];
     var w = it.w, s = it.s, fb = $('#sFeedback');
     $('#sInput').disabled = true;
@@ -2777,7 +2782,8 @@ body.nb{background:#E6E2D6;background-image:none}
     } else {
       sfxNo();
       fb.className = 'q-feedback no';
-      fb.innerHTML = '조금 달라요 💪<small>정답: <b class="en">' + esc(s.en) + '</b></small><small>' + esc(s.ko) + '</small>' +
+      fb.innerHTML = (near ? '거의 맞았어요! 문장에서는 모양이 달라요 💪' : '조금 달라요 💪') +
+        '<small>정답: <b class="en">' + esc(s.en) + '</b></small><small>' + esc(s.ko) + '</small>' +
         (String(given || '').trim() ? '<small>내 답: ' + esc(String(given).trim()) + '</small>' : '');
       splay.wrong.push({ w: w, s: s, given: String(given || '').trim() });
       if (window.Weakness && SET) Weakness.record('vocab', 'yunjin', sConcept(), false, { q: s.en, given: String(given || '').trim() });
