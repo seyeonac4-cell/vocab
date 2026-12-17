@@ -1114,13 +1114,14 @@ body.nb{background:#E6E2D6;background-image:none}
       o.textContent = (s.level === 'advanced' ? '📓 ' : '') + (s.label || s.id) + (s.unit ? ' · ' + s.unit : '');
       sel.appendChild(o);
     });
-    var want;
-    if (pref.setId && DATA.__byId[pref.setId]) {
+    /* 처음 열면 학원 단어장(가장 최근 것)부터 — 심화 노트는 골라서 들어가요 */
+    var acad = sets.filter(function (s) { return s.level !== 'advanced'; });
+    var newest = (acad.length ? acad[acad.length - 1] : sets[sets.length - 1]).id;
+    var want = newest;
+    /* 단어장 데이터가 새로 올라오면(updated 가 바뀌면) 새 세트로 한 번 열어 주고,
+       그 뒤로는 아이가 마지막으로 고른 세트를 그대로 기억해요 */
+    if (pref.setId && DATA.__byId[pref.setId] && pref.dataStamp === (DATA.updated || '')) {
       want = pref.setId;
-    } else {
-      /* 처음 열면 학원 단어장(가장 최근 것)부터 — 심화 노트는 골라서 들어가요 */
-      var acad = sets.filter(function (s) { return s.level !== 'advanced'; });
-      want = (acad.length ? acad[acad.length - 1] : sets[sets.length - 1]).id;
     }
     sel.value = want;
     sel.addEventListener('change', function () { selectSet(sel.value); });
@@ -1140,7 +1141,7 @@ body.nb{background:#E6E2D6;background-image:none}
   function selectSet(id) {
     SET = DATA.__byId[id] || DATA.sets[0];
     WORDS = SET.words || [];
-    pref.setId = SET.id; saveLS(LS_PREF, pref);
+    pref.setId = SET.id; pref.dataStamp = DATA.updated || ''; saveLS(LS_PREF, pref);
     cardIdx = 0; cardFilter = 'all';
     document.querySelectorAll('.chip').forEach(function (b) { b.classList.toggle('on', b.dataset.filter === 'all'); });
     renderSetInfo();
