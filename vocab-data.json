@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "sets": [
     {
       "id": "2026-11-17",
@@ -2783,6 +2783,694 @@
             }
           ],
           "tip": "in time 은 “(겨우) 시간 안에”, on time 은 “제시간에”"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-keywords",
+      "label": "12월 17일 · 리딩 Key Words 15단어",
+      "date": "2026-12-17",
+      "unit": "Key Words (화성 탐사)",
+      "title": "Key Words",
+      "source": "리딩 교재 Key Words 15단어 (화성 탐사 지문) — 단어·뜻만",
+      "words": [
+        {
+          "en": "footprints",
+          "ipa": "[fʊ́tprɪnts]",
+          "pos": "n.",
+          "ko": "발자국",
+          "forms": null,
+          "tip": "footprint(발자국)의 복수형 — foot + print"
+        },
+        {
+          "en": "strange",
+          "ipa": "[streindʒ]",
+          "pos": "adj.",
+          "ko": "이상한",
+          "forms": null
+        },
+        {
+          "en": "surface",
+          "ipa": "[sə́ːrfis]",
+          "pos": "n.",
+          "ko": "표면",
+          "forms": null
+        },
+        {
+          "en": "exploring",
+          "ipa": "[iksplɔ́ːriŋ]",
+          "pos": "v.",
+          "ko": "탐사하는",
+          "forms": null,
+          "tip": "explore(탐사하다)의 -ing형 — “탐사하는”"
+        },
+        {
+          "en": "broad",
+          "ipa": "[brɔːd]",
+          "pos": "adj.",
+          "ko": "넓은",
+          "forms": null
+        },
+        {
+          "en": "shallow",
+          "ipa": "[ʃǽlou]",
+          "pos": "adj.",
+          "ko": "얕은",
+          "forms": null,
+          "tip": "반의어 deep (깊은)"
+        },
+        {
+          "en": "pits",
+          "ipa": "[pits]",
+          "pos": "n.",
+          "ko": "구덩이",
+          "forms": null,
+          "tip": "pit(구덩이)의 복수형"
+        },
+        {
+          "en": "features",
+          "ipa": "[fíːtʃərz]",
+          "pos": "n.",
+          "ko": "특징",
+          "forms": null,
+          "tip": "feature(특징)의 복수형"
+        },
+        {
+          "en": "common",
+          "ipa": "[kɑ́mən]",
+          "pos": "adj.",
+          "ko": "흔한",
+          "forms": null,
+          "tip": "반의어 rare (드문)"
+        },
+        {
+          "en": "formed",
+          "ipa": "[fɔ́ːrmd]",
+          "pos": "v.",
+          "ko": "형성됐다",
+          "forms": null,
+          "tip": "form(형성하다)의 과거·과거분사 — “형성됐다”"
+        },
+        {
+          "en": "scientific",
+          "ipa": "[sàiəntífik]",
+          "pos": "adj.",
+          "ko": "과학적인",
+          "forms": null,
+          "tip": "science(과학) → scientific(과학적인)"
+        },
+        {
+          "en": "tools",
+          "ipa": "[tuːlz]",
+          "pos": "n.",
+          "ko": "도구",
+          "forms": null,
+          "tip": "tool(도구)의 복수형 — DAY 20 0459 tool 과 같은 낱말"
+        },
+        {
+          "en": "information",
+          "ipa": "[ìnfərméiʃən]",
+          "pos": "n.",
+          "ko": "정보",
+          "forms": null,
+          "tip": "셀 수 없는 명사 — informations (X)"
+        },
+        {
+          "en": "created",
+          "ipa": "[kriéitid]",
+          "pos": "v.",
+          "ko": "만들어졌다",
+          "forms": null,
+          "tip": "create(만들다)의 과거·과거분사 — “만들어졌다”"
+        },
+        {
+          "en": "discoveries",
+          "ipa": "[diskʌ́vəriz]",
+          "pos": "n.",
+          "ko": "발견",
+          "forms": null,
+          "tip": "discovery(발견)의 복수형 — y → ies"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17",
+      "label": "12월 17일 · 24단어 + 문장 35",
+      "date": "2026-12-17",
+      "unit": "DAY 20",
+      "title": "DAY 20",
+      "source": "능률 VOCA · DAY 20 (p.124~129, 0457~0480) — 문장까지 시험 범위",
+      "words": [
+        {
+          "no": "0457",
+          "en": "giant",
+          "ipa": "[dʒáiənt]",
+          "pos": "n./adj.",
+          "ko": "1. 거인 2. 거대한, 특대의",
+          "forms": null,
+          "ex": "That man is as big as a giant.",
+          "exKo": "저 남자는 거인처럼 엄청나게 크다.",
+          "exs": [
+            {
+              "en": "That man is as big as a giant.",
+              "ko": "저 남자는 거인처럼 엄청나게 크다.",
+              "hide": "giant",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "a giant size",
+              "ko": "특대 사이즈"
+            }
+          ],
+          "rel": "huge 0423 형 거대한"
+        },
+        {
+          "no": "0458",
+          "en": "fortunately",
+          "ipa": "[fɔ́ːrtʃənətli]",
+          "pos": "adv.",
+          "ko": "운 좋게, 다행히",
+          "forms": null,
+          "ex": "Fortunately, we arrived on time.",
+          "exKo": "운 좋게도, 우리는 제시간에 도착했다.",
+          "exs": [
+            {
+              "en": "Fortunately, we arrived on time.",
+              "ko": "운 좋게도, 우리는 제시간에 도착했다.",
+              "hide": "Fortunately",
+              "tag": null
+            }
+          ],
+          "rel": "fortunate 형 운이 좋은 · fortune 0361 명 운 · 반의어 unfortunately 0570 부 불행히도"
+        },
+        {
+          "no": "0459",
+          "en": "tool",
+          "ipa": "[tuːl]",
+          "pos": "n.",
+          "ko": "도구, 연장",
+          "forms": null,
+          "ex": "Animals can also use tools.",
+          "exKo": "동물들도 또한 도구를 사용할 수 있다.",
+          "exs": [
+            {
+              "en": "Animals can also use tools.",
+              "ko": "동물들도 또한 도구를 사용할 수 있다.",
+              "hide": "tools",
+              "tag": "교과서"
+            }
+          ],
+          "phr": [
+            {
+              "en": "a kitchen tool",
+              "ko": "주방 도구"
+            }
+          ],
+          "rel": "instrument 0459 (도구, 기구)"
+        },
+        {
+          "no": "0460",
+          "en": "universe",
+          "ipa": "[júːnəvə̀rs]",
+          "pos": "n.",
+          "ko": "(the …) 우주",
+          "forms": null,
+          "ex": "No one knows the exact size of the universe.",
+          "exKo": "아무도 우주의 정확한 크기를 모른다.",
+          "exs": [
+            {
+              "en": "No one knows the exact size of the universe.",
+              "ko": "아무도 우주의 정확한 크기를 모른다.",
+              "hide": "universe",
+              "tag": null
+            }
+          ]
+        },
+        {
+          "no": "0461",
+          "en": "global",
+          "ipa": "[glóubəl]",
+          "pos": "adj.",
+          "ko": "세계적인, 지구 전체의",
+          "forms": null,
+          "ex": "The company is leading the global market.",
+          "exKo": "그 회사는 세계 시장을 선도하고 있다.",
+          "exs": [
+            {
+              "en": "The company is leading the global market.",
+              "ko": "그 회사는 세계 시장을 선도하고 있다.",
+              "hide": "global",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "global warming",
+              "ko": "지구온난화"
+            }
+          ]
+        },
+        {
+          "no": "0462",
+          "en": "single",
+          "ipa": "[síŋgəl]",
+          "pos": "adj.",
+          "ko": "1. 단독의, 단하나의 2. 미혼의, 독신의 3. 1인용의",
+          "forms": null,
+          "ex": "We lost the game by a single point.",
+          "exKo": "우리는 단 1점 차로 그 경기에 졌다.",
+          "exs": [
+            {
+              "en": "We lost the game by a single point.",
+              "ko": "우리는 단 1점 차로 그 경기에 졌다.",
+              "hide": "single",
+              "tag": null
+            },
+            {
+              "en": "He is still single.",
+              "ko": "그는 아직 미혼이다.",
+              "hide": "single",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "a single room",
+              "ko": "1인실"
+            }
+          ],
+          "rel": "double 0375 형 이중의; 2인용의",
+          "tip": "solo 는 혼자서 무언가를 하는 동작에 쓰는 말이에요. 애인이 없거나 미혼인 사람은 single 이라고 해요."
+        },
+        {
+          "no": "0463",
+          "en": "rough",
+          "ipa": "[rʌf]",
+          "pos": "adj.",
+          "ko": "1. (표면이) 거친 2. 대강의 3. 힘든",
+          "forms": null,
+          "ex": "His hands are hard and rough.",
+          "exKo": "그의 손은 딱딱하고 거칠다.",
+          "exs": [
+            {
+              "en": "His hands are hard and rough.",
+              "ko": "그의 손은 딱딱하고 거칠다.",
+              "hide": "rough",
+              "tag": null
+            },
+            {
+              "en": "I drew a rough sketch of my room.",
+              "ko": "나는 내 방을 대강 스케치했다.",
+              "hide": "rough",
+              "tag": null
+            },
+            {
+              "en": "He had a rough time.",
+              "ko": "그는 힘든 시간을 보냈다.",
+              "hide": "rough",
+              "tag": null
+            }
+          ],
+          "rel": "반의어 smooth 0547 형 매끄러운"
+        },
+        {
+          "no": "0464",
+          "en": "salary",
+          "ipa": "[sǽləri]",
+          "pos": "n.",
+          "ko": "급여",
+          "forms": null,
+          "ex": "The salary was lower than I expected.",
+          "exKo": "급여는 내가 예상한 것보다 더 적었다.",
+          "exs": [
+            {
+              "en": "The salary was lower than I expected.",
+              "ko": "급여는 내가 예상한 것보다 더 적었다.",
+              "hide": "salary",
+              "tag": null
+            }
+          ]
+        },
+        {
+          "no": "0465",
+          "en": "pimple",
+          "ipa": "[pímpəl]",
+          "pos": "n.",
+          "ko": "여드름, 뾰루지",
+          "forms": null,
+          "ex": "He has pimples on his cheeks.",
+          "exKo": "그는 뺨에 여드름이 났다.",
+          "exs": [
+            {
+              "en": "He has pimples on his cheeks.",
+              "ko": "그는 뺨에 여드름이 났다.",
+              "hide": "pimples",
+              "tag": null
+            }
+          ]
+        },
+        {
+          "no": "0466",
+          "en": "raindrop",
+          "ipa": "[réindrɑ̀p]",
+          "pos": "n.",
+          "ko": "빗방울",
+          "forms": null,
+          "ex": "Raindrops fell on her head.",
+          "exKo": "빗방울들이 그녀의 머리에 떨어졌다.",
+          "exs": [
+            {
+              "en": "Raindrops fell on her head.",
+              "ko": "빗방울들이 그녀의 머리에 떨어졌다.",
+              "hide": "Raindrops",
+              "tag": null
+            }
+          ]
+        },
+        {
+          "no": "0467",
+          "en": "sweat",
+          "ipa": "[swet]",
+          "pos": "n./v.",
+          "ko": "1. 땀 2. 땀을 흘리다",
+          "forms": null,
+          "ex": "Sweat poured down my face.",
+          "exKo": "땀이 내 얼굴을 타고 흘러내렸다.",
+          "exs": [
+            {
+              "en": "Sweat poured down my face.",
+              "ko": "땀이 내 얼굴을 타고 흘러내렸다.",
+              "hide": "Sweat",
+              "tag": null
+            },
+            {
+              "en": "He sweats a lot when he dances.",
+              "ko": "그는 춤출 때 땀을 많이 흘린다.",
+              "hide": "sweats",
+              "tag": null
+            }
+          ]
+        },
+        {
+          "no": "0468",
+          "en": "rude",
+          "ipa": "[ruːd]",
+          "pos": "adj.",
+          "ko": "무례한, 버릇없는",
+          "forms": null,
+          "ex": "Don't be rude to the elderly.",
+          "exKo": "어르신들께 버릇없이 굴지 마라.",
+          "exs": [
+            {
+              "en": "Don't be rude to the elderly.",
+              "ko": "어르신들께 버릇없이 굴지 마라.",
+              "hide": "rude",
+              "tag": "교과서"
+            }
+          ],
+          "rel": "반의어 polite 0515 형 공손한, 예의 바른"
+        },
+        {
+          "no": "0469",
+          "en": "challenge",
+          "ipa": "[tʃǽləndʒ]",
+          "pos": "n./v.",
+          "ko": "1. 도전, 난제 2. 도전하다 3. 이의를 제기하다",
+          "forms": null,
+          "ex": "This project was a challenge for me.",
+          "exKo": "이 프로젝트는 내게 도전이었다.",
+          "exs": [
+            {
+              "en": "This project was a challenge for me.",
+              "ko": "이 프로젝트는 내게 도전이었다.",
+              "hide": "challenge",
+              "tag": null
+            },
+            {
+              "en": "He challenged the world record.",
+              "ko": "그는 세계 기록에 도전했다.",
+              "hide": "challenged",
+              "tag": null
+            },
+            {
+              "en": "She challenged his view.",
+              "ko": "그녀는 그의 견해에 이의를 제기했다.",
+              "hide": "challenged",
+              "tag": null
+            }
+          ]
+        },
+        {
+          "no": "0470",
+          "en": "frankly",
+          "ipa": "[frǽŋkli]",
+          "pos": "adv.",
+          "ko": "1. 솔직히, 노골적으로 2. 솔직히 말해서",
+          "forms": null,
+          "ex": "He always speaks frankly.",
+          "exKo": "그는 항상 솔직하게 말한다.",
+          "exs": [
+            {
+              "en": "He always speaks frankly.",
+              "ko": "그는 항상 솔직하게 말한다.",
+              "hide": "frankly",
+              "tag": null
+            },
+            {
+              "en": "Frankly, I don't like his idea.",
+              "ko": "솔직히 말해서, 나는 그의 생각이 마음에 들지 않는다.",
+              "hide": "Frankly",
+              "tag": null
+            }
+          ]
+        },
+        {
+          "no": "0471",
+          "en": "neighbor",
+          "ipa": "[néibər]",
+          "pos": "n.",
+          "ko": "이웃",
+          "forms": null,
+          "ex": "He is my new neighbor.",
+          "exKo": "그는 내 새로 온 이웃이다.",
+          "exs": [
+            {
+              "en": "He is my new neighbor.",
+              "ko": "그는 내 새로 온 이웃이다.",
+              "hide": "neighbor",
+              "tag": null
+            }
+          ],
+          "rel": "neighborhood 명 이웃, 지역, 동네"
+        },
+        {
+          "no": "0472",
+          "en": "unfair",
+          "ipa": "[ʌ̀nfɛ́ər]",
+          "pos": "adj.",
+          "ko": "불공평한, 불공정한",
+          "forms": null,
+          "ex": "It's unfair to give her more time.",
+          "exKo": "그녀에게 시간을 더 주는 것은 불공평하다.",
+          "exs": [
+            {
+              "en": "It's unfair to give her more time.",
+              "ko": "그녀에게 시간을 더 주는 것은 불공평하다.",
+              "hide": "unfair",
+              "tag": null
+            }
+          ],
+          "rel": "반의어 fair 0450 형 공정한, 공평한"
+        },
+        {
+          "no": "0473",
+          "en": "else",
+          "ipa": "[els]",
+          "pos": "adj./adv.",
+          "ko": "1. 그 밖의, 다른 2. 그 밖에, 달리",
+          "forms": null,
+          "ex": "Do you need anything else?",
+          "exKo": "다른 필요한 것이 있으세요?",
+          "exs": [
+            {
+              "en": "Do you need anything else?",
+              "ko": "다른 필요한 것이 있으세요?",
+              "hide": "else",
+              "tag": null
+            },
+            {
+              "en": "I don't want to live anywhere else.",
+              "ko": "나는 다른 어느 곳에서도 살고 싶지 않다.",
+              "hide": "else",
+              "tag": null
+            }
+          ]
+        },
+        {
+          "no": "0474",
+          "en": "swing",
+          "ipa": "[swiŋ]",
+          "pos": "v.",
+          "ko": "1. 흔들리다, 흔들다 2. (방망이 등을) 휘두르다",
+          "forms": "swing – swung – swung",
+          "ex": "The gate is swinging in the wind.",
+          "exKo": "그 문은 바람에 흔들리고 있다.",
+          "exs": [
+            {
+              "en": "The gate is swinging in the wind.",
+              "ko": "그 문은 바람에 흔들리고 있다.",
+              "hide": "swinging",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "swing a bat",
+              "ko": "방망이를 휘두르다"
+            }
+          ],
+          "tip": "swing – swung – swung (불규칙 동사) · 지금 흔들리고 있으면 is swinging"
+        },
+        {
+          "no": "0475",
+          "en": "master",
+          "ipa": "[mǽstər]",
+          "pos": "n./v.",
+          "ko": "1. 대가, 명수 2. 주인 3. 숙달하다, 마스터하다",
+          "forms": null,
+          "ex": "She is a master of chess.",
+          "exKo": "그녀는 체스의 대가이다.",
+          "exs": [
+            {
+              "en": "She is a master of chess.",
+              "ko": "그녀는 체스의 대가이다.",
+              "hide": "master",
+              "tag": null
+            },
+            {
+              "en": "The dog followed its master.",
+              "ko": "그 개는 주인을 따라갔다.",
+              "hide": "master",
+              "tag": null
+            },
+            {
+              "en": "I will master English.",
+              "ko": "나는 영어를 숙달할 것이다.",
+              "hide": "master",
+              "tag": "교과서"
+            }
+          ]
+        },
+        {
+          "no": "0476",
+          "en": "code",
+          "ipa": "[koud]",
+          "pos": "n.",
+          "ko": "암호, 부호",
+          "forms": null,
+          "ex": "The letter was written in code.",
+          "exKo": "그 편지는 암호로 쓰여 있다.",
+          "exs": [
+            {
+              "en": "The letter was written in code.",
+              "ko": "그 편지는 암호로 쓰여 있다.",
+              "hide": "code",
+              "tag": null
+            },
+            {
+              "en": "He asked for help in Morse code.",
+              "ko": "그는 모스 부호로 도움을 요청했다.",
+              "hide": "code",
+              "tag": null
+            }
+          ],
+          "phr": [
+            {
+              "en": "in code",
+              "ko": "암호로"
+            },
+            {
+              "en": "Morse code",
+              "ko": "모스 부호"
+            }
+          ]
+        },
+        {
+          "no": "0477",
+          "en": "battery",
+          "ipa": "[bǽtəri]",
+          "pos": "n.",
+          "ko": "배터리",
+          "forms": null,
+          "ex": "I need to change the battery in my watch.",
+          "exKo": "나는 내 손목시계 배터리를 교체해야 한다.",
+          "exs": [
+            {
+              "en": "I need to change the battery in my watch.",
+              "ko": "나는 내 손목시계 배터리를 교체해야 한다.",
+              "hide": "battery",
+              "tag": null
+            }
+          ]
+        },
+        {
+          "no": "0478",
+          "en": "make fun of",
+          "ipa": null,
+          "pos": "phr.",
+          "ko": "…을 놀리다",
+          "forms": "make fun of – made fun of – made fun of",
+          "ex": "Stop making fun of her.",
+          "exKo": "그녀를 그만 놀려라.",
+          "exs": [
+            {
+              "en": "Stop making fun of her.",
+              "ko": "그녀를 그만 놀려라.",
+              "hide": "making fun of",
+              "tag": null
+            }
+          ],
+          "tip": "make fun of + 사람 = “~을 놀리다” · fun(재미)과 헷갈리지 않게!"
+        },
+        {
+          "no": "0479",
+          "en": "be afraid of",
+          "ipa": null,
+          "pos": "phr.",
+          "ko": "…을 두려워하다",
+          "forms": null,
+          "ex": "She wasn't afraid of change.",
+          "exKo": "그녀는 변화를 두려워하지 않았다.",
+          "exs": [
+            {
+              "en": "She wasn't afraid of change.",
+              "ko": "그녀는 변화를 두려워하지 않았다.",
+              "hide": "wasn't afraid of",
+              "tag": "교과서"
+            }
+          ],
+          "tip": "be afraid of + 명사 = “~을 두려워하다” · 부정은 wasn’t afraid of"
+        },
+        {
+          "no": "0480",
+          "en": "clean up",
+          "ipa": null,
+          "pos": "phr.",
+          "ko": "치우다, 청소하다",
+          "forms": "clean up – cleaned up – cleaned up",
+          "ex": "I need to clean up my room.",
+          "exKo": "나는 내 방을 청소해야 한다.",
+          "exs": [
+            {
+              "en": "I need to clean up my room.",
+              "ko": "나는 내 방을 청소해야 한다.",
+              "hide": "clean up",
+              "tag": null
+            }
+          ],
+          "tip": "clean up 은 두 낱말이 붙어 “치우다, 청소하다”라는 뜻이 돼요"
         }
       ]
     }
