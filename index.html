@@ -518,12 +518,7 @@ body.nb{background:#E6E2D6;background-image:none}
 .pvforms .vlist div{break-inside:avoid}
 .pvforms .vlist b{font-family:"Nunito",sans-serif;font-weight:900}
 .pfoot-note{font-size:7.4pt;color:#444;margin-top:1.4mm;line-height:1.45}
-/* 7일 만료 배지 · 오답 단어 모음 */
-.set-badge{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,233,77,.95);color:#6B5100;border-radius:100px;padding:5px 9px;font-size:11.5px;font-weight:900;letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
-.set-badge.warn{background:#FFD2C9;color:#8A2A18}
-.set-badge[hidden]{display:none}
-.wrong-banner{display:flex;gap:7px;align-items:flex-start;background:#FFF1EE;border:2px solid #FFD2C9;border-radius:16px;padding:10px 12px;font-size:12px;font-weight:800;color:#8A2A18;margin-bottom:10px;line-height:1.5}
-.wrong-banner[hidden]{display:none}
+/* 오답 단어 모음 */
 </style>
 </head>
 <body>
@@ -535,7 +530,6 @@ body.nb{background:#E6E2D6;background-image:none}
     <div class="h-sub" id="headSub">불러오는 중…</div>
     <div class="setrow">
       <select id="setSel" aria-label="단어장 선택"></select>
-      <span class="set-badge" id="setBadge" hidden></span>
     </div>
     <div class="badge-inbox" id="inboxBadge">⏳ 새 단어장 분석 대기 중</div>
   </header>
@@ -571,7 +565,6 @@ body.nb{background:#E6E2D6;background-image:none}
 
     <!-- ① 암기 카드 -->
     <section class="pane" id="pane-card">
-      <div class="wrong-banner" id="wrongBanner" hidden>❌ <span><b>틀린 단어 모음</b> — 시험·문장·받아쓰기·헷갈려요에서 틀린 단어가 저절로 모여요. 다 외운 단어는 <b>외웠어요(삭제)</b> 버튼으로 직접 뺄 수 있어요. 단어장이 7일 지나 사라져도 여기 남은 단어는 그대로예요.</span></div>
       <button type="button" class="focusbar" id="focusBtn">
         <span class="fb-t">🖍️ 형광펜 단어 <b id="fbCount">0</b>개만 집중 암기</span><span class="arrow">→</span>
       </button>
@@ -1033,7 +1026,7 @@ body.nb{background:#E6E2D6;background-image:none}
   function norm(s) { return String(s || '').toLowerCase().replace(/[\s\-_.]/g, '').replace(/[.,!?]/g, ''); }
   function koClean(s) { return String(s || '').replace(/\*/g, '').trim(); }
 
-  /* ---------- 7일 자동 만료 · ❌ 틀린 단어 영구 모음 ---------- */
+  /* ---------- 21일(3주) 자동 만료 · ❌ 틀린 단어 영구 모음 ---------- */
   function pad2(n) { return String(n).padStart(2, '0'); }
   function todayStr() { var n = new Date(); return n.getFullYear() + '-' + pad2(n.getMonth() + 1) + '-' + pad2(n.getDate()); }
   function isPermanentSet(s) { return !!(s && (s.level === 'advanced' || s.id === WRONG_KEY || s.permanent)); }
@@ -1045,6 +1038,14 @@ body.nb{background:#E6E2D6;background-image:none}
     return Math.round((e.getTime() - t.getTime()) / 86400000);
   }
   function isExpiredSet(s) { var d = daysLeftOf(s); return d !== null && d < 0; }
+  /* 단어장 이름은 챕터(DAY 21·심화 ①…)를 최우선 — 날짜·단어 수는 화면에 노출하지 않음 */
+  function setChapterName(s) {
+    if (!s) return '';
+    if (s.unit) return s.unit;
+    var t = String(s.label || s.id || '');
+    t = t.replace(/\s*·\s*\d+\s*단어.*$/, '').replace(/^\d+월\s*\d+일\s*·\s*/, '').replace(/\s*\+\s*문장\s*\d+/, '').trim();
+    return t || s.id || '';
+  }
   function wkey(w) { return String((w && w.en) || '').toLowerCase().replace(/\s+/g, ' ').trim(); }
   function wrongList() {
     return Object.keys(WRONG).map(function (k) { return WRONG[k]; })
@@ -1058,7 +1059,7 @@ body.nb{background:#E6E2D6;background-image:none}
   function updateWrongOption() {
     var sel = $('#setSel'); if (!sel) return;
     var o = sel.querySelector('option[value="' + WRONG_KEY + '"]');
-    if (o) o.textContent = '❌ 틀린 단어 모음 (' + wrongList().length + '단어)';
+    if (o) o.textContent = '❌ 틀린 단어 모음';
   }
   function pushWrongEntry(k, entry) {
     try {
@@ -1205,7 +1206,7 @@ body.nb{background:#E6E2D6;background-image:none}
     DATA = d || {};
     WRONG = loadLS(LS_WRONG, {}) || {};
     var allSets = (DATA.sets || []).filter(function (s) { return s && s.words && s.words.length; });
-    /* 7일 지난 업로드 단어장은 자동으로 목록에서 제외 (심화 ①~④ 등 상시 세트는 그대로) */
+    /* 21일(3주) 지난 업로드 단어장은 자동으로 목록에서 제외 (심화 ①~④ 등 상시 세트는 그대로) */
     var sets = allSets.filter(function (s) { return !isExpiredSet(s); });
     DATA.__expired = allSets.filter(isExpiredSet);
     if (!sets.length) {
@@ -1228,13 +1229,12 @@ body.nb{background:#E6E2D6;background-image:none}
     /* 맨 위 고정: ❌ 틀린 단어 모음 (영구 보존) */
     var wo = document.createElement('option');
     wo.value = WRONG_KEY;
-    wo.textContent = '❌ 틀린 단어 모음 (' + wrongList().length + '단어)';
+    wo.textContent = '❌ 틀린 단어 모음';
     sel.appendChild(wo);
     sets.forEach(function (s) {
       var o = document.createElement('option');
       o.value = s.id;
-      var dl = daysLeftOf(s);
-      o.textContent = (s.level === 'advanced' ? '📓 ' : '') + (s.label || s.id) + (s.unit ? ' · ' + s.unit : '') + (dl !== null ? ' · D-' + dl : '');
+      o.textContent = setChapterName(s);
       sel.appendChild(o);
     });
     /* 처음 열면 이번에 새로 올라온 단어장(맨 앞 업로드분)부터 — 심화 노트는 골라서 들어가요 */
@@ -1288,28 +1288,13 @@ body.nb{background:#E6E2D6;background-image:none}
 
   function renderSetInfo() {
     var d = SET.date || SET.id;
-    var verbs = WORDS.filter(function (w) { return w.forms; }).length;
     var exs = WORDS.filter(function (w) { return w.ex; }).length;
-    var dl = daysLeftOf(SET);
-    $('#prSetName').textContent = (isAdv(SET) ? '📓 ' : '') + (SET.label || SET.id);
-    $('#setInfo').textContent = '날짜 ' + d + ' · ' + WORDS.length + '단어 · 동사 ' + verbs + '개 3단 변화 포함' +
-      (exs ? ' · 예문 ' + exs + '개' : '') + (isAdv(SET) ? ' · 📓 심화 어휘 노트' : '') +
-      (SET.unit ? ' · ' + SET.unit : '') +
-      (SET.id === WRONG_KEY ? ' · ❌ 틀린 단어 영구 보존' : '') +
-      (dl !== null ? ' · ⏳ ' + SET.expiresAt + '까지(D-' + dl + ') 자동 정리' : '');
+    $('#prSetName').textContent = (isAdv(SET) ? '📓 ' : '') + setChapterName(SET);
+    $('#setInfo').textContent = setChapterName(SET) + ' · 날짜 ' + d +
+      (isAdv(SET) ? ' · 📓 심화 어휘 노트' : '') +
+      (SET.id === WRONG_KEY ? ' · ❌ 틀린 단어 영구 보존' : '');
     var prn = $('#prExNote');
     if (prn) prn.hidden = !exs;
-    var bd = $('#setBadge');
-    if (bd) {
-      if (dl !== null) {
-        bd.hidden = false;
-        bd.textContent = 'D-' + dl;
-        bd.title = SET.expiresAt + '까지 · ' + dl + '일 남음';
-        bd.classList.toggle('warn', dl <= 1);
-      } else { bd.hidden = true; }
-    }
-    var wb = $('#wrongBanner');
-    if (wb) wb.hidden = !(SET.id === WRONG_KEY);
   }
 
   /* ---------- 집계 ---------- */
@@ -1345,7 +1330,7 @@ body.nb{background:#E6E2D6;background-image:none}
     sRefreshCounts();
     var hs = $('#headSub');
     if (hs) {
-      hs.innerHTML = '<b>' + n + '단어</b> · 외운 단어 <b>' + k + '개</b>' +
+      hs.innerHTML = esc(setChapterName(SET)) + ' · 외운 단어 <b>' + k + '개</b>' +
         (h ? ' · <span class="hlpill">🖍️ ' + h + '</span>' : '');
     }
     var ls = $('#lastScore');
@@ -2748,7 +2733,7 @@ body.nb{background:#E6E2D6;background-image:none}
     if (!SET) return;
     sSetMode(sMode);
     sSetScope(sScope, true);
-    $('#sSetName').textContent = (SET.unit ? SET.unit + ' · ' : '') + (SET.label || SET.id);
+    $('#sSetName').textContent = setChapterName(SET);
     sRefreshCounts();
     sUpdateStart();
     sUpdateLast();

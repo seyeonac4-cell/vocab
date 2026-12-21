@@ -7,7 +7,7 @@
  *    마지막으로 본 화면을 보여 준다. 그래서 앱을 고쳐도 폰이 옛 화면에 묶이지 않는다.
  *  - 같은 출처(seyeonac4-cell.github.io)의 다른 경로(/pokemon-quest/ 등)는 절대 가로채지 않는다.
  */
-const CACHE_NAME = 'vocab-shell-v2';   /* v2: 2026-12-21 DAY 21~25 추가 · 7일 만료(D-day) · ❌ 틀린 단어 영구 모음 */
+const CACHE_NAME = 'vocab-shell-v3';   /* v3: 2026-12-21 21일(3주) 자동 만료 · D-day/빨간 배너 제거 · 챕터명 표시 */
 
 const SHELL_FILES = [
   './',
