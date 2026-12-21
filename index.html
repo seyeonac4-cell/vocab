@@ -518,6 +518,12 @@ body.nb{background:#E6E2D6;background-image:none}
 .pvforms .vlist div{break-inside:avoid}
 .pvforms .vlist b{font-family:"Nunito",sans-serif;font-weight:900}
 .pfoot-note{font-size:7.4pt;color:#444;margin-top:1.4mm;line-height:1.45}
+/* 7일 만료 배지 · 오답 단어 모음 */
+.set-badge{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,233,77,.95);color:#6B5100;border-radius:100px;padding:5px 9px;font-size:11.5px;font-weight:900;letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
+.set-badge.warn{background:#FFD2C9;color:#8A2A18}
+.set-badge[hidden]{display:none}
+.wrong-banner{display:flex;gap:7px;align-items:flex-start;background:#FFF1EE;border:2px solid #FFD2C9;border-radius:16px;padding:10px 12px;font-size:12px;font-weight:800;color:#8A2A18;margin-bottom:10px;line-height:1.5}
+.wrong-banner[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -529,6 +535,7 @@ body.nb{background:#E6E2D6;background-image:none}
     <div class="h-sub" id="headSub">불러오는 중…</div>
     <div class="setrow">
       <select id="setSel" aria-label="단어장 선택"></select>
+      <span class="set-badge" id="setBadge" hidden></span>
     </div>
     <div class="badge-inbox" id="inboxBadge">⏳ 새 단어장 분석 대기 중</div>
   </header>
@@ -564,6 +571,7 @@ body.nb{background:#E6E2D6;background-image:none}
 
     <!-- ① 암기 카드 -->
     <section class="pane" id="pane-card">
+      <div class="wrong-banner" id="wrongBanner" hidden>❌ <span><b>틀린 단어 모음</b> — 시험·문장·받아쓰기·헷갈려요에서 틀린 단어가 저절로 모여요. 다 외운 단어는 <b>외웠어요(삭제)</b> 버튼으로 직접 뺄 수 있어요. 단어장이 7일 지나 사라져도 여기 남은 단어는 그대로예요.</span></div>
       <button type="button" class="focusbar" id="focusBtn">
         <span class="fb-t">🖍️ 형광펜 단어 <b id="fbCount">0</b>개만 집중 암기</span><span class="arrow">→</span>
       </button>
@@ -933,6 +941,8 @@ body.nb{background:#E6E2D6;background-image:none}
 
   var DATA = null, SET = null, WORDS = [];
   var prog = {}, pref = {}, lastQuiz = {}, lastDict = {};
+  var LS_WRONG = 'yunjin_vocab_wrong_v1';
+  var WRONG = {}, WRONG_KEY = '__wrong__', WRONG_DB = DB + '/vocab_wrong';
   var cardFilter = 'all', cardIdx = 0, curTab = 'card';
   var quiz = null;
   var pushTimer = null;
@@ -1023,6 +1033,109 @@ body.nb{background:#E6E2D6;background-image:none}
   function norm(s) { return String(s || '').toLowerCase().replace(/[\s\-_.]/g, '').replace(/[.,!?]/g, ''); }
   function koClean(s) { return String(s || '').replace(/\*/g, '').trim(); }
 
+  /* ---------- 7일 자동 만료 · ❌ 틀린 단어 영구 모음 ---------- */
+  function pad2(n) { return String(n).padStart(2, '0'); }
+  function todayStr() { var n = new Date(); return n.getFullYear() + '-' + pad2(n.getMonth() + 1) + '-' + pad2(n.getDate()); }
+  function isPermanentSet(s) { return !!(s && (s.level === 'advanced' || s.id === WRONG_KEY || s.permanent)); }
+  function daysLeftOf(s) {
+    if (!s || !s.expiresAt || isPermanentSet(s)) return null;
+    var e = new Date(String(s.expiresAt).slice(0, 10) + 'T00:00:00');
+    if (isNaN(e.getTime())) return null;
+    var t = new Date(); t.setHours(0, 0, 0, 0);
+    return Math.round((e.getTime() - t.getTime()) / 86400000);
+  }
+  function isExpiredSet(s) { var d = daysLeftOf(s); return d !== null && d < 0; }
+  function wkey(w) { return String((w && w.en) || '').toLowerCase().replace(/\s+/g, ' ').trim(); }
+  function wrongList() {
+    return Object.keys(WRONG).map(function (k) { return WRONG[k]; })
+      .filter(function (x) { return x && x.en; })
+      .sort(function (a, b) { return (b.lastWrongTs || 0) - (a.lastWrongTs || 0); });
+  }
+  function wrongSetObj() {
+    return { id: WRONG_KEY, label: '틀린 단어 모음', unit: '', title: '❌ 틀린 단어 모음', date: todayStr(),
+             words: wrongList(), wrongSet: true, permanent: true };
+  }
+  function updateWrongOption() {
+    var sel = $('#setSel'); if (!sel) return;
+    var o = sel.querySelector('option[value="' + WRONG_KEY + '"]');
+    if (o) o.textContent = '❌ 틀린 단어 모음 (' + wrongList().length + '단어)';
+  }
+  function pushWrongEntry(k, entry) {
+    try {
+      fetch(WRONG_DB + '/' + encodeURIComponent(k) + '.json', {
+        method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(entry)
+      }).catch(function () {});
+    } catch (e) { /* 오프라인 무시 */ }
+  }
+  function pullWrong() {
+    try {
+      fetch(WRONG_DB + '.json', { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (rem) {
+          if (!rem || typeof rem !== 'object') return;
+          var changed = false;
+          Object.keys(rem).forEach(function (k) {
+            var r = rem[k]; if (!r || !r.en) return;
+            var loc = WRONG[k];
+            if (!loc || (r.wrongCount || 0) > (loc.wrongCount || 0) || ((r.lastWrongTs || 0) > (loc.lastWrongTs || 0))) {
+              WRONG[k] = r; changed = true;
+            }
+          });
+          if (changed) {
+            saveLS(LS_WRONG, WRONG); updateWrongOption();
+            if (SET && SET.id === WRONG_KEY) refreshWrongSet();
+          }
+        }).catch(function () {});
+    } catch (e) { /* 무시 */ }
+  }
+  function recordWrongWord(w, set, how) {
+    if (!w || !w.en) return;
+    var k = wkey(w); if (!k) return;
+    var cur = WRONG[k] || {};
+    var fromWrongSet = !!(set && set.id === WRONG_KEY);
+    var src = fromWrongSet ? (cur.source || '') : ((set && (set.unit || set.label || set.id)) || cur.source || '');
+    var srcId = fromWrongSet ? (cur.sourceId || '') : ((set && set.id) || cur.sourceId || '');
+    var ent = {
+      en: w.en, no: w.no || cur.no || null,
+      ipa: (w.ipa !== undefined ? w.ipa : cur.ipa) || null,
+      pos: w.pos || cur.pos || '', ko: w.ko || cur.ko || '',
+      forms: (w.forms !== undefined ? w.forms : (cur.forms || null)),
+      ex: w.ex || cur.ex || '', exKo: w.exKo || cur.exKo || '',
+      exs: (w.exs && w.exs.length) ? w.exs : (cur.exs || []),
+      source: src, sourceId: srcId,
+      wrongCount: (cur.wrongCount || 0) + 1,
+      firstWrongAt: cur.firstWrongAt || todayStr(),
+      lastWrongAt: todayStr(), lastWrongTs: Date.now(),
+      how: how || cur.how || ''
+    };
+    if (w.phr || cur.phr) ent.phr = w.phr || cur.phr;
+    if (w.rel || cur.rel) ent.rel = w.rel || cur.rel;
+    if (w.tip || cur.tip) ent.tip = w.tip || cur.tip;
+    WRONG[k] = ent;
+    saveLS(LS_WRONG, WRONG);
+    pushWrongEntry(k, ent);
+    updateWrongOption();
+    if (SET && SET.id === WRONG_KEY) refreshWrongSet();
+  }
+  function removeWrongWord(w) {
+    if (!w || !w.en) return;
+    var k = wkey(w); if (!WRONG[k]) return;
+    delete WRONG[k];
+    saveLS(LS_WRONG, WRONG);
+    try {
+      fetch(WRONG_DB + '/' + encodeURIComponent(k) + '.json', { method: 'DELETE' }).catch(function () {});
+    } catch (e) { /* 무시 */ }
+    updateWrongOption();
+    if (SET && SET.id === WRONG_KEY) refreshWrongSet();
+  }
+  function refreshWrongSet() {
+    if (!SET || SET.id !== WRONG_KEY) return;
+    SET.words = wrongList(); WORDS = SET.words;
+    if (cardIdx >= WORDS.length) cardIdx = 0;
+    renderSetInfo(); refreshCounts(); renderCard(true);
+    sRefreshCounts(); sUpdateStart();
+  }
+
   /* ---------- 소리 ---------- */
   var VOICE = null, KVOICE = null;
   function pickVoice() {
@@ -1090,7 +1203,11 @@ body.nb{background:#E6E2D6;background-image:none}
 
   function boot(d) {
     DATA = d || {};
-    var sets = (DATA.sets || []).filter(function (s) { return s && s.words && s.words.length; });
+    WRONG = loadLS(LS_WRONG, {}) || {};
+    var allSets = (DATA.sets || []).filter(function (s) { return s && s.words && s.words.length; });
+    /* 7일 지난 업로드 단어장은 자동으로 목록에서 제외 (심화 ①~④ 등 상시 세트는 그대로) */
+    var sets = allSets.filter(function (s) { return !isExpiredSet(s); });
+    DATA.__expired = allSets.filter(isExpiredSet);
     if (!sets.length) {
       $('#headSub').textContent = '아직 단어장이 없어요';
       $('#fWord').textContent = '단어 없음';
@@ -1108,19 +1225,25 @@ body.nb{background:#E6E2D6;background-image:none}
 
     var sel = $('#setSel');
     sel.innerHTML = '';
+    /* 맨 위 고정: ❌ 틀린 단어 모음 (영구 보존) */
+    var wo = document.createElement('option');
+    wo.value = WRONG_KEY;
+    wo.textContent = '❌ 틀린 단어 모음 (' + wrongList().length + '단어)';
+    sel.appendChild(wo);
     sets.forEach(function (s) {
       var o = document.createElement('option');
       o.value = s.id;
-      o.textContent = (s.level === 'advanced' ? '📓 ' : '') + (s.label || s.id) + (s.unit ? ' · ' + s.unit : '');
+      var dl = daysLeftOf(s);
+      o.textContent = (s.level === 'advanced' ? '📓 ' : '') + (s.label || s.id) + (s.unit ? ' · ' + s.unit : '') + (dl !== null ? ' · D-' + dl : '');
       sel.appendChild(o);
     });
-    /* 처음 열면 학원 단어장(가장 최근 것)부터 — 심화 노트는 골라서 들어가요 */
+    /* 처음 열면 이번에 새로 올라온 단어장(맨 앞 업로드분)부터 — 심화 노트는 골라서 들어가요 */
     var acad = sets.filter(function (s) { return s.level !== 'advanced'; });
-    var newest = (acad.length ? acad[acad.length - 1] : sets[sets.length - 1]).id;
-    var want = newest;
+    var defaultId = (acad.length ? acad[0] : sets[sets.length - 1]).id;
+    var want = defaultId;
     /* 단어장 데이터가 새로 올라오면(updated 가 바뀌면) 새 세트로 한 번 열어 주고,
        그 뒤로는 아이가 마지막으로 고른 세트를 그대로 기억해요 */
-    if (pref.setId && DATA.__byId[pref.setId] && pref.dataStamp === (DATA.updated || '')) {
+    if (pref.setId && (pref.setId === WRONG_KEY || DATA.__byId[pref.setId]) && pref.dataStamp === (DATA.updated || '')) {
       want = pref.setId;
     }
     sel.value = want;
@@ -1134,12 +1257,18 @@ body.nb{background:#E6E2D6;background-image:none}
     });
 
     selectSet(want);
+    pullWrong();
     refreshInbox();
     setInterval(refreshInbox, 60000);
   }
 
   function selectSet(id) {
-    SET = DATA.__byId[id] || DATA.sets[0];
+    if (id === WRONG_KEY) {
+      SET = wrongSetObj();
+    } else {
+      SET = DATA.__byId[id] || DATA.sets[0];
+      if (isExpiredSet(SET)) SET = DATA.sets[0];
+    }
     WORDS = SET.words || [];
     pref.setId = SET.id; pref.dataStamp = DATA.updated || ''; saveLS(LS_PREF, pref);
     cardIdx = 0; cardFilter = 'all';
@@ -1161,12 +1290,26 @@ body.nb{background:#E6E2D6;background-image:none}
     var d = SET.date || SET.id;
     var verbs = WORDS.filter(function (w) { return w.forms; }).length;
     var exs = WORDS.filter(function (w) { return w.ex; }).length;
+    var dl = daysLeftOf(SET);
     $('#prSetName').textContent = (isAdv(SET) ? '📓 ' : '') + (SET.label || SET.id);
     $('#setInfo').textContent = '날짜 ' + d + ' · ' + WORDS.length + '단어 · 동사 ' + verbs + '개 3단 변화 포함' +
       (exs ? ' · 예문 ' + exs + '개' : '') + (isAdv(SET) ? ' · 📓 심화 어휘 노트' : '') +
-      (SET.unit ? ' · ' + SET.unit : '');
+      (SET.unit ? ' · ' + SET.unit : '') +
+      (SET.id === WRONG_KEY ? ' · ❌ 틀린 단어 영구 보존' : '') +
+      (dl !== null ? ' · ⏳ ' + SET.expiresAt + '까지(D-' + dl + ') 자동 정리' : '');
     var prn = $('#prExNote');
     if (prn) prn.hidden = !exs;
+    var bd = $('#setBadge');
+    if (bd) {
+      if (dl !== null) {
+        bd.hidden = false;
+        bd.textContent = 'D-' + dl;
+        bd.title = SET.expiresAt + '까지 · ' + dl + '일 남음';
+        bd.classList.toggle('warn', dl <= 1);
+      } else { bd.hidden = true; }
+    }
+    var wb = $('#wrongBanner');
+    if (wb) wb.hidden = !(SET.id === WRONG_KEY);
   }
 
   /* ---------- 집계 ---------- */
@@ -1236,7 +1379,9 @@ body.nb{background:#E6E2D6;background-image:none}
       $('#fWord').textContent = '없음';
       $('#fPos').textContent = '—'; $('#bPos').textContent = '—';
       $('#bKo').textContent = cardFilter === 'hl' ? '형광펜 단어가 아직 없어요'
-        : cardFilter === 'unsure' ? '헷갈린 단어가 아직 없어요 👍' : '외운 단어가 아직 없어요';
+        : cardFilter === 'unsure' ? '헷갈린 단어가 아직 없어요 👍'
+        : (SET && SET.id === WRONG_KEY) ? '틀린 단어가 아직 없어요 · 시험에서 틀린 단어가 여기 모여요'
+        : '외운 단어가 아직 없어요';
       $('#bForms').textContent = ''; $('#bWord').textContent = '';
       $('#fcIdx').textContent = '0';
       fl.classList.remove('hl');
@@ -1261,7 +1406,12 @@ body.nb{background:#E6E2D6;background-image:none}
     var hb = $('#fcHl');
     hb.classList.toggle('on', isHl);
     hb.textContent = isHl ? '🖍️ 형광펜 켜짐' : '🖍️ 형광펜';
-    $('#fcTip').textContent = cardFilter === 'hl' ? '형광펜 단어만 모아 봐요. 다 외웠으면 🖍️ 를 눌러 지워 주세요.'
+    var kb = $('#fcKnown');
+    if (kb) kb.textContent = (SET && SET.id === WRONG_KEY) ? '외웠어요(삭제) ✅' : '외웠어요 ✅';
+    $('#fcTip').textContent = (SET && SET.id === WRONG_KEY)
+      ? '❌ ' + (w.source || '틀린 단어') + '에서 틀림 · ' + (w.wrongCount || 1) + '번 틀림' +
+        (w.lastWrongAt ? ' · 마지막 ' + w.lastWrongAt : '') + ' · 다 외웠으면 [외웠어요(삭제)]를 눌러 주세요.'
+      : cardFilter === 'hl' ? '형광펜 단어만 모아 봐요. 다 외웠으면 🖍️ 를 눌러 지워 주세요.'
       : cardFilter === 'unsure' ? '헷갈린 단어만 모아 봐요. 외우면 ✅ 를 눌러 주세요.'
       : cardFilter === 'known' ? '외운 단어만 모아 봐요.'
       : '틀린 단어는 시험 볼 때 자동으로 🖍️ 형광펜이 칠해져요.';
@@ -1289,6 +1439,12 @@ body.nb{background:#E6E2D6;background-image:none}
   $('#fcKnown').addEventListener('click', function () {
     var list = cardList(); if (!list.length) return;
     var w = list[cardIdx];
+    if (SET && SET.id === WRONG_KEY) {
+      if (!window.confirm('"' + w.en + '"을(를) 틀린 단어 모음에서 뺄까요?\n(완전히 외웠을 때만 눌러 주세요)')) return;
+      removeWrongWord(w);
+      sfxOK();
+      return;
+    }
     setMark(w, markOf(w) === 'known' ? null : 'known');
     sfxOK();
     setTimeout(function () { stepCard(1); }, 160);
@@ -1296,7 +1452,9 @@ body.nb{background:#E6E2D6;background-image:none}
   $('#fcUnsure').addEventListener('click', function () {
     var list = cardList(); if (!list.length) return;
     var w = list[cardIdx];
-    setMark(w, markOf(w) === 'unsure' ? null : 'unsure');
+    var wasUnsure = markOf(w) === 'unsure';
+    setMark(w, wasUnsure ? null : 'unsure');
+    if (!wasUnsure) recordWrongWord(w, SET, 'card-unsure');
     if (!hlOf(w)) setHl(w, true);
     sfxNo();
     setTimeout(function () { stepCard(1); }, 160);
@@ -1765,6 +1923,7 @@ body.nb{background:#E6E2D6;background-image:none}
         '<small>정답: <b class="en">' + it.w.en + '</b> · ' + koClean(it.w.ko) + '</small>' +
         (wasHl ? '<small>🖍️ 형광펜 단어라 계속 표시해 둘게요</small>' : '<small>🖍️ 형광펜으로 표시해 뒀어요</small>');
       quiz.wrong.push({ w: it.w, given: String(given || '').trim() });
+      recordWrongWord(it.w, SET, 'quiz:' + quiz.mode);
       if (window.Weakness && SET) {
         Weakness.record('vocab', 'yunjin', vocabConcept(), false, {
           q: (quiz.mode === 'en2ko' ? it.w.en : koClean(it.w.ko)),
@@ -2076,6 +2235,7 @@ body.nb{background:#E6E2D6;background-image:none}
       if (!dict.prior[w.en]) dict.prior[w.en] = { hl: hlOf(w), mark: markOf(w) };
       if (markOf(w) !== 'unsure') setMark(w, 'unsure');
       if (!hlOf(w)) setHl(w, true);
+      recordWrongWord(w, SET, 'dictation');
       if (window.Weakness && SET) {
         var cid = vocabConceptFor(true);
         if (cid) Weakness.evidence('vocab', 'yunjin', cid, 'dict:' + SET.id + ':' + w.en, { q: w.en, given: '받아쓰기에서 틀림' });
@@ -2795,6 +2955,7 @@ body.nb{background:#E6E2D6;background-image:none}
         '<small>정답: <b class="en">' + esc(s.en) + '</b></small><small>' + esc(s.ko) + '</small>' +
         (String(given || '').trim() ? '<small>내 답: ' + esc(String(given).trim()) + '</small>' : '');
       splay.wrong.push({ w: w, s: s, given: String(given || '').trim() });
+      recordWrongWord(w, SET, 'sentence:' + splay.mode);
       if (window.Weakness && SET) Weakness.record('vocab', 'yunjin', sConcept(), false, { q: s.en, given: String(given || '').trim() });
       setMark(w, 'unsure');
       setHl(w, true);

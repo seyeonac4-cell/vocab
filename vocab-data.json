@@ -1,3478 +1,3455 @@
 {
-  "updated": "2026-12-17",
-  "sets": [
+ "updated": "2026-12-21",
+ "sets": [
+  {
+   "id": "2026-12-21-day21",
+   "label": "12월 21일 · 24단어 + 문장 37",
+   "date": "2026-12-21",
+   "uploadedAt": "2026-12-21",
+   "expiresAt": "2026-12-28",
+   "unit": "DAY 21",
+   "title": "DAY 21",
+   "source": "능률 VOCA · DAY 21 (p.130~135, 0481~0504) — 문장까지 시험 범위",
+   "words": [
     {
-      "id": "2026-11-17",
-      "label": "11월 17일 · 32단어",
-      "date": "2026-11-17",
-      "unit": "1차 단어장",
-      "title": "Vocabulary Test",
-      "words": [
-        {
-          "en": "stressed out",
-          "pos": "adj.",
-          "ko": "스트레스가 쌓인",
-          "forms": null
-        },
-        {
-          "en": "homework",
-          "pos": "n.",
-          "ko": "숙제, 과제",
-          "forms": null
-        },
-        {
-          "en": "finish",
-          "pos": "v.",
-          "ko": "마치다, 끝내다",
-          "forms": "finish – finished – finished"
-        },
-        {
-          "en": "pack",
-          "pos": "v.",
-          "ko": "짐을 싸다",
-          "forms": "pack – packed – packed"
-        },
-        {
-          "en": "move",
-          "pos": "v.",
-          "ko": "움직이다; *이사하다",
-          "forms": "move – moved – moved"
-        },
-        {
-          "en": "awesome",
-          "pos": "adj.",
-          "ko": "멋진",
-          "forms": null
-        },
-        {
-          "en": "definitely",
-          "pos": "adv.",
-          "ko": "분명히",
-          "forms": null
-        },
-        {
-          "en": "jog",
-          "pos": "n.",
-          "ko": "조깅",
-          "forms": null
-        },
-        {
-          "en": "remodel",
-          "pos": "v.",
-          "ko": "(건축물을) 개조하다",
-          "forms": "remodel – remodeled – remodeled"
-        },
-        {
-          "en": "replace",
-          "pos": "v.",
-          "ko": "대체하다; *바꾸다",
-          "forms": "replace – replaced – replaced"
-        },
-        {
-          "en": "decide",
-          "pos": "v.",
-          "ko": "결정하다",
-          "forms": "decide – decided – decided"
-        },
-        {
-          "en": "repaint",
-          "pos": "v.",
-          "ko": "다시 칠하다",
-          "forms": "repaint – repainted – repainted"
-        },
-        {
-          "en": "cabinet",
-          "pos": "n.",
-          "ko": "보관장, 캐비닛",
-          "forms": null
-        },
-        {
-          "en": "handy",
-          "pos": "adj.",
-          "ko": "유용한; *손재주가 있는",
-          "forms": null
-        },
-        {
-          "en": "fix",
-          "pos": "v.",
-          "ko": "고치다",
-          "forms": "fix – fixed – fixed"
-        },
-        {
-          "en": "broken",
-          "pos": "adj.",
-          "ko": "깨진; *고장 난",
-          "forms": null
-        },
-        {
-          "en": "screwdriver",
-          "pos": "n.",
-          "ko": "나사돌리개, 드라이버",
-          "forms": null
-        },
-        {
-          "en": "hammer",
-          "pos": "n.",
-          "ko": "망치",
-          "forms": null
-        },
-        {
-          "en": "sunlight",
-          "pos": "n.",
-          "ko": "햇빛",
-          "forms": null
-        },
-        {
-          "en": "stream",
-          "pos": "v.",
-          "ko": "계속 흐르다",
-          "forms": "stream – streamed – streamed"
-        },
-        {
-          "en": "sunset",
-          "pos": "n.",
-          "ko": "일몰",
-          "forms": null
-        },
-        {
-          "en": "brand-new",
-          "pos": "adj.",
-          "ko": "완전히 새로운",
-          "forms": null
-        },
-        {
-          "en": "appliance",
-          "pos": "n.",
-          "ko": "기기",
-          "forms": null
-        },
-        {
-          "en": "state-of-the-art",
-          "pos": "adj.",
-          "ko": "최신의",
-          "forms": null
-        },
-        {
-          "en": "refrigerator",
-          "pos": "n.",
-          "ko": "냉장고",
-          "forms": null
-        },
-        {
-          "en": "bathtub",
-          "pos": "n.",
-          "ko": "욕조",
-          "forms": null
-        },
-        {
-          "en": "electronic",
-          "pos": "adj.",
-          "ko": "전자(기)의",
-          "forms": null
-        },
-        {
-          "en": "plenty of",
-          "pos": "adj.",
-          "ko": "많은",
-          "forms": null
-        },
-        {
-          "en": "notice",
-          "pos": "v.",
-          "ko": "알아채다",
-          "forms": "notice – noticed – noticed"
-        },
-        {
-          "en": "clear",
-          "pos": "adj.",
-          "ko": "분명한; *훤히 뚫린",
-          "forms": null
-        },
-        {
-          "en": "view",
-          "pos": "n.",
-          "ko": "경관, 전망",
-          "forms": null
-        },
-        {
-          "en": "charming",
-          "pos": "adj.",
-          "ko": "매력적인",
-          "forms": null
-        }
-      ]
+     "no": "0481",
+     "en": "pedal",
+     "ipa": "[pédl]",
+     "pos": "n.",
+     "ko": "(자전거·자동차 등의) 페달",
+     "forms": null,
+     "ex": "I can't reach the bicycle pedals.",
+     "exKo": "나는 자전거 페달에 발이 닿지 않는다.",
+     "exs": [
+      {
+       "en": "I can't reach the bicycle pedals.",
+       "ko": "나는 자전거 페달에 발이 닿지 않는다.",
+       "hide": "pedals",
+       "tag": null
+      }
+     ]
     },
     {
-      "id": "2026-11-19",
-      "label": "11월 19일 · 32단어",
-      "date": "2026-11-19",
-      "unit": "Unit 2 Weekend",
-      "title": "Vocabulary Test",
-      "words": [
-        {
-          "en": "excited",
-          "pos": "adj.",
-          "ko": "홍분한, 신난",
-          "forms": null
-        },
-        {
-          "en": "trip",
-          "pos": "n.",
-          "ko": "여행",
-          "forms": null
-        },
-        {
-          "en": "hardly",
-          "pos": "adv.",
-          "ko": "거의 ~아니다[없다]",
-          "forms": null
-        },
-        {
-          "en": "chance",
-          "pos": "n.",
-          "ko": "가능성; *기회",
-          "forms": null
-        },
-        {
-          "en": "surf",
-          "pos": "v.",
-          "ko": "파도타기를 하다",
-          "forms": "surf – surfed – surfed"
-        },
-        {
-          "en": "rent",
-          "pos": "v.",
-          "ko": "세내다; *빌리다",
-          "forms": "rent – rented – rented"
-        },
-        {
-          "en": "allow",
-          "pos": "v.",
-          "ko": "허락하다, 승인하다",
-          "forms": "allow – allowed – allowed"
-        },
-        {
-          "en": "stand up",
-          "pos": "v.",
-          "ko": "(자리에서) 일어서다",
-          "forms": "stand up – stood up – stood up"
-        },
-        {
-          "en": "seafood",
-          "pos": "n.",
-          "ko": "해산물, 해물요리",
-          "forms": null
-        },
-        {
-          "en": "various",
-          "pos": "adj.",
-          "ko": "다양한",
-          "forms": null
-        },
-        {
-          "en": "eager",
-          "pos": "adj.",
-          "ko": "열망하는, 간절히 바라는",
-          "forms": null
-        },
-        {
-          "en": "hurry",
-          "pos": "n.",
-          "ko": "서두름",
-          "forms": null
-        },
-        {
-          "en": "late",
-          "pos": "adj.",
-          "ko": "늦은",
-          "forms": null
-        },
-        {
-          "en": "join",
-          "pos": "v.",
-          "ko": "가입하다, 동참하다",
-          "forms": "join – joined – joined"
-        },
-        {
-          "en": "leave",
-          "pos": "v.",
-          "ko": "떠나다",
-          "forms": "leave – left – left"
-        },
-        {
-          "en": "curfew",
-          "pos": "n.",
-          "ko": "통금(시간)",
-          "forms": null
-        },
-        {
-          "en": "lose track of",
-          "pos": "v.",
-          "ko": "~을 놓치다",
-          "forms": "lose track of – lost track of – lost track of"
-        },
-        {
-          "en": "fault",
-          "pos": "n.",
-          "ko": "잘못",
-          "forms": null
-        },
-        {
-          "en": "stay",
-          "pos": "v.",
-          "ko": "머무르다",
-          "forms": "stay – stayed – stayed"
-        },
-        {
-          "en": "update",
-          "pos": "n.",
-          "ko": "갱신, 업데이트",
-          "forms": null
-        },
-        {
-          "en": "community",
-          "pos": "n.",
-          "ko": "지역 사회",
-          "forms": null
-        },
-        {
-          "en": "space",
-          "pos": "n.",
-          "ko": "공간",
-          "forms": null
-        },
-        {
-          "en": "rust",
-          "pos": "v.",
-          "ko": "녹이 슬다",
-          "forms": "rust – rusted – rusted"
-        },
-        {
-          "en": "dangerous",
-          "pos": "adj.",
-          "ko": "위험한",
-          "forms": null
-        },
-        {
-          "en": "sidewalk",
-          "pos": "n.",
-          "ko": "인도, 보도",
-          "forms": null
-        },
-        {
-          "en": "crack",
-          "pos": "v.",
-          "ko": "금이 가다",
-          "forms": "crack – cracked – cracked"
-        },
-        {
-          "en": "parking lot",
-          "pos": "n.",
-          "ko": "주차장",
-          "forms": null
-        },
-        {
-          "en": "entire",
-          "pos": "adj.",
-          "ko": "전체의",
-          "forms": null
-        },
-        {
-          "en": "facelift",
-          "pos": "n.",
-          "ko": "(건물의) 외장 개조",
-          "forms": null
-        },
-        {
-          "en": "expand",
-          "pos": "v.",
-          "ko": "확대시키다",
-          "forms": "expand – expanded – expanded"
-        },
-        {
-          "en": "equipment",
-          "pos": "n.",
-          "ko": "장비",
-          "forms": null
-        },
-        {
-          "en": "construction",
-          "pos": "n.",
-          "ko": "건설, 공사",
-          "forms": null
-        }
-      ]
+     "no": "0482",
+     "en": "equally",
+     "ipa": "[íːkwəli]",
+     "pos": "adv.",
+     "ko": "1. 똑같이, 동등하게 2. 균등하게",
+     "forms": null,
+     "ex": "A healthy body and a healthy mind are equally important.",
+     "exKo": "건강한 신체와 건강한 정신은 똑같이 중요하다.",
+     "exs": [
+      {
+       "en": "A healthy body and a healthy mind are equally important.",
+       "ko": "건강한 신체와 건강한 정신은 똑같이 중요하다.",
+       "hide": "equally",
+       "tag": null
+      },
+      {
+       "en": "They shared the work equally.",
+       "ko": "그들은 일을 균등하게 나누었다.",
+       "hide": "equally",
+       "tag": null
+      }
+     ],
+     "rel": "equal 0397 형 동일한, 같은; 평등한"
     },
     {
-      "id": "2026-11-23",
-      "label": "11월 23일 · 24단어",
-      "date": "2026-11-23",
-      "unit": "DAY 09",
-      "title": "Vocabulary Test — DAY 09",
-      "words": [
-        {
-          "en": "member",
-          "pos": "n.",
-          "ko": "회원, 일원",
-          "forms": null
-        },
-        {
-          "en": "serious",
-          "pos": "adj.",
-          "ko": "심각한; *진지한",
-          "forms": null
-        },
-        {
-          "en": "afraid",
-          "pos": "adj.",
-          "ko": "두려워하는; *걱정하는",
-          "forms": null
-        },
-        {
-          "en": "dessert",
-          "pos": "n.",
-          "ko": "디저트, 후식",
-          "forms": null
-        },
-        {
-          "en": "toothache",
-          "pos": "n.",
-          "ko": "치통",
-          "forms": null
-        },
-        {
-          "en": "effect",
-          "pos": "n.",
-          "ko": "영향; *결과",
-          "forms": null
-        },
-        {
-          "en": "skillful",
-          "pos": "adj.",
-          "ko": "숙련된, 능숙한",
-          "forms": null
-        },
-        {
-          "en": "silence",
-          "pos": "n.",
-          "ko": "고요, 정적; *침묵",
-          "forms": null
-        },
-        {
-          "en": "stomach",
-          "pos": "n.",
-          "ko": "위, 배",
-          "forms": null
-        },
-        {
-          "en": "print",
-          "pos": "v.",
-          "ko": "인쇄하다; *출판하다",
-          "forms": "print – printed – printed"
-        },
-        {
-          "en": "safely",
-          "pos": "adv.",
-          "ko": "안전하게, 무사히",
-          "forms": null
-        },
-        {
-          "en": "importance",
-          "pos": "n.",
-          "ko": "중요성",
-          "forms": null
-        },
-        {
-          "en": "review",
-          "pos": "v./n.",
-          "ko": "검토하다, 복습하다; *검토",
-          "forms": "review – reviewed – reviewed"
-        },
-        {
-          "en": "strange",
-          "pos": "adj.",
-          "ko": "이상한; *낯선",
-          "forms": null
-        },
-        {
-          "en": "burn",
-          "pos": "v.",
-          "ko": "타다, 태우다",
-          "forms": "burn – burned – burned"
-        },
-        {
-          "en": "talented",
-          "pos": "adj.",
-          "ko": "재능 있는, 유능한",
-          "forms": null
-        },
-        {
-          "en": "bare",
-          "pos": "adj.",
-          "ko": "벌거벗은, 살을 드러낸",
-          "forms": null
-        },
-        {
-          "en": "housework",
-          "pos": "n.",
-          "ko": "집안일, 가사",
-          "forms": null
-        },
-        {
-          "en": "however",
-          "pos": "adv.",
-          "ko": "그러나, 그렇지만",
-          "forms": null
-        },
-        {
-          "en": "accept",
-          "pos": "v.",
-          "ko": "받아들이다, 수락하다",
-          "forms": "accept – accepted – accepted"
-        },
-        {
-          "en": "mark",
-          "pos": "n./v.",
-          "ko": "자국, 표시; *표시하다",
-          "forms": "mark – marked – marked"
-        },
-        {
-          "en": "not ... anymore",
-          "pos": "phr.",
-          "ko": "더 이상 ~않다",
-          "forms": null
-        },
-        {
-          "en": "pass through",
-          "pos": "phr.",
-          "ko": "지나가다, 통과하다",
-          "forms": null
-        },
-        {
-          "en": "in fact",
-          "pos": "phr.",
-          "ko": "사실은",
-          "forms": null
-        }
-      ]
+     "no": "0483",
+     "en": "action",
+     "ipa": "[ǽkʃən]",
+     "pos": "n.",
+     "ko": "1. 행동, 조치 2. 행위, 동작",
+     "forms": null,
+     "ex": "We need to take action soon.",
+     "exKo": "우리는 조만간 조치를 취해야 한다.",
+     "exs": [
+      {
+       "en": "We need to take action soon.",
+       "ko": "우리는 조만간 조치를 취해야 한다.",
+       "hide": "action",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "a quick action",
+       "ko": "빠른 동작"
+      }
+     ],
+     "rel": "act 동 행동하다 · 명 행동, 행위"
     },
     {
-      "id": "2026-11-25",
-      "label": "11월 25일 · 24단어",
-      "date": "2026-11-25",
-      "unit": "DAY 10",
-      "title": "Vocabulary Test · DAY 10",
-      "words": [
-        {
-          "en": "return",
-          "pos": "v.",
-          "ko": "돌아가다, 돌려주다; *돌아감, 귀환",
-          "forms": "return – returned – returned"
-        },
-        {
-          "en": "press",
-          "pos": "v.",
-          "ko": "누르다; *언론, 신문",
-          "forms": "press – pressed – pressed"
-        },
-        {
-          "en": "focus",
-          "pos": "v.",
-          "ko": "집중하다, 집중시키다; *초점, 중점",
-          "forms": "focus – focused – focused"
-        },
-        {
-          "en": "dictionary",
-          "pos": "n.",
-          "ko": "사전",
-          "forms": null
-        },
-        {
-          "en": "allow",
-          "pos": "v.",
-          "ko": "허락하다, 허용하다",
-          "forms": "allow – allowed – allowed"
-        },
-        {
-          "en": "breathe",
-          "pos": "v.",
-          "ko": "숨 쉬다, 호흡하다",
-          "forms": "breathe – breathed – breathed"
-        },
-        {
-          "en": "trash",
-          "pos": "n.",
-          "ko": "쓰레기",
-          "forms": null
-        },
-        {
-          "en": "success",
-          "pos": "n.",
-          "ko": "성공, 성과",
-          "forms": null
-        },
-        {
-          "en": "rise",
-          "pos": "v.",
-          "ko": "오르다, 상승하다, 일어나다",
-          "forms": "rise – rose – risen"
-        },
-        {
-          "en": "topic",
-          "pos": "n.",
-          "ko": "주제, 화제",
-          "forms": null
-        },
-        {
-          "en": "scare",
-          "pos": "v.",
-          "ko": "겁주다, 겁나게 하다",
-          "forms": "scare – scared – scared"
-        },
-        {
-          "en": "step",
-          "pos": "n.",
-          "ko": "(발)걸음, 조치, 단계",
-          "forms": null
-        },
-        {
-          "en": "cooking",
-          "pos": "n.",
-          "ko": "요리(하기); *요리(용)의",
-          "forms": null
-        },
-        {
-          "en": "anger",
-          "pos": "n.",
-          "ko": "화, 분노",
-          "forms": null
-        },
-        {
-          "en": "own",
-          "pos": "adj.",
-          "ko": "자기 자신의; *소유하다",
-          "forms": "own – owned – owned"
-        },
-        {
-          "en": "praise",
-          "pos": "v.",
-          "ko": "칭찬하다; *칭찬, 찬양",
-          "forms": "praise – praised – praised"
-        },
-        {
-          "en": "continue",
-          "pos": "v.",
-          "ko": "계속되다, 계속하다",
-          "forms": "continue – continued – continued"
-        },
-        {
-          "en": "wooden",
-          "pos": "adj.",
-          "ko": "나무로 된, 목재의",
-          "forms": null
-        },
-        {
-          "en": "certain",
-          "pos": "adj.",
-          "ko": "확실한, 확신하는, 특정한",
-          "forms": null
-        },
-        {
-          "en": "less",
-          "pos": "adj.",
-          "ko": "더 적은, 덜한; *더 적게, 덜하게",
-          "forms": null
-        },
-        {
-          "en": "entire",
-          "pos": "adj.",
-          "ko": "전체의",
-          "forms": null
-        },
-        {
-          "en": "at least",
-          "pos": "phr.",
-          "ko": "적어도, 최소한",
-          "forms": null
-        },
-        {
-          "en": "no longer",
-          "pos": "phr.",
-          "ko": "더 이상 ~않다",
-          "forms": null
-        },
-        {
-          "en": "look up",
-          "pos": "phr.",
-          "ko": "찾아보다; *올려다보다",
-          "forms": null
-        }
-      ]
+     "no": "0484",
+     "en": "sore",
+     "ipa": "[sɔːr]",
+     "pos": "adj.",
+     "ko": "아픈, 따가운",
+     "forms": null,
+     "ex": "I can't walk because my feet are sore.",
+     "exKo": "나는 발이 아파서 걸을 수가 없다.",
+     "exs": [
+      {
+       "en": "I can't walk because my feet are sore.",
+       "ko": "나는 발이 아파서 걸을 수가 없다.",
+       "hide": "sore",
+       "tag": null
+      }
+     ]
     },
     {
-      "id": "2026-12-06",
-      "label": "12월 6일 · 24단어",
-      "date": "2026-12-06",
-      "unit": "",
-      "title": "Vocabulary Test · DAY 15",
-      "words": [
-        {
-          "en": "royal",
-          "pos": "adj.",
-          "ko": "왕실의, 왕족의",
-          "forms": null
-        },
-        {
-          "en": "worried",
-          "pos": "adj.",
-          "ko": "걱정스러운",
-          "forms": null
-        },
-        {
-          "en": "director",
-          "pos": "n.",
-          "ko": "이사, 임원; *책임자, 관리자; *감독",
-          "forms": null
-        },
-        {
-          "en": "ever",
-          "pos": "adv.",
-          "ko": "언젠가, 지금까지; *결코, 전혀",
-          "forms": null
-        },
-        {
-          "en": "loose",
-          "pos": "adj.",
-          "ko": "헐거운, 느슨한; *헐렁한",
-          "forms": null
-        },
-        {
-          "en": "indoor",
-          "pos": "adj.",
-          "ko": "실내(용)의",
-          "forms": null
-        },
-        {
-          "en": "clay",
-          "pos": "n.",
-          "ko": "점토, 찰흙",
-          "forms": null
-        },
-        {
-          "en": "bow",
-          "pos": "v./n.",
-          "ko": "인사하다, 절하다; *인사, 절; *활",
-          "forms": "bow – bowed – bowed"
-        },
-        {
-          "en": "national",
-          "pos": "adj.",
-          "ko": "국가의, 국가적인; *국립의, 국영의",
-          "forms": null
-        },
-        {
-          "en": "interview",
-          "pos": "n./v.",
-          "ko": "면접; *인터뷰, 회견; *인터뷰하다",
-          "forms": "interview – interviewed – interviewed"
-        },
-        {
-          "en": "normal",
-          "pos": "adj.",
-          "ko": "보통의, 평범한; *정상적인",
-          "forms": null
-        },
-        {
-          "en": "lay",
-          "pos": "v.",
-          "ko": "놓다, 두다; *(알을) 낳다",
-          "forms": "lay – laid – laid"
-        },
-        {
-          "en": "parade",
-          "pos": "n.",
-          "ko": "퍼레이드, 행진",
-          "forms": null
-        },
-        {
-          "en": "peer",
-          "pos": "n.",
-          "ko": "또래, 동료",
-          "forms": null
-        },
-        {
-          "en": "sketch",
-          "pos": "n./v.",
-          "ko": "스케치, 밑그림; *스케치하다",
-          "forms": "sketch – sketched – sketched"
-        },
-        {
-          "en": "grade",
-          "pos": "n.",
-          "ko": "등급; *학년; *성적",
-          "forms": null
-        },
-        {
-          "en": "reuse",
-          "pos": "v.",
-          "ko": "재사용하다",
-          "forms": "reuse – reused – reused"
-        },
-        {
-          "en": "eastern",
-          "pos": "adj.",
-          "ko": "동쪽의, 동쪽에 있는",
-          "forms": null
-        },
-        {
-          "en": "signal",
-          "pos": "n.",
-          "ko": "신호",
-          "forms": null
-        },
-        {
-          "en": "meaning",
-          "pos": "n.",
-          "ko": "의미, 뜻",
-          "forms": null
-        },
-        {
-          "en": "cover",
-          "pos": "v.",
-          "ko": "덮다; *다루다, 포함하다",
-          "forms": "cover – covered – covered"
-        },
-        {
-          "en": "take away",
-          "pos": "phr.",
-          "ko": "...을 치우다",
-          "forms": null
-        },
-        {
-          "en": "have ... in common",
-          "pos": "phr.",
-          "ko": "공통적으로 ...을 가지다",
-          "forms": null
-        },
-        {
-          "en": "add up",
-          "pos": "phr.",
-          "ko": "합산하다",
-          "forms": null
-        }
-      ]
+     "no": "0485",
+     "en": "chore",
+     "ipa": "[tʃɔːr]",
+     "pos": "n.",
+     "ko": "(일상에서 정기적으로 하는) 일",
+     "forms": null,
+     "ex": "He is doing household chores.",
+     "exKo": "그는 집안일을 하고 있다.",
+     "exs": [
+      {
+       "en": "He is doing household chores.",
+       "ko": "그는 집안일을 하고 있다.",
+       "hide": "chores",
+       "tag": null
+      }
+     ]
     },
     {
-      "id": "2026-12-06-connectors",
-      "label": "고급 연결어 12 · 윤진",
-      "date": "2026-12-06",
-      "unit": "",
-      "title": "Vocabulary Test · 고급 연결어 12",
-      "words": [
-        {
-          "en": "undeniably",
-          "pos": "adv.",
-          "ko": "부인할 수 없이",
-          "forms": null
-        },
-        {
-          "en": "crucially",
-          "pos": "adv.",
-          "ko": "결정적으로",
-          "forms": null
-        },
-        {
-          "en": "significantly",
-          "pos": "adv.",
-          "ko": "상당히",
-          "forms": null
-        },
-        {
-          "en": "moreover",
-          "pos": "adv.",
-          "ko": "게다가",
-          "forms": null
-        },
-        {
-          "en": "conversely",
-          "pos": "adv.",
-          "ko": "반대로",
-          "forms": null
-        },
-        {
-          "en": "nevertheless",
-          "pos": "adv.",
-          "ko": "그럼에도 불구하고",
-          "forms": null
-        },
-        {
-          "en": "admittedly",
-          "pos": "adv.",
-          "ko": "인정하건대",
-          "forms": null
-        },
-        {
-          "en": "alternatively",
-          "pos": "adv.",
-          "ko": "그게 아니면; *대안으로",
-          "forms": null
-        },
-        {
-          "en": "consequently",
-          "pos": "adv.",
-          "ko": "그 결과로",
-          "forms": null
-        },
-        {
-          "en": "hence",
-          "pos": "adv.",
-          "ko": "그러므로",
-          "forms": null
-        },
-        {
-          "en": "accordingly",
-          "pos": "adv.",
-          "ko": "따라서",
-          "forms": null
-        },
-        {
-          "en": "thereby",
-          "pos": "adv.",
-          "ko": "그렇게 함으로써",
-          "forms": null
-        }
-      ]
+     "no": "0486",
+     "en": "process",
+     "ipa": "[prɑ́ses]",
+     "pos": "n./v.",
+     "ko": "1. 과정, 절차 2. (식품 등을) 가공하다 3. (서류 등을) 처리하다",
+     "forms": null,
+     "ex": "The whole process took a week.",
+     "exKo": "전체 과정은 일주일이 걸렸다.",
+     "exs": [
+      {
+       "en": "The whole process took a week.",
+       "ko": "전체 과정은 일주일이 걸렸다.",
+       "hide": "process",
+       "tag": null
+      },
+      {
+       "en": "The meat was processed into sausages.",
+       "ko": "그 고기는 소시지로 가공되었다.",
+       "hide": "processed",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "process data",
+       "ko": "데이터를 처리하다"
+      }
+     ]
     },
     {
-      "id": "2026-12-06-unit6",
-      "label": "12월 6일(Unit 6) · 32단어",
-      "date": "2026-12-06",
-      "unit": "Unit 6 Volunteering",
-      "title": "Vocabulary Test · Unit 6 Volunteering",
-      "words": [
-        {
-          "en": "volunteer",
-          "pos": "v.",
-          "ko": "자원 봉사로 하다",
-          "forms": "volunteer – volunteered – volunteered"
-        },
-        {
-          "en": "community",
-          "pos": "n.",
-          "ko": "지역 사회",
-          "forms": null
-        },
-        {
-          "en": "pick up",
-          "pos": "v.",
-          "ko": "줍다",
-          "forms": "pick up – picked up – picked up"
-        },
-        {
-          "en": "trash",
-          "pos": "n.",
-          "ko": "쓰레기",
-          "forms": null
-        },
-        {
-          "en": "notice",
-          "pos": "v.",
-          "ko": "알아채다",
-          "forms": "notice – noticed – noticed"
-        },
-        {
-          "en": "wrapper",
-          "pos": "n.",
-          "ko": "(특히 식품) 포장지",
-          "forms": null
-        },
-        {
-          "en": "ground",
-          "pos": "n.",
-          "ko": "땅바닥",
-          "forms": null
-        },
-        {
-          "en": "last",
-          "pos": "v.",
-          "ko": "계속하다",
-          "forms": "last – lasted – lasted"
-        },
-        {
-          "en": "library",
-          "pos": "n.",
-          "ko": "도서관",
-          "forms": null
-        },
-        {
-          "en": "tutor",
-          "pos": "n.",
-          "ko": "개인 지도 교사",
-          "forms": null
-        },
-        {
-          "en": "session",
-          "pos": "n.",
-          "ko": "(특정한 활동을 위한) 시간, 기간",
-          "forms": null
-        },
-        {
-          "en": "struggle",
-          "pos": "v.",
-          "ko": "투쟁하다; *힘겨워하다",
-          "forms": "struggle – struggled – struggled"
-        },
-        {
-          "en": "habitat",
-          "pos": "n.",
-          "ko": "서식지; *거주 장소",
-          "forms": null
-        },
-        {
-          "en": "humanity",
-          "pos": "n.",
-          "ko": "인류, 인간",
-          "forms": null
-        },
-        {
-          "en": "eliminate",
-          "pos": "v.",
-          "ko": "없애다, 제거하다",
-          "forms": "eliminate – eliminated – eliminated"
-        },
-        {
-          "en": "organization",
-          "pos": "n.",
-          "ko": "조직, 단체",
-          "forms": null
-        },
-        {
-          "en": "deserve",
-          "pos": "v.",
-          "ko": "~를 받을 만하다",
-          "forms": "deserve – deserved – deserved"
-        },
-        {
-          "en": "decent",
-          "pos": "adj.",
-          "ko": "(수준, 질이) 괜찮은",
-          "forms": null
-        },
-        {
-          "en": "in need",
-          "pos": "adj.",
-          "ko": "어려움에 처한, 궁핍한",
-          "forms": null
-        },
-        {
-          "en": "generally",
-          "pos": "adv.",
-          "ko": "일반적으로; *대개, 보통",
-          "forms": null
-        },
-        {
-          "en": "adult",
-          "pos": "n.",
-          "ko": "성인",
-          "forms": null
-        },
-        {
-          "en": "participate",
-          "pos": "v.",
-          "ko": "참가[참여]하다",
-          "forms": "participate – participated – participated"
-        },
-        {
-          "en": "perhaps",
-          "pos": "adv.",
-          "ko": "아마, 어쩌면",
-          "forms": null
-        },
-        {
-          "en": "swing",
-          "pos": "v.",
-          "ko": "휘두르다",
-          "forms": "swing – swung – swung"
-        },
-        {
-          "en": "offer",
-          "pos": "v.",
-          "ko": "제의하다, 제공하다",
-          "forms": "offer – offered – offered"
-        },
-        {
-          "en": "activity",
-          "pos": "n.",
-          "ko": "(활발한) 움직임; *활동",
-          "forms": null
-        },
-        {
-          "en": "include",
-          "pos": "v.",
-          "ko": "포함시키다",
-          "forms": "include – included – included"
-        },
-        {
-          "en": "plant",
-          "pos": "v.",
-          "ko": "심다",
-          "forms": "plant – planted – planted"
-        },
-        {
-          "en": "travel",
-          "pos": "v.",
-          "ko": "여행하다; *이동하다",
-          "forms": "travel – traveled – traveled"
-        },
-        {
-          "en": "involve",
-          "pos": "v.",
-          "ko": "수반하다; *참여시키다",
-          "forms": "involve – involved – involved"
-        },
-        {
-          "en": "local",
-          "pos": "adj.",
-          "ko": "지역의, 현지의",
-          "forms": null
-        },
-        {
-          "en": "politician",
-          "pos": "n.",
-          "ko": "정치인, 정치가",
-          "forms": null
-        }
-      ]
+     "no": "0487",
+     "en": "host",
+     "ipa": "[houst]",
+     "pos": "n.",
+     "ko": "1. (손님을 초대한) 주인 2. (TV·라디오의) 진행자 3. 주최자",
+     "forms": null,
+     "ex": "The host welcomed us with a hug.",
+     "exKo": "그 주인은 우리를 포옹으로 맞았다.",
+     "exs": [
+      {
+       "en": "The host welcomed us with a hug.",
+       "ko": "그 주인은 우리를 포옹으로 맞았다.",
+       "hide": "host",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "a TV show host",
+       "ko": "TV 쇼 진행자"
+      },
+      {
+       "en": "the host country for the Olympics",
+       "ko": "올림픽 개최국"
+      }
+     ]
     },
     {
-      "id": "2026-12-12-adv1",
-      "label": "심화 ① 원서 필수 어휘 · 20단어",
-      "date": "2026-12-12",
-      "unit": "",
-      "title": "Vocabulary Test · 원서 필수 심화 어휘",
-      "words": [
-        {
-          "en": "curious",
-          "pos": "adj.",
-          "ko": "호기심이 많은",
-          "forms": null,
-          "ex": "The curious girl opened the box to see what was inside.",
-          "exKo": "그 호기심 많은 소녀는 안에 무엇이 있는지 보려고 상자를 열었다."
-        },
-        {
-          "en": "mysterious",
-          "pos": "adj.",
-          "ko": "신비로운, 수수께끼 같은",
-          "forms": null,
-          "ex": "A mysterious light came from the empty house.",
-          "exKo": "빈집에서 신비로운 빛이 새어 나왔다."
-        },
-        {
-          "en": "determined",
-          "pos": "adj.",
-          "ko": "단단히 마음먹은, 결심한",
-          "forms": null,
-          "ex": "She was determined to finish the race in the rain.",
-          "exKo": "그녀는 비가 오는데도 경주를 끝내기로 단단히 마음먹었다."
-        },
-        {
-          "en": "magnificent",
-          "pos": "adj.",
-          "ko": "장엄한, 아주 멋진",
-          "forms": null,
-          "ex": "A magnificent castle stood on top of the hill.",
-          "exKo": "언덕 위에 장엄한 성이 서 있었다."
-        },
-        {
-          "en": "extraordinary",
-          "pos": "adj.",
-          "ko": "비범한, 대단히 특별한",
-          "forms": null,
-          "ex": "The Wild Robot had an extraordinary way of learning.",
-          "exKo": "와일드 로봇은 대단히 특별한 방식으로 배웠다."
-        },
-        {
-          "en": "vanish",
-          "pos": "v.",
-          "ko": "사라지다",
-          "forms": "vanish – vanished – vanished",
-          "ex": "The rabbit vanished behind the tall grass.",
-          "exKo": "토끼가 키 큰 풀 뒤로 사라졌다."
-        },
-        {
-          "en": "hesitate",
-          "pos": "v.",
-          "ko": "망설이다, 주저하다",
-          "forms": "hesitate – hesitated – hesitated",
-          "ex": "Don't hesitate to ask me for help.",
-          "exKo": "도움이 필요하면 주저하지 말고 나에게 물어봐."
-        },
-        {
-          "en": "observe",
-          "pos": "v.",
-          "ko": "관찰하다, 지켜보다",
-          "forms": "observe – observed – observed",
-          "ex": "He observed the ants for a long time.",
-          "exKo": "그는 오랫동안 개미를 관찰했다."
-        },
-        {
-          "en": "discover",
-          "pos": "v.",
-          "ko": "발견하다",
-          "forms": "discover – discovered – discovered",
-          "ex": "We discovered a secret path behind the school.",
-          "exKo": "우리는 학교 뒤에서 비밀스러운 길을 발견했다."
-        },
-        {
-          "en": "courage",
-          "pos": "n.",
-          "ko": "용기",
-          "forms": null,
-          "ex": "It takes courage to say sorry first.",
-          "exKo": "먼저 미안하다고 말하는 데는 용기가 필요하다."
-        },
-        {
-          "en": "fragile",
-          "pos": "adj.",
-          "ko": "깨지기 쉬운, 연약한",
-          "forms": null,
-          "ex": "Please be careful with that fragile glass.",
-          "exKo": "그 깨지기 쉬운 유리잔을 조심해 주세요."
-        },
-        {
-          "en": "peculiar",
-          "pos": "adj.",
-          "ko": "이상한, 독특한",
-          "forms": null,
-          "ex": "There was a peculiar smell in the old attic.",
-          "exKo": "낡은 다락방에서 이상한 냄새가 났다."
-        },
-        {
-          "en": "shimmer",
-          "pos": "v.",
-          "ko": "(빛이) 반짝반짝 빛나다",
-          "forms": "shimmer – shimmered – shimmered",
-          "ex": "The lake shimmered in the moonlight.",
-          "exKo": "호수가 달빛 아래 반짝반짝 빛났다."
-        },
-        {
-          "en": "whisper",
-          "pos": "v.",
-          "ko": "속삭이다",
-          "forms": "whisper – whispered – whispered",
-          "ex": "She whispered a secret in my ear.",
-          "exKo": "그녀는 내 귀에 비밀을 속삭였다."
-        },
-        {
-          "en": "glimpse",
-          "pos": "n.",
-          "ko": "흘끗 봄, 잠깐 보기",
-          "forms": null,
-          "ex": "I caught a glimpse of a deer in the forest.",
-          "exKo": "나는 숲에서 사슴을 흘끗 보았다."
-        },
-        {
-          "en": "tremble",
-          "pos": "v.",
-          "ko": "떨다",
-          "forms": "tremble – trembled – trembled",
-          "ex": "My hands trembled with cold.",
-          "exKo": "내 손이 추위에 떨렸다."
-        },
-        {
-          "en": "abandon",
-          "pos": "v.",
-          "ko": "버리다, 두고 떠나다",
-          "forms": "abandon – abandoned – abandoned",
-          "ex": "They had to abandon the old car in the snow.",
-          "exKo": "그들은 눈 속에 낡은 차를 두고 떠나야 했다."
-        },
-        {
-          "en": "urge",
-          "pos": "v.",
-          "ko": "재촉하다, 강하게 권하다",
-          "forms": "urge – urged – urged",
-          "ex": "My mom urged me to wear a warm coat.",
-          "exKo": "엄마는 나에게 따뜻한 코트를 입으라고 재촉했다."
-        },
-        {
-          "en": "cautious",
-          "pos": "adj.",
-          "ko": "조심하는, 신중한",
-          "forms": null,
-          "ex": "Be cautious when you walk on the icy road.",
-          "exKo": "길이 얼어 있을 때는 조심해서 걸어야 한다."
-        },
-        {
-          "en": "ridiculous",
-          "pos": "adj.",
-          "ko": "터무니없는, 우스운",
-          "forms": null,
-          "ex": "The clown wore a ridiculous purple hat.",
-          "exKo": "그 광대는 우스운 보라색 모자를 쓰고 있었다."
-        }
-      ],
-      "level": "advanced",
-      "tab": "① 원서"
+     "no": "0488",
+     "en": "connect",
+     "ipa": "[kənékt]",
+     "pos": "v.",
+     "ko": "1. 연결하다, 접속하다 2. 관련있다",
+     "forms": "connect – connected – connected",
+     "ex": "Connect the computer to the printer.",
+     "exKo": "컴퓨터를 프린터에 연결해라.",
+     "exs": [
+      {
+       "en": "Connect the computer to the printer.",
+       "ko": "컴퓨터를 프린터에 연결해라.",
+       "hide": "Connect",
+       "tag": null
+      },
+      {
+       "en": "Stress is connected to poor sleep.",
+       "ko": "스트레스는 수면 부족과 관련이 있다.",
+       "hide": "connected",
+       "tag": null
+      }
+     ],
+     "rel": "link (유의어)"
     },
     {
-      "id": "2026-12-12-adv2",
-      "label": "심화 ② 생각·감정·성격 · 20단어",
-      "date": "2026-12-12",
-      "unit": "",
-      "title": "Vocabulary Test · 생각·감정·성격 표현",
-      "words": [
-        {
-          "en": "anxious",
-          "pos": "adj.",
-          "ko": "불안한, 걱정스러운",
-          "forms": null,
-          "ex": "She felt anxious before the piano concert.",
-          "exKo": "그녀는 피아노 연주회 전에 불안했다."
-        },
-        {
-          "en": "confident",
-          "pos": "adj.",
-          "ko": "자신감 있는",
-          "forms": null,
-          "ex": "He answered with a confident smile.",
-          "exKo": "그는 자신감 있는 미소로 대답했다."
-        },
-        {
-          "en": "frustrated",
-          "pos": "adj.",
-          "ko": "답답한, 좌절한",
-          "forms": null,
-          "ex": "I felt frustrated when the computer stopped again.",
-          "exKo": "컴퓨터가 또 멈춰서 나는 답답했다."
-        },
-        {
-          "en": "grateful",
-          "pos": "adj.",
-          "ko": "감사하는",
-          "forms": null,
-          "ex": "I am grateful for all your help.",
-          "exKo": "나는 네 모든 도움에 감사하고 있어."
-        },
-        {
-          "en": "stubborn",
-          "pos": "adj.",
-          "ko": "고집 센",
-          "forms": null,
-          "ex": "My little sister is too stubborn to change her mind.",
-          "exKo": "내 여동생은 고집이 너무 세서 마음을 바꾸지 않는다."
-        },
-        {
-          "en": "enthusiastic",
-          "pos": "adj.",
-          "ko": "열정적인, 열의가 넘치는",
-          "forms": null,
-          "ex": "The class was enthusiastic about the science project.",
-          "exKo": "우리 반은 과학 프로젝트에 열정적이었다."
-        },
-        {
-          "en": "embarrassed",
-          "pos": "adj.",
-          "ko": "부끄러운, 당황한",
-          "forms": null,
-          "ex": "I felt embarrassed when I fell in front of everyone.",
-          "exKo": "나는 모두 앞에서 넘어져서 부끄러웠다."
-        },
-        {
-          "en": "disappointed",
-          "pos": "adj.",
-          "ko": "실망한",
-          "forms": null,
-          "ex": "She was disappointed that the trip was canceled.",
-          "exKo": "그녀는 여행이 취소되어 실망했다."
-        },
-        {
-          "en": "relieved",
-          "pos": "adj.",
-          "ko": "안심한, 안도하는",
-          "forms": null,
-          "ex": "I was relieved to hear that the puppy was safe.",
-          "exKo": "나는 강아지가 무사하다는 말을 듣고 안심했다."
-        },
-        {
-          "en": "jealous",
-          "pos": "adj.",
-          "ko": "부러운, 질투하는",
-          "forms": null,
-          "ex": "He was jealous of his friend's new bike.",
-          "exKo": "그는 친구의 새 자전거가 부러웠다."
-        },
-        {
-          "en": "patient",
-          "pos": "adj.",
-          "ko": "참을성 있는, 끈기 있는",
-          "forms": null,
-          "ex": "You must be patient when you learn to swim.",
-          "exKo": "수영을 배울 때는 참을성이 있어야 한다."
-        },
-        {
-          "en": "generous",
-          "pos": "adj.",
-          "ko": "관대한, 잘 베푸는",
-          "forms": null,
-          "ex": "She is generous with her time and her toys.",
-          "exKo": "그녀는 시간도 장난감도 기꺼이 나눠 준다."
-        },
-        {
-          "en": "honest",
-          "pos": "adj.",
-          "ko": "정직한",
-          "forms": null,
-          "ex": "An honest friend always tells you the truth.",
-          "exKo": "정직한 친구는 언제나 너에게 진실을 말해 준다."
-        },
-        {
-          "en": "nervous",
-          "pos": "adj.",
-          "ko": "긴장한, 초조한",
-          "forms": null,
-          "ex": "He gets nervous when he speaks in front of the class.",
-          "exKo": "그는 반 앞에서 말할 때 긴장한다."
-        },
-        {
-          "en": "lonely",
-          "pos": "adj.",
-          "ko": "외로운",
-          "forms": null,
-          "ex": "The new student felt lonely at first.",
-          "exKo": "그 전학생은 처음에 외로움을 느꼈다."
-        },
-        {
-          "en": "proud",
-          "pos": "adj.",
-          "ko": "자랑스러운",
-          "forms": null,
-          "ex": "My dad said he was proud of me.",
-          "exKo": "아빠는 나를 자랑스러워한다고 말씀하셨다."
-        },
-        {
-          "en": "admire",
-          "pos": "v.",
-          "ko": "존경하다, 감탄하며 보다",
-          "forms": "admire – admired – admired",
-          "ex": "I admire how hard you practice every day.",
-          "exKo": "나는 네가 매일 얼마나 열심히 연습하는지 존경해."
-        },
-        {
-          "en": "comfort",
-          "pos": "v.",
-          "ko": "위로하다",
-          "forms": "comfort – comforted – comforted",
-          "ex": "She comforted her friend with a warm hug.",
-          "exKo": "그녀는 따뜻한 포옹으로 친구를 위로했다."
-        },
-        {
-          "en": "apologize",
-          "pos": "v.",
-          "ko": "사과하다",
-          "forms": "apologize – apologized – apologized",
-          "ex": "He apologized for breaking my pencil.",
-          "exKo": "그는 내 연필을 부러뜨린 것을 사과했다."
-        },
-        {
-          "en": "encourage",
-          "pos": "v.",
-          "ko": "격려하다, 용기를 북돋우다",
-          "forms": "encourage – encouraged – encouraged",
-          "ex": "My coach encouraged me to try again.",
-          "exKo": "내 코치는 나에게 다시 해 보라고 격려했다."
-        }
-      ],
-      "level": "advanced",
-      "tab": "② 감정"
+     "no": "0489",
+     "en": "graphic",
+     "ipa": "[grǽfik]",
+     "pos": "adj./n.",
+     "ko": "1. 그래픽의, 도표의 2. (-s) (컴퓨터의) 도형, 그래픽",
+     "forms": null,
+     "ex": "She is a graphic designer.",
+     "exKo": "그녀는 그래픽 디자이너이다.",
+     "exs": [
+      {
+       "en": "She is a graphic designer.",
+       "ko": "그녀는 그래픽 디자이너이다.",
+       "hide": "graphic",
+       "tag": null
+      },
+      {
+       "en": "This movie was produced without using computer graphics.",
+       "ko": "이 영화는 컴퓨터 그래픽을 사용하지 않고 제작되었다.",
+       "hide": "graphics",
+       "tag": "교과서"
+      }
+     ]
     },
     {
-      "id": "2026-12-12-adv3",
-      "label": "심화 ③ 과학·세상·논리 · 20단어",
-      "date": "2026-12-12",
-      "unit": "",
-      "title": "Vocabulary Test · 과학·세상·논리 핵심 어휘",
-      "words": [
-        {
-          "en": "evidence",
-          "pos": "n.",
-          "ko": "증거",
-          "forms": null,
-          "ex": "The police found evidence in the garden.",
-          "exKo": "경찰은 정원에서 증거를 찾았다."
-        },
-        {
-          "en": "experiment",
-          "pos": "n.",
-          "ko": "실험",
-          "forms": null,
-          "ex": "We did an experiment with water and salt.",
-          "exKo": "우리는 물과 소금으로 실험을 했다."
-        },
-        {
-          "en": "environment",
-          "pos": "n.",
-          "ko": "환경",
-          "forms": null,
-          "ex": "We should keep our environment clean.",
-          "exKo": "우리는 환경을 깨끗하게 지켜야 한다."
-        },
-        {
-          "en": "consequence",
-          "pos": "n.",
-          "ko": "결과, 결말",
-          "forms": null,
-          "ex": "Every choice has a consequence.",
-          "exKo": "모든 선택에는 결과가 따른다."
-        },
-        {
-          "en": "compare",
-          "pos": "v.",
-          "ko": "비교하다",
-          "forms": "compare – compared – compared",
-          "ex": "Let's compare the two pictures.",
-          "exKo": "두 그림을 비교해 보자."
-        },
-        {
-          "en": "predict",
-          "pos": "v.",
-          "ko": "예측하다",
-          "forms": "predict – predicted – predicted",
-          "ex": "Can you predict what will happen next?",
-          "exKo": "다음에 무슨 일이 일어날지 예측할 수 있니?"
-        },
-        {
-          "en": "conclude",
-          "pos": "v.",
-          "ko": "결론을 내리다",
-          "forms": "conclude – concluded – concluded",
-          "ex": "We concluded that the plant needs more light.",
-          "exKo": "우리는 그 식물에 빛이 더 필요하다는 결론을 내렸다."
-        },
-        {
-          "en": "prove",
-          "pos": "v.",
-          "ko": "증명하다",
-          "forms": "prove – proved – proved",
-          "ex": "The test proved that the water was clean.",
-          "exKo": "그 검사는 물이 깨끗하다는 것을 증명했다."
-        },
-        {
-          "en": "require",
-          "pos": "v.",
-          "ko": "필요로 하다, 요구하다",
-          "forms": "require – required – required",
-          "ex": "This game requires two players.",
-          "exKo": "이 게임은 선수 두 명이 필요하다."
-        },
-        {
-          "en": "surface",
-          "pos": "n.",
-          "ko": "표면",
-          "forms": null,
-          "ex": "Small waves moved across the surface of the lake.",
-          "exKo": "작은 파도가 호수 표면을 가로질러 움직였다."
-        },
-        {
-          "en": "oxygen",
-          "pos": "n.",
-          "ko": "산소",
-          "forms": null,
-          "ex": "Trees give us the oxygen we breathe.",
-          "exKo": "나무는 우리가 숨 쉬는 산소를 준다."
-        },
-        {
-          "en": "gravity",
-          "pos": "n.",
-          "ko": "중력",
-          "forms": null,
-          "ex": "Gravity pulls the apple down to the ground.",
-          "exKo": "중력은 사과를 땅으로 끌어내린다."
-        },
-        {
-          "en": "temperature",
-          "pos": "n.",
-          "ko": "온도, 기온",
-          "forms": null,
-          "ex": "The temperature falls at night in winter.",
-          "exKo": "겨울에는 밤에 기온이 떨어진다."
-        },
-        {
-          "en": "resource",
-          "pos": "n.",
-          "ko": "자원",
-          "forms": null,
-          "ex": "Clean water is a precious resource.",
-          "exKo": "깨끗한 물은 소중한 자원이다."
-        },
-        {
-          "en": "theory",
-          "pos": "n.",
-          "ko": "이론, 가설",
-          "forms": null,
-          "ex": "His theory explains why the sky is blue.",
-          "exKo": "그의 이론은 하늘이 왜 파란지 설명한다."
-        },
-        {
-          "en": "measure",
-          "pos": "v.",
-          "ko": "재다, 측정하다",
-          "forms": "measure – measured – measured",
-          "ex": "We measured the desk with a ruler.",
-          "exKo": "우리는 자로 책상 길이를 쟀다."
-        },
-        {
-          "en": "accurate",
-          "pos": "adj.",
-          "ko": "정확한",
-          "forms": null,
-          "ex": "Is that clock accurate?",
-          "exKo": "그 시계는 정확하니?"
-        },
-        {
-          "en": "examine",
-          "pos": "v.",
-          "ko": "조사하다, 살펴보다",
-          "forms": "examine – examined – examined",
-          "ex": "The doctor examined my throat carefully.",
-          "exKo": "의사 선생님은 내 목을 꼼꼼히 살펴보았다."
-        },
-        {
-          "en": "adapt",
-          "pos": "v.",
-          "ko": "적응하다",
-          "forms": "adapt – adapted – adapted",
-          "ex": "Animals adapt to their homes over time.",
-          "exKo": "동물들은 시간이 지나며 사는 곳에 적응한다."
-        },
-        {
-          "en": "supply",
-          "pos": "v.",
-          "ko": "공급하다",
-          "forms": "supply – supplied – supplied",
-          "ex": "The farm supplies fresh milk every morning.",
-          "exKo": "그 농장은 매일 아침 신선한 우유를 공급한다."
-        }
-      ],
-      "level": "advanced",
-      "tab": "③ 과학"
+     "no": "0490",
+     "en": "billion",
+     "ipa": "[bíljən]",
+     "pos": "n.",
+     "ko": "10억, 십억",
+     "forms": null,
+     "ex": "Over one billion people live in India.",
+     "exKo": "10억 명이 넘는 사람들이 인도에 산다.",
+     "exs": [
+      {
+       "en": "Over one billion people live in India.",
+       "ko": "10억 명이 넘는 사람들이 인도에 산다.",
+       "hide": "billion",
+       "tag": null
+      }
+     ],
+     "rel": "million 0429 명 100만, 백만",
+     "tip": "a / one + billion — hundred(100), thousand(1,000), million(100만), billion(10억)과 같은 숫자 단위 앞에는 a 또는 숫자를 붙여요. 예) A million people live there. · The company made two billion dollars."
     },
     {
-      "id": "2026-12-12-adv4",
-      "label": "심화 ④ 구동사·연결어 · 20단어",
-      "date": "2026-12-12",
-      "unit": "",
-      "title": "Vocabulary Test · 동사·구동사·연결어 심화",
-      "words": [
-        {
-          "en": "figure out",
-          "pos": "phr.",
-          "ko": "알아내다, 이해해 내다",
-          "forms": "figure out – figured out – figured out",
-          "ex": "I finally figured out how to open the box.",
-          "exKo": "나는 마침내 상자를 여는 방법을 알아냈다."
-        },
-        {
-          "en": "give up",
-          "pos": "phr.",
-          "ko": "포기하다",
-          "forms": "give up – gave up – given up",
-          "ex": "Never give up, even when it feels hard.",
-          "exKo": "힘들게 느껴져도 절대 포기하지 마."
-        },
-        {
-          "en": "look forward to",
-          "pos": "phr.",
-          "ko": "기대하다",
-          "forms": "look forward to – looked forward to – looked forward to",
-          "ex": "I look forward to seeing you at the party.",
-          "exKo": "나는 파티에서 너를 만나기를 기대하고 있어."
-        },
-        {
-          "en": "come up with",
-          "pos": "phr.",
-          "ko": "생각해 내다",
-          "forms": "come up with – came up with – come up with",
-          "ex": "She came up with a clever idea.",
-          "exKo": "그녀는 기발한 생각을 떠올렸다."
-        },
-        {
-          "en": "run out of",
-          "pos": "phr.",
-          "ko": "다 써 버리다, 떨어지다",
-          "forms": "run out of – ran out of – run out of",
-          "ex": "We ran out of milk this morning.",
-          "exKo": "오늘 아침 우리는 우유가 다 떨어졌다."
-        },
-        {
-          "en": "put off",
-          "pos": "phr.",
-          "ko": "미루다",
-          "forms": "put off – put off – put off",
-          "ex": "Don't put off your homework until later.",
-          "exKo": "숙제를 나중으로 미루지 마."
-        },
-        {
-          "en": "take care of",
-          "pos": "phr.",
-          "ko": "돌보다, 책임지다",
-          "forms": "take care of – took care of – taken care of",
-          "ex": "I take care of my little sister after school.",
-          "exKo": "나는 방과 후에 여동생을 돌본다."
-        },
-        {
-          "en": "get along with",
-          "pos": "phr.",
-          "ko": "사이좋게 지내다",
-          "forms": "get along with – got along with – got along with",
-          "ex": "I get along with my new classmates.",
-          "exKo": "나는 새 반 친구들과 사이좋게 지낸다."
-        },
-        {
-          "en": "deal with",
-          "pos": "phr.",
-          "ko": "다루다, 대처하다",
-          "forms": "deal with – dealt with – dealt with",
-          "ex": "He learned how to deal with his anger.",
-          "exKo": "그는 화를 다스리는 방법을 배웠다."
-        },
-        {
-          "en": "make up for",
-          "pos": "phr.",
-          "ko": "만회하다",
-          "forms": "make up for – made up for – made up for",
-          "ex": "She practiced all week to make up for her mistake.",
-          "exKo": "그녀는 실수를 만회하려고 일주일 내내 연습했다."
-        },
-        {
-          "en": "despite",
-          "pos": "prep.",
-          "ko": "~에도 불구하고",
-          "forms": null,
-          "ex": "Despite the rain, we played soccer outside.",
-          "exKo": "비가 왔는데도 우리는 밖에서 축구를 했다."
-        },
-        {
-          "en": "therefore",
-          "pos": "adv.",
-          "ko": "그러므로, 따라서",
-          "forms": null,
-          "ex": "It was very cold; therefore, we stayed inside.",
-          "exKo": "날씨가 아주 추웠다. 따라서 우리는 실내에 머물렀다."
-        },
-        {
-          "en": "otherwise",
-          "pos": "adv.",
-          "ko": "그렇지 않으면, 다른 방법으로",
-          "forms": null,
-          "ex": "Hurry up, otherwise we will be late for school.",
-          "exKo": "서둘러, 그렇지 않으면 우리 학교에 늦을 거야."
-        },
-        {
-          "en": "instead",
-          "pos": "adv.",
-          "ko": "그 대신에",
-          "forms": null,
-          "ex": "There was no bread, so we ate rice instead.",
-          "exKo": "빵이 없어서 그 대신 밥을 먹었다."
-        },
-        {
-          "en": "although",
-          "pos": "conj.",
-          "ko": "비록 ~이지만",
-          "forms": null,
-          "ex": "Although he was tired, he finished the book.",
-          "exKo": "그는 피곤했지만 그 책을 끝까지 읽었다."
-        },
-        {
-          "en": "unless",
-          "pos": "conj.",
-          "ko": "~하지 않으면",
-          "forms": null,
-          "ex": "You can't go out unless you finish your homework.",
-          "exKo": "숙제를 끝내지 않으면 밖에 나갈 수 없다."
-        },
-        {
-          "en": "meanwhile",
-          "pos": "adv.",
-          "ko": "그동안에, 한편",
-          "forms": null,
-          "ex": "I cleaned my room; meanwhile, my sister set the table.",
-          "exKo": "나는 내 방을 청소했고, 그동안 여동생은 식탁을 차렸다."
-        },
-        {
-          "en": "actually",
-          "pos": "adv.",
-          "ko": "실제로, 사실은",
-          "forms": null,
-          "ex": "Actually, I have never seen snow.",
-          "exKo": "사실은 나는 눈을 한 번도 본 적이 없다."
-        },
-        {
-          "en": "eventually",
-          "pos": "adv.",
-          "ko": "결국, 마침내",
-          "forms": null,
-          "ex": "The slow turtle eventually won the race.",
-          "exKo": "느린 거북이가 결국 경주에서 이겼다."
-        },
-        {
-          "en": "besides",
-          "pos": "prep.",
-          "ko": "~외에도, 게다가",
-          "forms": null,
-          "ex": "Besides math, I like science.",
-          "exKo": "수학 외에도 나는 과학을 좋아한다."
-        }
-      ],
-      "level": "advanced",
-      "tab": "④ 구동사"
+     "no": "0491",
+     "en": "merry",
+     "ipa": "[méri]",
+     "pos": "adj.",
+     "ko": "명랑한, 즐거운",
+     "forms": null,
+     "ex": "Everyone at the party was merry.",
+     "exKo": "파티에 온 모든 사람은 즐거웠다.",
+     "exs": [
+      {
+       "en": "Everyone at the party was merry.",
+       "ko": "파티에 온 모든 사람은 즐거웠다.",
+       "hide": "merry",
+       "tag": null
+      }
+     ]
     },
     {
-      "id": "2026-12-13",
-      "label": "12월 13일 · 32단어",
-      "date": "2026-12-13",
-      "unit": "Unit 8 Time",
-      "title": "Unit 8 Time",
-      "words": [
-        {
-          "en": "remember",
-          "pos": "v.",
-          "ko": "기억하다",
-          "forms": "remember – remembered – remembered"
-        },
-        {
-          "en": "convention",
-          "pos": "n.",
-          "ko": "대회, 협의회",
-          "forms": null
-        },
-        {
-          "en": "reminder",
-          "pos": "n.",
-          "ko": "상기시켜 주는 것",
-          "forms": null
-        },
-        {
-          "en": "trust",
-          "pos": "v.",
-          "ko": "신뢰하다",
-          "forms": "trust – trusted – trusted"
-        },
-        {
-          "en": "fix",
-          "pos": "v.",
-          "ko": "수리하다, 바로잡다",
-          "forms": "fix – fixed – fixed"
-        },
-        {
-          "en": "problem",
-          "pos": "n.",
-          "ko": "문제",
-          "forms": null
-        },
-        {
-          "en": "practice",
-          "pos": "v.",
-          "ko": "연습하다",
-          "forms": "practice – practiced – practiced"
-        },
-        {
-          "en": "presentation",
-          "pos": "n.",
-          "ko": "제출; *발표",
-          "forms": null
-        },
-        {
-          "en": "pick up",
-          "pos": "v.",
-          "ko": "차에 태우러 가다",
-          "forms": "pick – picked – picked"
-        },
-        {
-          "en": "focus",
-          "pos": "v.",
-          "ko": "(관심, 노력 등을) 집중하다",
-          "forms": "focus – focused – focused"
-        },
-        {
-          "en": "leave",
-          "pos": "v.",
-          "ko": "떠나다; *두고 가다",
-          "forms": "leave – left – left"
-        },
-        {
-          "en": "wear",
-          "pos": "v.",
-          "ko": "(옷 등을) 입다",
-          "forms": "wear – wore – worn"
-        },
-        {
-          "en": "habit",
-          "pos": "n.",
-          "ko": "습관, 버릇",
-          "forms": null
-        },
-        {
-          "en": "porch",
-          "pos": "n.",
-          "ko": "현관",
-          "forms": null
-        },
-        {
-          "en": "exciting",
-          "pos": "adj.",
-          "ko": "신나는, 흥미진진한",
-          "forms": null
-        },
-        {
-          "en": "possible",
-          "pos": "adj.",
-          "ko": "가능한",
-          "forms": null
-        },
-        {
-          "en": "forward",
-          "pos": "adv.",
-          "ko": "앞으로",
-          "forms": null
-        },
-        {
-          "en": "actually",
-          "pos": "adv.",
-          "ko": "실제로, 정말로",
-          "forms": null
-        },
-        {
-          "en": "quite",
-          "pos": "adv.",
-          "ko": "꽤, 상당히",
-          "forms": null
-        },
-        {
-          "en": "astronaut",
-          "pos": "n.",
-          "ko": "우주 비행사",
-          "forms": null
-        },
-        {
-          "en": "tiny",
-          "pos": "adj.",
-          "ko": "아주 작은",
-          "forms": null
-        },
-        {
-          "en": "outer",
-          "pos": "adj.",
-          "ko": "바깥의",
-          "forms": null
-        },
-        {
-          "en": "speed",
-          "pos": "n.",
-          "ko": "속도",
-          "forms": null
-        },
-        {
-          "en": "begin",
-          "pos": "v.",
-          "ko": "시작하다",
-          "forms": "begin – began – begun"
-        },
-        {
-          "en": "future",
-          "pos": "n.",
-          "ko": "미래, 장래",
-          "forms": null
-        },
-        {
-          "en": "past",
-          "pos": "n.",
-          "ko": "과거",
-          "forms": null
-        },
-        {
-          "en": "physicist",
-          "pos": "n.",
-          "ko": "물리학자",
-          "forms": null
-        },
-        {
-          "en": "enter",
-          "pos": "v.",
-          "ko": "입장하다, 들어가다",
-          "forms": "enter – entered – entered"
-        },
-        {
-          "en": "alternate",
-          "pos": "adj.",
-          "ko": "하나 거르는; *대안의",
-          "forms": null
-        },
-        {
-          "en": "version",
-          "pos": "n.",
-          "ko": "형태, 변형",
-          "forms": null
-        },
-        {
-          "en": "theoretical",
-          "pos": "adj.",
-          "ko": "이론의, 이론적인",
-          "forms": null
-        },
-        {
-          "en": "take place",
-          "pos": "v.",
-          "ko": "일어나다",
-          "forms": "take – took – taken"
-        }
-      ]
+     "no": "0492",
+     "en": "decide",
+     "ipa": "[disáid]",
+     "pos": "v.",
+     "ko": "결정하다, 결심하다",
+     "forms": "decide – decided – decided",
+     "ex": "I had to decide on a major in college.",
+     "exKo": "나는 대학에서 전공을 결정해야 했다.",
+     "exs": [
+      {
+       "en": "I had to decide on a major in college.",
+       "ko": "나는 대학에서 전공을 결정해야 했다.",
+       "hide": "decide",
+       "tag": "교과서"
+      }
+     ],
+     "rel": "decision 0531 명 결정, 결심"
     },
     {
-      "id": "2026-12-13-2",
-      "label": "12월 13일 · 24단어",
-      "date": "2026-12-13",
-      "unit": "DAY 18",
-      "title": "DAY 18",
-      "words": [
-        {
-          "en": "anywhere",
-          "pos": "adv.",
-          "ko": "어디든지, 어딘가에; *아무 데도",
-          "forms": null
-        },
-        {
-          "en": "nearly",
-          "pos": "adv.",
-          "ko": "거의",
-          "forms": null
-        },
-        {
-          "en": "bite",
-          "pos": "v.",
-          "ko": "물다; *(한) 입, 물린 상처",
-          "forms": "bite – bit – bitten"
-        },
-        {
-          "en": "title",
-          "pos": "n.",
-          "ko": "제목, 표제",
-          "forms": null
-        },
-        {
-          "en": "upper",
-          "pos": "adj.",
-          "ko": "더 위의, 위쪽의",
-          "forms": null
-        },
-        {
-          "en": "sum",
-          "pos": "n.",
-          "ko": "금액, 합계; *요약하다",
-          "forms": null
-        },
-        {
-          "en": "cartoon",
-          "pos": "n.",
-          "ko": "만화 (영화)",
-          "forms": null
-        },
-        {
-          "en": "anybody",
-          "pos": "pron.",
-          "ko": "누구나, 누군가; *아무도",
-          "forms": null
-        },
-        {
-          "en": "fever",
-          "pos": "n.",
-          "ko": "열",
-          "forms": null
-        },
-        {
-          "en": "scenery",
-          "pos": "n.",
-          "ko": "풍경, 경치",
-          "forms": null
-        },
-        {
-          "en": "order",
-          "pos": "n.",
-          "ko": "순서, 명령; *주문하다",
-          "forms": null
-        },
-        {
-          "en": "neither",
-          "pos": "pron.",
-          "ko": "(둘 중) 어느 쪽도 ... 아니다",
-          "forms": null
-        },
-        {
-          "en": "diamond",
-          "pos": "n.",
-          "ko": "다이아몬드; *마름모꼴",
-          "forms": null
-        },
-        {
-          "en": "source",
-          "pos": "n.",
-          "ko": "원천, 근원, 원인; *출처",
-          "forms": null
-        },
-        {
-          "en": "huge",
-          "pos": "adj.",
-          "ko": "거대한; *막대한",
-          "forms": null
-        },
-        {
-          "en": "contact",
-          "pos": "n.",
-          "ko": "연락, 접촉; *연락하다",
-          "forms": null
-        },
-        {
-          "en": "attack",
-          "pos": "n.",
-          "ko": "공격; *공격하다",
-          "forms": null
-        },
-        {
-          "en": "sudden",
-          "pos": "adj.",
-          "ko": "갑작스러운",
-          "forms": null
-        },
-        {
-          "en": "period",
-          "pos": "n.",
-          "ko": "기간; *(역사의) 시대",
-          "forms": null
-        },
-        {
-          "en": "journey",
-          "pos": "n.",
-          "ko": "여행",
-          "forms": null
-        },
-        {
-          "en": "million",
-          "pos": "n.",
-          "ko": "100만, 백만; *수백만, 다수",
-          "forms": null
-        },
-        {
-          "en": "give up",
-          "pos": "phr.",
-          "ko": "포기하다, 그만두다",
-          "forms": "give – gave – given"
-        },
-        {
-          "en": "hang out with",
-          "pos": "phr.",
-          "ko": "...와 어울리다, ...와 함께 다니다",
-          "forms": "hang – hung – hung"
-        },
-        {
-          "en": "make up",
-          "pos": "phr.",
-          "ko": "이루다, 구성하다; *지어내다",
-          "forms": "make – made – made"
-        }
-      ]
+     "no": "0493",
+     "en": "trade",
+     "ipa": "[treid]",
+     "pos": "n./v.",
+     "ko": "1. 무역, 교역 2. 교환 3. 무역[교역]하다 4. 교환하다",
+     "forms": null,
+     "ex": "Trade between the two countries has grown.",
+     "exKo": "그 두 나라 간의 교역이 증가했다.",
+     "exs": [
+      {
+       "en": "Trade between the two countries has grown.",
+       "ko": "그 두 나라 간의 교역이 증가했다.",
+       "hide": "Trade",
+       "tag": null
+      },
+      {
+       "en": "Let's make a trade.",
+       "ko": "교환하자.",
+       "hide": "trade",
+       "tag": null
+      },
+      {
+       "en": "Korea trades with many countries around the world.",
+       "ko": "한국은 전 세계 많은 나라들과 무역한다.",
+       "hide": "trades",
+       "tag": null
+      },
+      {
+       "en": "I traded my book for his.",
+       "ko": "나는 내 책을 그의 책과 교환했다.",
+       "hide": "traded",
+       "tag": null
+      }
+     ]
     },
     {
-      "id": "2026-12-16",
-      "label": "12월 16일 · 24단어 + 문장 33",
-      "date": "2026-12-16",
-      "unit": "DAY 19",
-      "title": "DAY 19",
-      "source": "능률 VOCA · DAY 19 (p.118~123, 0433~0456) — 문장까지 시험 범위",
-      "words": [
-        {
-          "no": "0433",
-          "en": "none",
-          "ipa": "[nʌn]",
-          "pos": "pron.",
-          "ko": "아무(하나)도 … 없다",
-          "forms": null,
-          "ex": "None of us went to the party.",
-          "exKo": "우리 중 아무도 그 파티에 가지 않았다.",
-          "exs": [
-            {
-              "en": "None of us went to the party.",
-              "ko": "우리 중 아무도 그 파티에 가지 않았다.",
-              "hide": "None",
-              "tag": null
-            }
-          ],
-          "tip": "none of + 복수명사 → “아무도 … 않다”"
-        },
-        {
-          "no": "0434",
-          "en": "expression",
-          "ipa": "[ɪkspréʃən]",
-          "pos": "n.",
-          "ko": "1. (생각·감정 등의) 표현 2. 표정 3. 표현, 말",
-          "forms": null,
-          "ex": "This gift is an expression of thanks.",
-          "exKo": "이 선물은 감사의 표현이다.",
-          "exs": [
-            {
-              "en": "This gift is an expression of thanks.",
-              "ko": "이 선물은 감사의 표현이다.",
-              "hide": "expression",
-              "tag": null
-            },
-            {
-              "en": "Her expression became serious.",
-              "ko": "그녀의 표정이 심각해졌다.",
-              "hide": "expression",
-              "tag": null
-            },
-            {
-              "en": "Don't use that expression again.",
-              "ko": "다시는 그 표현을 쓰지 마라.",
-              "hide": "expression",
-              "tag": null
-            }
-          ],
-          "rel": "express 0677 동 (감정·의견 등을) 표현하다, 나타내다"
-        },
-        {
-          "no": "0435",
-          "en": "anytime",
-          "ipa": "[éniˌtaɪm]",
-          "pos": "adv.",
-          "ko": "언제든지",
-          "forms": null,
-          "ex": "You can call me anytime.",
-          "exKo": "너는 내게 언제든지 전화해도 된다.",
-          "exs": [
-            {
-              "en": "You can call me anytime.",
-              "ko": "너는 내게 언제든지 전화해도 된다.",
-              "hide": "anytime",
-              "tag": null
-            }
-          ],
-          "rel": "anywhere 0409 부 어디든지",
-          "tip": "anytime 은 한 낱말로 씁니다 (any time 처럼 띄어 쓰면 “어떤 때”라는 뜻이 돼요)"
-        },
-        {
-          "no": "0436",
-          "en": "shot",
-          "ipa": "[ʃɑt]",
-          "pos": "n.",
-          "ko": "1. (총기의) 발사 2. (농구 등에서) 슛",
-          "forms": null,
-          "ex": "The police took a shot at the car.",
-          "exKo": "경찰은 그 차를 향해 총을 한 발 쏘았다.",
-          "exs": [
-            {
-              "en": "The police took a shot at the car.",
-              "ko": "경찰은 그 차를 향해 총을 한 발 쏘았다.",
-              "hide": "shot",
-              "tag": null
-            },
-            {
-              "en": "That was a good shot!",
-              "ko": "멋진 슛이었어!",
-              "hide": "shot",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "take a shot at ~",
-              "ko": "~을 향해 총을 쏘다"
-            }
-          ],
-          "rel": "shoot 0529 동 (총 등을) 쏘다; (농구 등에서) 슛하다"
-        },
-        {
-          "no": "0437",
-          "en": "death",
-          "ipa": "[deθ]",
-          "pos": "n.",
-          "ko": "죽음",
-          "forms": null,
-          "ex": "She felt really sad about his death.",
-          "exKo": "그녀는 그의 죽음을 정말로 슬퍼했다.",
-          "exs": [
-            {
-              "en": "She felt really sad about his death.",
-              "ko": "그녀는 그의 죽음을 정말로 슬퍼했다.",
-              "hide": "death",
-              "tag": null
-            }
-          ],
-          "rel": "dead 형 죽은",
-          "tip": "반의어 birth 0543 (태어남, 출생)"
-        },
-        {
-          "no": "0438",
-          "en": "ceiling",
-          "ipa": "[síːlɪŋ]",
-          "pos": "n.",
-          "ko": "천장",
-          "forms": null,
-          "ex": "This room has a high ceiling.",
-          "exKo": "이 방은 천장이 높다.",
-          "exs": [
-            {
-              "en": "This room has a high ceiling.",
-              "ko": "이 방은 천장이 높다.",
-              "hide": "ceiling",
-              "tag": null
-            }
-          ],
-          "tip": "발음 [síːlɪŋ] — ceiling 의 ei 는 [iː] 소리"
-        },
-        {
-          "no": "0439",
-          "en": "hug",
-          "ipa": "[hʌg]",
-          "pos": "v./n.",
-          "ko": "1. 껴안다, 포옹하다 2. 껴안기, 포옹",
-          "forms": "hug – hugged – hugged",
-          "ex": "My grandmother hugged me.",
-          "exKo": "할머니는 나를 껴안았다.",
-          "exs": [
-            {
-              "en": "My grandmother hugged me.",
-              "ko": "할머니는 나를 껴안았다.",
-              "hide": "hugged",
-              "tag": null
-            },
-            {
-              "en": "I gave him a warm hug.",
-              "ko": "나는 그를 따뜻하게 안아 주었다.",
-              "hide": "hug",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "give someone a hug",
-              "ko": "~을 껴안다, 포옹하다"
-            }
-          ]
-        },
-        {
-          "no": "0440",
-          "en": "vision",
-          "ipa": "[víʒən]",
-          "pos": "n.",
-          "ko": "1. 시력 2. 전망, 비전",
-          "forms": null,
-          "ex": "She has good vision.",
-          "exKo": "그녀는 시력이 좋다.",
-          "exs": [
-            {
-              "en": "She has good vision.",
-              "ko": "그녀는 시력이 좋다.",
-              "hide": "vision",
-              "tag": null
-            },
-            {
-              "en": "The company needs a clear vision for the future.",
-              "ko": "그 회사는 미래에 대한 명확한 비전이 필요하다.",
-              "hide": "vision",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "a clear vision for the future",
-              "ko": "미래에 대한 명확한 비전"
-            }
-          ]
-        },
-        {
-          "no": "0441",
-          "en": "social",
-          "ipa": "[sóuʃəl]",
-          "pos": "adj.",
-          "ko": "1. 사회의, 사회적인 2. 사교의",
-          "forms": null,
-          "ex": "What kinds of social problems are there in Korea?",
-          "exKo": "한국에는 어떤 종류의 사회 문제들이 있습니까?",
-          "exs": [
-            {
-              "en": "What kinds of social problems are there in Korea?",
-              "ko": "한국에는 어떤 종류의 사회 문제들이 있습니까?",
-              "hide": "social",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "social activities",
-              "ko": "사교 활동"
-            },
-            {
-              "en": "social problems",
-              "ko": "사회 문제"
-            }
-          ],
-          "rel": "society 0386 명 사회",
-          "tip": "SNS는 한국에서 주로 쓰는 말 — 영어로는 보통 social media 라고 해요."
-        },
-        {
-          "no": "0442",
-          "en": "century",
-          "ipa": "[sénʧəri]",
-          "pos": "n.",
-          "ko": "1. 세기 2. 1세기, 100년",
-          "forms": null,
-          "ex": "The picture was painted in the 14th century.",
-          "exKo": "그 그림은 14세기에 그려졌다.",
-          "exs": [
-            {
-              "en": "The picture was painted in the 14th century.",
-              "ko": "그 그림은 14세기에 그려졌다.",
-              "hide": "century",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "three centuries later",
-              "ko": "3세기 후"
-            },
-            {
-              "en": "in the 21st century",
-              "ko": "21세기에"
-            }
-          ]
-        },
-        {
-          "no": "0443",
-          "en": "beard",
-          "ipa": "[bɪərd]",
-          "pos": "n.",
-          "ko": "턱수염",
-          "forms": null,
-          "ex": "My father has a long beard.",
-          "exKo": "우리 아빠는 긴 턱수염이 있다.",
-          "exs": [
-            {
-              "en": "My father has a long beard.",
-              "ko": "우리 아빠는 긴 턱수염이 있다.",
-              "hide": "beard",
-              "tag": null
-            }
-          ],
-          "tip": "beard 는 턱수염, mustache 는 콧수염"
-        },
-        {
-          "no": "0444",
-          "en": "surround",
-          "ipa": "[səráund]",
-          "pos": "v.",
-          "ko": "둘러싸다, 에워싸다",
-          "forms": "surround – surrounded – surrounded",
-          "ex": "The mountains surround the town.",
-          "exKo": "산들이 그 마을을 둘러싸고 있다.",
-          "exs": [
-            {
-              "en": "The mountains surround the town.",
-              "ko": "산들이 그 마을을 둘러싸고 있다.",
-              "hide": "surround",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "be surrounded by",
-              "ko": "…로 둘러싸여 있다"
-            }
-          ]
-        },
-        {
-          "no": "0445",
-          "en": "backward",
-          "ipa": "[bǽkwərd]",
-          "pos": "adv.",
-          "ko": "1. 뒤로, 뒤쪽으로 2. (순서상) 거꾸로, 반대로",
-          "forms": null,
-          "ex": "Slowly stretch your body backward.",
-          "exKo": "천천히 너의 몸을 뒤쪽으로 늘려라.",
-          "exs": [
-            {
-              "en": "Slowly stretch your body backward.",
-              "ko": "천천히 너의 몸을 뒤쪽으로 늘려라.",
-              "hide": "backward",
-              "tag": "교과서"
-            },
-            {
-              "en": "Let's count backward from ten.",
-              "ko": "10부터 거꾸로 세자.",
-              "hide": "backward",
-              "tag": null
-            }
-          ],
-          "tip": "반의어 forward 0524 (앞으로)"
-        },
-        {
-          "no": "0446",
-          "en": "dynasty",
-          "ipa": "[dánəsti]",
-          "pos": "n.",
-          "ko": "왕조, 시대",
-          "forms": null,
-          "ex": "She was a doctor during the Joseon Dynasty.",
-          "exKo": "그녀는 조선 시대의 의사였다.",
-          "exs": [
-            {
-              "en": "She was a doctor during the Joseon Dynasty.",
-              "ko": "그녀는 조선 시대의 의사였다.",
-              "hide": "Dynasty",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "the Joseon Dynasty",
-              "ko": "조선 왕조"
-            }
-          ]
-        },
-        {
-          "no": "0447",
-          "en": "follow",
-          "ipa": "[fɑ́lou]",
-          "pos": "v.",
-          "ko": "1. 따라가다, 따라오다 2. (순서상) 뒤를 잇다 3. (규칙 등을) 따르다",
-          "forms": "follow – followed – followed",
-          "ex": "The boy followed his mom.",
-          "exKo": "그 소년은 엄마를 따라갔다.",
-          "exs": [
-            {
-              "en": "The boy followed his mom.",
-              "ko": "그 소년은 엄마를 따라갔다.",
-              "hide": "followed",
-              "tag": null
-            },
-            {
-              "en": "The steak followed the soup.",
-              "ko": "스테이크가 수프 뒤에 이어 나왔다.",
-              "hide": "followed",
-              "tag": null
-            },
-            {
-              "en": "You should follow the rules.",
-              "ko": "너는 규칙을 따라야 한다.",
-              "hide": "follow",
-              "tag": "교과서"
-            }
-          ],
-          "phr": [
-            {
-              "en": "follow the rules",
-              "ko": "규칙을 따르다"
-            }
-          ]
-        },
-        {
-          "no": "0448",
-          "en": "effort",
-          "ipa": "[éfərt]",
-          "pos": "n.",
-          "ko": "노력, 수고",
-          "forms": null,
-          "ex": "The work took a lot of time and effort.",
-          "exKo": "그 일에는 많은 시간과 노력이 들었다.",
-          "exs": [
-            {
-              "en": "The work took a lot of time and effort.",
-              "ko": "그 일에는 많은 시간과 노력이 들었다.",
-              "hide": "effort",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "make an effort",
-              "ko": "노력하다"
-            },
-            {
-              "en": "take a lot of time and effort",
-              "ko": "많은 시간과 노력이 들다"
-            }
-          ]
-        },
-        {
-          "no": "0449",
-          "en": "impress",
-          "ipa": "[imprés]",
-          "pos": "v.",
-          "ko": "감동을 주다, (강한) 인상을 주다",
-          "forms": "impress – impressed – impressed",
-          "ex": "The man impressed people with his story.",
-          "exKo": "그 남자는 자신의 이야기로 사람들에게 깊은 감동을 주었다.",
-          "exs": [
-            {
-              "en": "The man impressed people with his story.",
-              "ko": "그 남자는 자신의 이야기로 사람들에게 깊은 감동을 주었다.",
-              "hide": "impressed",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "impress people with ~",
-              "ko": "~로 사람들에게 감동을 주다"
-            }
-          ],
-          "rel": "impression 0517 명 인상, 감상"
-        },
-        {
-          "no": "0450",
-          "en": "fair",
-          "ipa": "[fɛər]",
-          "pos": "adj.",
-          "ko": "1. 타당한, 합당한 2. 공정한, 공평한",
-          "forms": null,
-          "ex": "That's a fair price for the ticket.",
-          "exKo": "그건 그 표에 합당한 가격이다.",
-          "exs": [
-            {
-              "en": "That's a fair price for the ticket.",
-              "ko": "그건 그 표에 합당한 가격이다.",
-              "hide": "fair",
-              "tag": null
-            },
-            {
-              "en": "Please give me a fair chance.",
-              "ko": "저에게도 공정한 기회를 주세요.",
-              "hide": "fair",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "a fair price",
-              "ko": "합당한 가격"
-            },
-            {
-              "en": "a fair chance",
-              "ko": "공정한 기회"
-            }
-          ],
-          "tip": "반의어 unfair 0472 (불공정한)"
-        },
-        {
-          "no": "0451",
-          "en": "recycle",
-          "ipa": "[riːsáikəl]",
-          "pos": "v.",
-          "ko": "(폐품을) 재활용하다, 재생하여 이용하다",
-          "forms": "recycle – recycled – recycled",
-          "ex": "Not all wrapping paper is easily recycled.",
-          "exKo": "모든 포장지가 쉽게 재활용되는 것은 아니다.",
-          "exs": [
-            {
-              "en": "Not all wrapping paper is easily recycled.",
-              "ko": "모든 포장지가 쉽게 재활용되는 것은 아니다.",
-              "hide": "recycled",
-              "tag": "미국교과서"
-            }
-          ],
-          "tip": "3R = reduce(줄이기) · reuse(다시 쓰기) · recycle(재활용하기)"
-        },
-        {
-          "no": "0452",
-          "en": "suddenly",
-          "ipa": "[sʌ́dənli]",
-          "pos": "adv.",
-          "ko": "갑자기, 별안간",
-          "forms": null,
-          "ex": "A man suddenly fell in front of us.",
-          "exKo": "한 남자가 갑자기 우리 앞에 쓰러졌다.",
-          "exs": [
-            {
-              "en": "A man suddenly fell in front of us.",
-              "ko": "한 남자가 갑자기 우리 앞에 쓰러졌다.",
-              "hide": "suddenly",
-              "tag": "교과서"
-            }
-          ],
-          "rel": "sudden 0426 형 갑작스러운 (반의어 gradually 0585 서서히)"
-        },
-        {
-          "no": "0453",
-          "en": "imagine",
-          "ipa": "[imǽdʒin]",
-          "pos": "v.",
-          "ko": "상상하다",
-          "forms": "imagine – imagined – imagined",
-          "ex": "Imagine that you can fly.",
-          "exKo": "네가 날 수 있다고 상상해 봐.",
-          "exs": [
-            {
-              "en": "Imagine that you can fly.",
-              "ko": "네가 날 수 있다고 상상해 봐.",
-              "hide": "Imagine",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "imagine that + 문장",
-              "ko": "…라고 상상하다"
-            }
-          ],
-          "rel": "imagination 명 상상(력)"
-        },
-        {
-          "no": "0454",
-          "en": "watch out (for)",
-          "ipa": null,
-          "pos": "phr.",
-          "ko": "(~을) 주의하다, 조심하다",
-          "forms": "watch out – watched out – watched out",
-          "ex": "Watch out for ice on the road.",
-          "exKo": "도로 위의 얼음을 조심해라.",
-          "exs": [
-            {
-              "en": "Watch out for ice on the road.",
-              "ko": "도로 위의 얼음을 조심해라.",
-              "hide": "Watch out for",
-              "tag": null
-            }
-          ],
-          "tip": "watch out for + 명사 = “~을 조심해라”"
-        },
-        {
-          "no": "0455",
-          "en": "not ... at all",
-          "ipa": null,
-          "pos": "phr.",
-          "ko": "전혀 … 아니다",
-          "forms": null,
-          "ex": "I do not know her at all.",
-          "exKo": "나는 그녀를 전혀 모른다.",
-          "exs": [
-            {
-              "en": "I do not know her at all.",
-              "ko": "나는 그녀를 전혀 모른다.",
-              "hide": "at all",
-              "tag": null
-            }
-          ],
-          "tip": "not + 동사 … at all → “전혀 … 않다”"
-        },
-        {
-          "no": "0456",
-          "en": "on time",
-          "ipa": null,
-          "pos": "phr.",
-          "ko": "제시간에, 시간을 어기지 않고",
-          "forms": null,
-          "ex": "Make sure everything is finished on time.",
-          "exKo": "반드시 모든 것이 제시간에 마무리되도록 해라.",
-          "exs": [
-            {
-              "en": "Make sure everything is finished on time.",
-              "ko": "반드시 모든 것이 제시간에 마무리되도록 해라.",
-              "hide": "on time",
-              "tag": "교과서"
-            }
-          ],
-          "tip": "in time 은 “(겨우) 시간 안에”, on time 은 “제시간에”"
-        }
-      ]
+     "no": "0494",
+     "en": "enemy",
+     "ipa": "[énəmi]",
+     "pos": "n.",
+     "ko": "1. 적 2. (전쟁 시의) 적국, 적군",
+     "forms": null,
+     "ex": "The two friends became enemies.",
+     "exKo": "그 두 친구는 적이 되었다.",
+     "exs": [
+      {
+       "en": "The two friends became enemies.",
+       "ko": "그 두 친구는 적이 되었다.",
+       "hide": "enemies",
+       "tag": null
+      },
+      {
+       "en": "We were attacked by the enemy.",
+       "ko": "우리는 적군의 공격을 받았다.",
+       "hide": "enemy",
+       "tag": null
+      }
+     ]
     },
     {
-      "id": "2026-12-17-keywords",
-      "label": "12월 17일 · 리딩 Key Words 15단어",
-      "date": "2026-12-17",
-      "unit": "Key Words (화성 탐사)",
-      "title": "Key Words",
-      "source": "리딩 교재 Key Words 15단어 (화성 탐사 지문) — 단어·뜻만",
-      "words": [
-        {
-          "en": "footprints",
-          "ipa": "[fʊ́tprɪnts]",
-          "pos": "n.",
-          "ko": "발자국",
-          "forms": null,
-          "tip": "footprint(발자국)의 복수형 — foot + print"
-        },
-        {
-          "en": "strange",
-          "ipa": "[streindʒ]",
-          "pos": "adj.",
-          "ko": "이상한",
-          "forms": null
-        },
-        {
-          "en": "surface",
-          "ipa": "[sə́ːrfis]",
-          "pos": "n.",
-          "ko": "표면",
-          "forms": null
-        },
-        {
-          "en": "exploring",
-          "ipa": "[iksplɔ́ːriŋ]",
-          "pos": "v.",
-          "ko": "탐사하는",
-          "forms": null,
-          "tip": "explore(탐사하다)의 -ing형 — “탐사하는”"
-        },
-        {
-          "en": "broad",
-          "ipa": "[brɔːd]",
-          "pos": "adj.",
-          "ko": "넓은",
-          "forms": null
-        },
-        {
-          "en": "shallow",
-          "ipa": "[ʃǽlou]",
-          "pos": "adj.",
-          "ko": "얕은",
-          "forms": null,
-          "tip": "반의어 deep (깊은)"
-        },
-        {
-          "en": "pits",
-          "ipa": "[pits]",
-          "pos": "n.",
-          "ko": "구덩이",
-          "forms": null,
-          "tip": "pit(구덩이)의 복수형"
-        },
-        {
-          "en": "features",
-          "ipa": "[fíːtʃərz]",
-          "pos": "n.",
-          "ko": "특징",
-          "forms": null,
-          "tip": "feature(특징)의 복수형"
-        },
-        {
-          "en": "common",
-          "ipa": "[kɑ́mən]",
-          "pos": "adj.",
-          "ko": "흔한",
-          "forms": null,
-          "tip": "반의어 rare (드문)"
-        },
-        {
-          "en": "formed",
-          "ipa": "[fɔ́ːrmd]",
-          "pos": "v.",
-          "ko": "형성됐다",
-          "forms": null,
-          "tip": "form(형성하다)의 과거·과거분사 — “형성됐다”"
-        },
-        {
-          "en": "scientific",
-          "ipa": "[sàiəntífik]",
-          "pos": "adj.",
-          "ko": "과학적인",
-          "forms": null,
-          "tip": "science(과학) → scientific(과학적인)"
-        },
-        {
-          "en": "tools",
-          "ipa": "[tuːlz]",
-          "pos": "n.",
-          "ko": "도구",
-          "forms": null,
-          "tip": "tool(도구)의 복수형 — DAY 20 0459 tool 과 같은 낱말"
-        },
-        {
-          "en": "information",
-          "ipa": "[ìnfərméiʃən]",
-          "pos": "n.",
-          "ko": "정보",
-          "forms": null,
-          "tip": "셀 수 없는 명사 — informations (X)"
-        },
-        {
-          "en": "created",
-          "ipa": "[kriéitid]",
-          "pos": "v.",
-          "ko": "만들어졌다",
-          "forms": null,
-          "tip": "create(만들다)의 과거·과거분사 — “만들어졌다”"
-        },
-        {
-          "en": "discoveries",
-          "ipa": "[diskʌ́vəriz]",
-          "pos": "n.",
-          "ko": "발견",
-          "forms": null,
-          "tip": "discovery(발견)의 복수형 — y → ies"
-        }
-      ]
+     "no": "0495",
+     "en": "volume",
+     "ipa": "[vɑ́ljuːm]",
+     "pos": "n.",
+     "ko": "1. (TV·라디오 등의) 음량 2. 양, 용량",
+     "forms": null,
+     "ex": "Turn down the volume of the TV.",
+     "exKo": "TV 음량을 낮춰라.",
+     "exs": [
+      {
+       "en": "Turn down the volume of the TV.",
+       "ko": "TV 음량을 낮춰라.",
+       "hide": "volume",
+       "tag": null
+      },
+      {
+       "en": "I received a large volume of mail.",
+       "ko": "나는 대량의 우편물을 받았다.",
+       "hide": "volume",
+       "tag": null
+      }
+     ]
     },
     {
-      "id": "2026-12-17",
-      "label": "12월 17일 · 24단어 + 문장 35",
-      "date": "2026-12-17",
-      "unit": "DAY 20",
-      "title": "DAY 20",
-      "source": "능률 VOCA · DAY 20 (p.124~129, 0457~0480) — 문장까지 시험 범위",
-      "words": [
-        {
-          "no": "0457",
-          "en": "giant",
-          "ipa": "[dʒáiənt]",
-          "pos": "n./adj.",
-          "ko": "1. 거인 2. 거대한, 특대의",
-          "forms": null,
-          "ex": "That man is as big as a giant.",
-          "exKo": "저 남자는 거인처럼 엄청나게 크다.",
-          "exs": [
-            {
-              "en": "That man is as big as a giant.",
-              "ko": "저 남자는 거인처럼 엄청나게 크다.",
-              "hide": "giant",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "a giant size",
-              "ko": "특대 사이즈"
-            }
-          ],
-          "rel": "huge 0423 형 거대한"
-        },
-        {
-          "no": "0458",
-          "en": "fortunately",
-          "ipa": "[fɔ́ːrtʃənətli]",
-          "pos": "adv.",
-          "ko": "운 좋게, 다행히",
-          "forms": null,
-          "ex": "Fortunately, we arrived on time.",
-          "exKo": "운 좋게도, 우리는 제시간에 도착했다.",
-          "exs": [
-            {
-              "en": "Fortunately, we arrived on time.",
-              "ko": "운 좋게도, 우리는 제시간에 도착했다.",
-              "hide": "Fortunately",
-              "tag": null
-            }
-          ],
-          "rel": "fortunate 형 운이 좋은 · fortune 0361 명 운 · 반의어 unfortunately 0570 부 불행히도"
-        },
-        {
-          "no": "0459",
-          "en": "tool",
-          "ipa": "[tuːl]",
-          "pos": "n.",
-          "ko": "도구, 연장",
-          "forms": null,
-          "ex": "Animals can also use tools.",
-          "exKo": "동물들도 또한 도구를 사용할 수 있다.",
-          "exs": [
-            {
-              "en": "Animals can also use tools.",
-              "ko": "동물들도 또한 도구를 사용할 수 있다.",
-              "hide": "tools",
-              "tag": "교과서"
-            }
-          ],
-          "phr": [
-            {
-              "en": "a kitchen tool",
-              "ko": "주방 도구"
-            }
-          ],
-          "rel": "instrument 0459 (도구, 기구)"
-        },
-        {
-          "no": "0460",
-          "en": "universe",
-          "ipa": "[júːnəvə̀rs]",
-          "pos": "n.",
-          "ko": "(the …) 우주",
-          "forms": null,
-          "ex": "No one knows the exact size of the universe.",
-          "exKo": "아무도 우주의 정확한 크기를 모른다.",
-          "exs": [
-            {
-              "en": "No one knows the exact size of the universe.",
-              "ko": "아무도 우주의 정확한 크기를 모른다.",
-              "hide": "universe",
-              "tag": null
-            }
-          ]
-        },
-        {
-          "no": "0461",
-          "en": "global",
-          "ipa": "[glóubəl]",
-          "pos": "adj.",
-          "ko": "세계적인, 지구 전체의",
-          "forms": null,
-          "ex": "The company is leading the global market.",
-          "exKo": "그 회사는 세계 시장을 선도하고 있다.",
-          "exs": [
-            {
-              "en": "The company is leading the global market.",
-              "ko": "그 회사는 세계 시장을 선도하고 있다.",
-              "hide": "global",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "global warming",
-              "ko": "지구온난화"
-            }
-          ]
-        },
-        {
-          "no": "0462",
-          "en": "single",
-          "ipa": "[síŋgəl]",
-          "pos": "adj.",
-          "ko": "1. 단독의, 단하나의 2. 미혼의, 독신의 3. 1인용의",
-          "forms": null,
-          "ex": "We lost the game by a single point.",
-          "exKo": "우리는 단 1점 차로 그 경기에 졌다.",
-          "exs": [
-            {
-              "en": "We lost the game by a single point.",
-              "ko": "우리는 단 1점 차로 그 경기에 졌다.",
-              "hide": "single",
-              "tag": null
-            },
-            {
-              "en": "He is still single.",
-              "ko": "그는 아직 미혼이다.",
-              "hide": "single",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "a single room",
-              "ko": "1인실"
-            }
-          ],
-          "rel": "double 0375 형 이중의; 2인용의",
-          "tip": "solo 는 혼자서 무언가를 하는 동작에 쓰는 말이에요. 애인이 없거나 미혼인 사람은 single 이라고 해요."
-        },
-        {
-          "no": "0463",
-          "en": "rough",
-          "ipa": "[rʌf]",
-          "pos": "adj.",
-          "ko": "1. (표면이) 거친 2. 대강의 3. 힘든",
-          "forms": null,
-          "ex": "His hands are hard and rough.",
-          "exKo": "그의 손은 딱딱하고 거칠다.",
-          "exs": [
-            {
-              "en": "His hands are hard and rough.",
-              "ko": "그의 손은 딱딱하고 거칠다.",
-              "hide": "rough",
-              "tag": null
-            },
-            {
-              "en": "I drew a rough sketch of my room.",
-              "ko": "나는 내 방을 대강 스케치했다.",
-              "hide": "rough",
-              "tag": null
-            },
-            {
-              "en": "He had a rough time.",
-              "ko": "그는 힘든 시간을 보냈다.",
-              "hide": "rough",
-              "tag": null
-            }
-          ],
-          "rel": "반의어 smooth 0547 형 매끄러운"
-        },
-        {
-          "no": "0464",
-          "en": "salary",
-          "ipa": "[sǽləri]",
-          "pos": "n.",
-          "ko": "급여",
-          "forms": null,
-          "ex": "The salary was lower than I expected.",
-          "exKo": "급여는 내가 예상한 것보다 더 적었다.",
-          "exs": [
-            {
-              "en": "The salary was lower than I expected.",
-              "ko": "급여는 내가 예상한 것보다 더 적었다.",
-              "hide": "salary",
-              "tag": null
-            }
-          ]
-        },
-        {
-          "no": "0465",
-          "en": "pimple",
-          "ipa": "[pímpəl]",
-          "pos": "n.",
-          "ko": "여드름, 뾰루지",
-          "forms": null,
-          "ex": "He has pimples on his cheeks.",
-          "exKo": "그는 뺨에 여드름이 났다.",
-          "exs": [
-            {
-              "en": "He has pimples on his cheeks.",
-              "ko": "그는 뺨에 여드름이 났다.",
-              "hide": "pimples",
-              "tag": null
-            }
-          ]
-        },
-        {
-          "no": "0466",
-          "en": "raindrop",
-          "ipa": "[réindrɑ̀p]",
-          "pos": "n.",
-          "ko": "빗방울",
-          "forms": null,
-          "ex": "Raindrops fell on her head.",
-          "exKo": "빗방울들이 그녀의 머리에 떨어졌다.",
-          "exs": [
-            {
-              "en": "Raindrops fell on her head.",
-              "ko": "빗방울들이 그녀의 머리에 떨어졌다.",
-              "hide": "Raindrops",
-              "tag": null
-            }
-          ]
-        },
-        {
-          "no": "0467",
-          "en": "sweat",
-          "ipa": "[swet]",
-          "pos": "n./v.",
-          "ko": "1. 땀 2. 땀을 흘리다",
-          "forms": null,
-          "ex": "Sweat poured down my face.",
-          "exKo": "땀이 내 얼굴을 타고 흘러내렸다.",
-          "exs": [
-            {
-              "en": "Sweat poured down my face.",
-              "ko": "땀이 내 얼굴을 타고 흘러내렸다.",
-              "hide": "Sweat",
-              "tag": null
-            },
-            {
-              "en": "He sweats a lot when he dances.",
-              "ko": "그는 춤출 때 땀을 많이 흘린다.",
-              "hide": "sweats",
-              "tag": null
-            }
-          ]
-        },
-        {
-          "no": "0468",
-          "en": "rude",
-          "ipa": "[ruːd]",
-          "pos": "adj.",
-          "ko": "무례한, 버릇없는",
-          "forms": null,
-          "ex": "Don't be rude to the elderly.",
-          "exKo": "어르신들께 버릇없이 굴지 마라.",
-          "exs": [
-            {
-              "en": "Don't be rude to the elderly.",
-              "ko": "어르신들께 버릇없이 굴지 마라.",
-              "hide": "rude",
-              "tag": "교과서"
-            }
-          ],
-          "rel": "반의어 polite 0515 형 공손한, 예의 바른"
-        },
-        {
-          "no": "0469",
-          "en": "challenge",
-          "ipa": "[tʃǽləndʒ]",
-          "pos": "n./v.",
-          "ko": "1. 도전, 난제 2. 도전하다 3. 이의를 제기하다",
-          "forms": null,
-          "ex": "This project was a challenge for me.",
-          "exKo": "이 프로젝트는 내게 도전이었다.",
-          "exs": [
-            {
-              "en": "This project was a challenge for me.",
-              "ko": "이 프로젝트는 내게 도전이었다.",
-              "hide": "challenge",
-              "tag": null
-            },
-            {
-              "en": "He challenged the world record.",
-              "ko": "그는 세계 기록에 도전했다.",
-              "hide": "challenged",
-              "tag": null
-            },
-            {
-              "en": "She challenged his view.",
-              "ko": "그녀는 그의 견해에 이의를 제기했다.",
-              "hide": "challenged",
-              "tag": null
-            }
-          ]
-        },
-        {
-          "no": "0470",
-          "en": "frankly",
-          "ipa": "[frǽŋkli]",
-          "pos": "adv.",
-          "ko": "1. 솔직히, 노골적으로 2. 솔직히 말해서",
-          "forms": null,
-          "ex": "He always speaks frankly.",
-          "exKo": "그는 항상 솔직하게 말한다.",
-          "exs": [
-            {
-              "en": "He always speaks frankly.",
-              "ko": "그는 항상 솔직하게 말한다.",
-              "hide": "frankly",
-              "tag": null
-            },
-            {
-              "en": "Frankly, I don't like his idea.",
-              "ko": "솔직히 말해서, 나는 그의 생각이 마음에 들지 않는다.",
-              "hide": "Frankly",
-              "tag": null
-            }
-          ]
-        },
-        {
-          "no": "0471",
-          "en": "neighbor",
-          "ipa": "[néibər]",
-          "pos": "n.",
-          "ko": "이웃",
-          "forms": null,
-          "ex": "He is my new neighbor.",
-          "exKo": "그는 내 새로 온 이웃이다.",
-          "exs": [
-            {
-              "en": "He is my new neighbor.",
-              "ko": "그는 내 새로 온 이웃이다.",
-              "hide": "neighbor",
-              "tag": null
-            }
-          ],
-          "rel": "neighborhood 명 이웃, 지역, 동네"
-        },
-        {
-          "no": "0472",
-          "en": "unfair",
-          "ipa": "[ʌ̀nfɛ́ər]",
-          "pos": "adj.",
-          "ko": "불공평한, 불공정한",
-          "forms": null,
-          "ex": "It's unfair to give her more time.",
-          "exKo": "그녀에게 시간을 더 주는 것은 불공평하다.",
-          "exs": [
-            {
-              "en": "It's unfair to give her more time.",
-              "ko": "그녀에게 시간을 더 주는 것은 불공평하다.",
-              "hide": "unfair",
-              "tag": null
-            }
-          ],
-          "rel": "반의어 fair 0450 형 공정한, 공평한"
-        },
-        {
-          "no": "0473",
-          "en": "else",
-          "ipa": "[els]",
-          "pos": "adj./adv.",
-          "ko": "1. 그 밖의, 다른 2. 그 밖에, 달리",
-          "forms": null,
-          "ex": "Do you need anything else?",
-          "exKo": "다른 필요한 것이 있으세요?",
-          "exs": [
-            {
-              "en": "Do you need anything else?",
-              "ko": "다른 필요한 것이 있으세요?",
-              "hide": "else",
-              "tag": null
-            },
-            {
-              "en": "I don't want to live anywhere else.",
-              "ko": "나는 다른 어느 곳에서도 살고 싶지 않다.",
-              "hide": "else",
-              "tag": null
-            }
-          ]
-        },
-        {
-          "no": "0474",
-          "en": "swing",
-          "ipa": "[swiŋ]",
-          "pos": "v.",
-          "ko": "1. 흔들리다, 흔들다 2. (방망이 등을) 휘두르다",
-          "forms": "swing – swung – swung",
-          "ex": "The gate is swinging in the wind.",
-          "exKo": "그 문은 바람에 흔들리고 있다.",
-          "exs": [
-            {
-              "en": "The gate is swinging in the wind.",
-              "ko": "그 문은 바람에 흔들리고 있다.",
-              "hide": "swinging",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "swing a bat",
-              "ko": "방망이를 휘두르다"
-            }
-          ],
-          "tip": "swing – swung – swung (불규칙 동사) · 지금 흔들리고 있으면 is swinging"
-        },
-        {
-          "no": "0475",
-          "en": "master",
-          "ipa": "[mǽstər]",
-          "pos": "n./v.",
-          "ko": "1. 대가, 명수 2. 주인 3. 숙달하다, 마스터하다",
-          "forms": null,
-          "ex": "She is a master of chess.",
-          "exKo": "그녀는 체스의 대가이다.",
-          "exs": [
-            {
-              "en": "She is a master of chess.",
-              "ko": "그녀는 체스의 대가이다.",
-              "hide": "master",
-              "tag": null
-            },
-            {
-              "en": "The dog followed its master.",
-              "ko": "그 개는 주인을 따라갔다.",
-              "hide": "master",
-              "tag": null
-            },
-            {
-              "en": "I will master English.",
-              "ko": "나는 영어를 숙달할 것이다.",
-              "hide": "master",
-              "tag": "교과서"
-            }
-          ]
-        },
-        {
-          "no": "0476",
-          "en": "code",
-          "ipa": "[koud]",
-          "pos": "n.",
-          "ko": "암호, 부호",
-          "forms": null,
-          "ex": "The letter was written in code.",
-          "exKo": "그 편지는 암호로 쓰여 있다.",
-          "exs": [
-            {
-              "en": "The letter was written in code.",
-              "ko": "그 편지는 암호로 쓰여 있다.",
-              "hide": "code",
-              "tag": null
-            },
-            {
-              "en": "He asked for help in Morse code.",
-              "ko": "그는 모스 부호로 도움을 요청했다.",
-              "hide": "code",
-              "tag": null
-            }
-          ],
-          "phr": [
-            {
-              "en": "in code",
-              "ko": "암호로"
-            },
-            {
-              "en": "Morse code",
-              "ko": "모스 부호"
-            }
-          ]
-        },
-        {
-          "no": "0477",
-          "en": "battery",
-          "ipa": "[bǽtəri]",
-          "pos": "n.",
-          "ko": "배터리",
-          "forms": null,
-          "ex": "I need to change the battery in my watch.",
-          "exKo": "나는 내 손목시계 배터리를 교체해야 한다.",
-          "exs": [
-            {
-              "en": "I need to change the battery in my watch.",
-              "ko": "나는 내 손목시계 배터리를 교체해야 한다.",
-              "hide": "battery",
-              "tag": null
-            }
-          ]
-        },
-        {
-          "no": "0478",
-          "en": "make fun of",
-          "ipa": null,
-          "pos": "phr.",
-          "ko": "…을 놀리다",
-          "forms": "make fun of – made fun of – made fun of",
-          "ex": "Stop making fun of her.",
-          "exKo": "그녀를 그만 놀려라.",
-          "exs": [
-            {
-              "en": "Stop making fun of her.",
-              "ko": "그녀를 그만 놀려라.",
-              "hide": "making fun of",
-              "tag": null
-            }
-          ],
-          "tip": "make fun of + 사람 = “~을 놀리다” · fun(재미)과 헷갈리지 않게!"
-        },
-        {
-          "no": "0479",
-          "en": "be afraid of",
-          "ipa": null,
-          "pos": "phr.",
-          "ko": "…을 두려워하다",
-          "forms": null,
-          "ex": "She wasn't afraid of change.",
-          "exKo": "그녀는 변화를 두려워하지 않았다.",
-          "exs": [
-            {
-              "en": "She wasn't afraid of change.",
-              "ko": "그녀는 변화를 두려워하지 않았다.",
-              "hide": "wasn't afraid of",
-              "tag": "교과서"
-            }
-          ],
-          "tip": "be afraid of + 명사 = “~을 두려워하다” · 부정은 wasn’t afraid of"
-        },
-        {
-          "no": "0480",
-          "en": "clean up",
-          "ipa": null,
-          "pos": "phr.",
-          "ko": "치우다, 청소하다",
-          "forms": "clean up – cleaned up – cleaned up",
-          "ex": "I need to clean up my room.",
-          "exKo": "나는 내 방을 청소해야 한다.",
-          "exs": [
-            {
-              "en": "I need to clean up my room.",
-              "ko": "나는 내 방을 청소해야 한다.",
-              "hide": "clean up",
-              "tag": null
-            }
-          ],
-          "tip": "clean up 은 두 낱말이 붙어 “치우다, 청소하다”라는 뜻이 돼요"
-        }
-      ]
+     "no": "0496",
+     "en": "journal",
+     "ipa": "[dʒə́ːrnl]",
+     "pos": "n.",
+     "ko": "1. 잡지, 학술지 2. 일기, 일지",
+     "forms": null,
+     "ex": "He is reading a science journal.",
+     "exKo": "그는 과학 학술지를 읽고 있다.",
+     "exs": [
+      {
+       "en": "He is reading a science journal.",
+       "ko": "그는 과학 학술지를 읽고 있다.",
+       "hide": "journal",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "keep a journal",
+       "ko": "일기를 쓰다"
+      }
+     ]
+    },
+    {
+     "no": "0497",
+     "en": "pace",
+     "ipa": "[peis]",
+     "pos": "n.",
+     "ko": "1. 속도 2. (한) 걸음, 보폭",
+     "forms": null,
+     "ex": "We walked at a slow pace.",
+     "exKo": "우리는 느린 속도로 걸었다.",
+     "exs": [
+      {
+       "en": "We walked at a slow pace.",
+       "ko": "우리는 느린 속도로 걸었다.",
+       "hide": "pace",
+       "tag": null
+      },
+      {
+       "en": "Take two paces backward.",
+       "ko": "뒤로 두 걸음 가라.",
+       "hide": "paces",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0498",
+     "en": "compare",
+     "ipa": "[kəmpɛ́ər]",
+     "pos": "v.",
+     "ko": "1. 비교하다, 견주다 2. 비유하다",
+     "forms": "compare – compared – compared",
+     "ex": "Don't compare yourself with others.",
+     "exKo": "너 자신을 남들과 비교하지 마라.",
+     "exs": [
+      {
+       "en": "Don't compare yourself with others.",
+       "ko": "너 자신을 남들과 비교하지 마라.",
+       "hide": "compare",
+       "tag": null
+      },
+      {
+       "en": "He compared life to a journey.",
+       "ko": "그는 인생을 여행에 비유했다.",
+       "hide": "compared",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0499",
+     "en": "cloth",
+     "ipa": "[klɔːθ]",
+     "pos": "n.",
+     "ko": "1. 옷감 2. 천, 헝겊",
+     "forms": null,
+     "ex": "This cloth is very rough.",
+     "exKo": "이 옷감은 매우 거칠다.",
+     "exs": [
+      {
+       "en": "This cloth is very rough.",
+       "ko": "이 옷감은 매우 거칠다.",
+       "hide": "cloth",
+       "tag": null
+      },
+      {
+       "en": "We used cloth napkins.",
+       "ko": "우리는 천으로 된 냅킨을 사용했다.",
+       "hide": "cloth",
+       "tag": "교과서"
+      }
+     ],
+     "rel": "clothes 명 옷"
+    },
+    {
+     "no": "0500",
+     "en": "novel",
+     "ipa": "[nɑ́vəl]",
+     "pos": "n.",
+     "ko": "소설",
+     "forms": null,
+     "ex": "The novel was made into a movie.",
+     "exKo": "그 소설은 영화로 제작되었다.",
+     "exs": [
+      {
+       "en": "The novel was made into a movie.",
+       "ko": "그 소설은 영화로 제작되었다.",
+       "hide": "novel",
+       "tag": null
+      }
+     ],
+     "rel": "fiction (유의어) 소설"
+    },
+    {
+     "no": "0501",
+     "en": "rate",
+     "ipa": "[reit]",
+     "pos": "n.",
+     "ko": "1. 비율, -율 2. 속도 3. 요금",
+     "forms": null,
+     "ex": "The death rate from cancer decreased last year.",
+     "exKo": "암으로 인한 사망률이 작년에 줄었다.",
+     "exs": [
+      {
+       "en": "The death rate from cancer decreased last year.",
+       "ko": "암으로 인한 사망률이 작년에 줄었다.",
+       "hide": "rate",
+       "tag": null
+      },
+      {
+       "en": "Children grow up at different rates.",
+       "ko": "아이들은 서로 다른 속도로 자란다.",
+       "hide": "rates",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "a special rate",
+       "ko": "특별 (할인) 요금"
+      }
+     ]
+    },
+    {
+     "no": "0502",
+     "en": "stop by",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "잠시[잠깐] 들르다",
+     "forms": "stop by – stopped by – stopped by",
+     "ex": "I'll stop by your store later.",
+     "exKo": "내가 나중에 너의 가게에 잠시 들를게.",
+     "exs": [
+      {
+       "en": "I'll stop by your store later.",
+       "ko": "내가 나중에 너의 가게에 잠시 들를게.",
+       "hide": "stop by",
+       "tag": null
+      }
+     ],
+     "rel": "drop by 0720 (유의어)"
+    },
+    {
+     "no": "0503",
+     "en": "be over",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "끝나다",
+     "forms": null,
+     "ex": "The exam was over two hours ago.",
+     "exKo": "그 시험은 2시간 전에 끝났다.",
+     "exs": [
+      {
+       "en": "The exam was over two hours ago.",
+       "ko": "그 시험은 2시간 전에 끝났다.",
+       "hide": "over",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0504",
+     "en": "push down",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "…을 누르다",
+     "forms": "push down – pushed down – pushed down",
+     "ex": "Push down the handle one more time.",
+     "exKo": "그 손잡이를 한 번 더 눌러라.",
+     "exs": [
+      {
+       "en": "Push down the handle one more time.",
+       "ko": "그 손잡이를 한 번 더 눌러라.",
+       "hide": "Push down",
+       "tag": null
+      }
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "id": "2026-12-21-day22",
+   "label": "12월 21일 · 24단어 + 문장 38",
+   "date": "2026-12-21",
+   "uploadedAt": "2026-12-21",
+   "expiresAt": "2026-12-28",
+   "unit": "DAY 22",
+   "title": "DAY 22",
+   "source": "능률 VOCA · DAY 22 (p.136~141, 0505~0528) — 문장까지 시험 범위",
+   "words": [
+    {
+     "no": "0505",
+     "en": "gorgeous",
+     "ipa": "[gɔ́ːrdʒəs]",
+     "pos": "adj.",
+     "ko": "멋진, 우아한",
+     "forms": null,
+     "ex": "She bought a gorgeous wedding dress.",
+     "exKo": "그녀는 우아한 웨딩드레스를 샀다.",
+     "exs": [
+      {
+       "en": "She bought a gorgeous wedding dress.",
+       "ko": "그녀는 우아한 웨딩드레스를 샀다.",
+       "hide": "gorgeous",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0506",
+     "en": "following",
+     "ipa": "[fɑ́louiŋ]",
+     "pos": "adj.",
+     "ko": "1. (시간상으로) 다음의 2. 다음에 나오는",
+     "forms": null,
+     "ex": "She passed away the following year.",
+     "exKo": "그녀는 그 다음 해에 세상을 떠났다.",
+     "exs": [
+      {
+       "en": "She passed away the following year.",
+       "ko": "그녀는 그 다음 해에 세상을 떠났다.",
+       "hide": "following",
+       "tag": "교과서"
+      },
+      {
+       "en": "Look at the following example.",
+       "ko": "다음의 예시를 보아라.",
+       "hide": "following",
+       "tag": null
+      }
+     ],
+     "rel": "follow 0447 동 따라가다[오다]; (순서상) 뒤를 잇다"
+    },
+    {
+     "no": "0507",
+     "en": "animation",
+     "ipa": "[æ̀nəméiʃən]",
+     "pos": "n.",
+     "ko": "만화 (영화), 애니메이션",
+     "forms": null,
+     "ex": "I like the characters in this animation.",
+     "exKo": "나는 이 만화 영화의 등장인물들을 좋아한다.",
+     "exs": [
+      {
+       "en": "I like the characters in this animation.",
+       "ko": "나는 이 만화 영화의 등장인물들을 좋아한다.",
+       "hide": "animation",
+       "tag": null
+      }
+     ],
+     "rel": "comic 명 만화책 · cartoon 0415 명 만화 (영화)"
+    },
+    {
+     "no": "0508",
+     "en": "relax",
+     "ipa": "[rilǽks]",
+     "pos": "v.",
+     "ko": "1. 쉬다 2. (몸의) 긴장을 풀다, 이완시키다",
+     "forms": "relax – relaxed – relaxed",
+     "ex": "She is relaxing on the grass.",
+     "exKo": "그녀는 잔디밭 위에서 쉬고 있다.",
+     "exs": [
+      {
+       "en": "She is relaxing on the grass.",
+       "ko": "그녀는 잔디밭 위에서 쉬고 있다.",
+       "hide": "relaxing",
+       "tag": null
+      },
+      {
+       "en": "Take a deep breath and relax your body.",
+       "ko": "심호흡하고 너의 몸을 이완시켜라.",
+       "hide": "relax",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0509",
+     "en": "against",
+     "ipa": "[əgénst]",
+     "pos": "prep.",
+     "ko": "1. …에 반대하여, …에 반(反)하는 2. …에 맞서[대항하여]",
+     "forms": null,
+     "ex": "I am against his plan.",
+     "exKo": "나는 그의 계획에 반대한다.",
+     "exs": [
+      {
+       "en": "I am against his plan.",
+       "ko": "나는 그의 계획에 반대한다.",
+       "hide": "against",
+       "tag": null
+      },
+      {
+       "en": "He fought against the enemy.",
+       "ko": "그는 적군에 맞서 싸웠다.",
+       "hide": "against",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0510",
+     "en": "duty",
+     "ipa": "[djúːti]",
+     "pos": "n.",
+     "ko": "1. (도덕적·법률적) 의무 2. 직무, 임무",
+     "forms": null,
+     "ex": "He did his duty as a father.",
+     "exKo": "그는 아버지로서 의무를 다했다.",
+     "exs": [
+      {
+       "en": "He did his duty as a father.",
+       "ko": "그는 아버지로서 의무를 다했다.",
+       "hide": "duty",
+       "tag": null
+      },
+      {
+       "en": "A soldier must always follow their duty.",
+       "ko": "군인은 항상 자신의 임무를 따라야 한다.",
+       "hide": "duty",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0511",
+     "en": "fur",
+     "ipa": "[fəːr]",
+     "pos": "n.",
+     "ko": "1. (동물의 부드러운) 털 2. 모피",
+     "forms": null,
+     "ex": "The rabbit's fur is soft.",
+     "exKo": "그 토끼의 털은 부드럽다.",
+     "exs": [
+      {
+       "en": "The rabbit's fur is soft.",
+       "ko": "그 토끼의 털은 부드럽다.",
+       "hide": "fur",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "a fur coat",
+       "ko": "모피 코트"
+      }
+     ]
+    },
+    {
+     "no": "0512",
+     "en": "defend",
+     "ipa": "[difénd]",
+     "pos": "v.",
+     "ko": "방어하다, 지키다",
+     "forms": "defend – defended – defended",
+     "ex": "They defended their country against the enemy.",
+     "exKo": "그들은 적군에 맞서 조국을 지켰다.",
+     "exs": [
+      {
+       "en": "They defended their country against the enemy.",
+       "ko": "그들은 적군에 맞서 조국을 지켰다.",
+       "hide": "defended",
+       "tag": null
+      }
+     ],
+     "rel": "반의어 attack · defense 명 방어, 수비"
+    },
+    {
+     "no": "0513",
+     "en": "prove",
+     "ipa": "[pruːv]",
+     "pos": "v.",
+     "ko": "1. 증명하다, 입증하다 2. ~임이 드러나다",
+     "forms": "prove – proved – proved",
+     "ex": "She proved him wrong.",
+     "exKo": "그녀는 그가 틀렸다는 것을 증명했다.",
+     "exs": [
+      {
+       "en": "She proved him wrong.",
+       "ko": "그녀는 그가 틀렸다는 것을 증명했다.",
+       "hide": "proved",
+       "tag": null
+      },
+      {
+       "en": "The rumor proved to be true.",
+       "ko": "그 소문은 사실인 것으로 드러났다.",
+       "hide": "proved",
+       "tag": null
+      }
+     ],
+     "rel": "proof 명 증거"
+    },
+    {
+     "no": "0514",
+     "en": "charge",
+     "ipa": "[tʃɑːrdʒ]",
+     "pos": "n./v.",
+     "ko": "1. 요금 2. 책임, 담당 3. (요금을) 청구하다",
+     "forms": null,
+     "ex": "Adults have to pay the extra charge.",
+     "exKo": "성인들은 추가 요금을 내야 한다.",
+     "exs": [
+      {
+       "en": "Adults have to pay the extra charge.",
+       "ko": "성인들은 추가 요금을 내야 한다.",
+       "hide": "charge",
+       "tag": null
+      },
+      {
+       "en": "He was in charge of the event.",
+       "ko": "그가 그 행사의 책임자였다.",
+       "hide": "charge",
+       "tag": null
+      },
+      {
+       "en": "How much do you charge for this service?",
+       "ko": "이 서비스에는 얼마가 청구되나요?",
+       "hide": "charge",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0515",
+     "en": "polite",
+     "ipa": "[pəláit]",
+     "pos": "adj.",
+     "ko": "1. 예의 바른, 공손한 2. 고상한",
+     "forms": null,
+     "ex": "She is always polite to her teachers.",
+     "exKo": "그녀는 선생님들께 항상 공손하다.",
+     "exs": [
+      {
+       "en": "She is always polite to her teachers.",
+       "ko": "그녀는 선생님들께 항상 공손하다.",
+       "hide": "polite",
+       "tag": null
+      },
+      {
+       "en": "He has a polite way of speaking.",
+       "ko": "그는 고상한 말투를 가지고 있다.",
+       "hide": "polite",
+       "tag": null
+      }
+     ],
+     "rel": "반의어 rude 0468 형"
+    },
+    {
+     "no": "0516",
+     "en": "footprint",
+     "ipa": "[fútprint]",
+     "pos": "n.",
+     "ko": "발자국",
+     "forms": null,
+     "ex": "We followed footprints in the sand.",
+     "exKo": "우리는 모래 위의 발자국들을 따라갔다.",
+     "exs": [
+      {
+       "en": "We followed footprints in the sand.",
+       "ko": "우리는 모래 위의 발자국들을 따라갔다.",
+       "hide": "footprints",
+       "tag": null
+      }
+     ],
+     "rel": "fingerprint 명 지문",
+     "tip": "carbon footprint (탄소 발자국) — 사람이 활동하면서 내뿜는 이산화탄소(CO2)의 양을 의미해요. 전기를 쓰거나, 자동차를 타거나, 물건을 만들고 사는 과정에서 나오는 온실가스를 줄이려면 대중교통 이용·재사용·자원 절약이 중요해요."
+    },
+    {
+     "no": "0517",
+     "en": "impression",
+     "ipa": "[impréʃən]",
+     "pos": "n.",
+     "ko": "인상, 감상",
+     "forms": null,
+     "ex": "He made a good impression on me.",
+     "exKo": "그는 내게 좋은 인상을 주었다.",
+     "exs": [
+      {
+       "en": "He made a good impression on me.",
+       "ko": "그는 내게 좋은 인상을 주었다.",
+       "hide": "impression",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "a first impression",
+       "ko": "첫인상"
+      }
+     ],
+     "rel": "impress 0449 동 감동을 주다, (깊은) 인상을 주다"
+    },
+    {
+     "no": "0518",
+     "en": "seem",
+     "ipa": "[siːm]",
+     "pos": "v.",
+     "ko": "…처럼 보이다, …인 것 같다",
+     "forms": "seem – seemed – seemed",
+     "ex": "We achieved things that seemed impossible.",
+     "exKo": "우리는 불가능한 것처럼 보였던 것들을 이루었다.",
+     "exs": [
+      {
+       "en": "We achieved things that seemed impossible.",
+       "ko": "우리는 불가능한 것처럼 보였던 것들을 이루었다.",
+       "hide": "seemed",
+       "tag": "교과서"
+      },
+      {
+       "en": "He seems to know everything.",
+       "ko": "그는 모든 것을 아는 것 같다.",
+       "hide": "seems",
+       "tag": null
+      }
+     ],
+     "rel": "appear 0650 (유의어)"
+    },
+    {
+     "no": "0519",
+     "en": "modern",
+     "ipa": "[mɑ́dərn]",
+     "pos": "adj.",
+     "ko": "1. 현대의, 근대의 2. 최신의",
+     "forms": null,
+     "ex": "I read a book about modern history.",
+     "exKo": "나는 현대사에 관한 책을 읽었다.",
+     "exs": [
+      {
+       "en": "I read a book about modern history.",
+       "ko": "나는 현대사에 관한 책을 읽었다.",
+       "hide": "modern",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "modern technology",
+       "ko": "최신 기술"
+      }
+     ],
+     "rel": "반의어 ancient 0581 형 고대의"
+    },
+    {
+     "no": "0520",
+     "en": "link",
+     "ipa": "[liŋk]",
+     "pos": "v./n.",
+     "ko": "1. 연결하다 2. 관련시키다 3. 관계, 관련성",
+     "forms": null,
+     "ex": "The new canal will link the two cities.",
+     "exKo": "그 새로운 운하는 두 도시를 연결해 줄 것이다.",
+     "exs": [
+      {
+       "en": "The new canal will link the two cities.",
+       "ko": "그 새로운 운하는 두 도시를 연결해 줄 것이다.",
+       "hide": "link",
+       "tag": null
+      },
+      {
+       "en": "His death is linked to the accident.",
+       "ko": "그의 죽음은 그 사고와 관련있다.",
+       "hide": "linked",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "the link between stress and cancer",
+       "ko": "스트레스와 암 사이의 관계"
+      }
+     ],
+     "rel": "connect 0488 (유의어)"
+    },
+    {
+     "no": "0521",
+     "en": "instrument",
+     "ipa": "[ínstrəmənt]",
+     "pos": "n.",
+     "ko": "1. 기구, 도구 2. 악기",
+     "forms": null,
+     "ex": "A pen is a writing instrument.",
+     "exKo": "펜은 필기도구이다.",
+     "exs": [
+      {
+       "en": "A pen is a writing instrument.",
+       "ko": "펜은 필기도구이다.",
+       "hide": "instrument",
+       "tag": null
+      },
+      {
+       "en": "My favorite instrument is the violin.",
+       "ko": "내가 가장 좋아하는 악기는 바이올린이다.",
+       "hide": "instrument",
+       "tag": null
+      }
+     ],
+     "rel": "tool 0499 (유의어) · musical instrument 악기"
+    },
+    {
+     "no": "0522",
+     "en": "seafood",
+     "ipa": "[síːfuːd]",
+     "pos": "n.",
+     "ko": "해산물",
+     "forms": null,
+     "ex": "He knows a restaurant that serves fresh seafood.",
+     "exKo": "그는 신선한 해산물을 파는 식당을 안다.",
+     "exs": [
+      {
+       "en": "He knows a restaurant that serves fresh seafood.",
+       "ko": "그는 신선한 해산물을 파는 식당을 안다.",
+       "hide": "seafood",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0523",
+     "en": "mild",
+     "ipa": "[maild]",
+     "pos": "adj.",
+     "ko": "1. (정도가) 가벼운, 약한 2. (날씨가) 따뜻한 3. (사람이) 온화한",
+     "forms": null,
+     "ex": "I felt mild pain in my back.",
+     "exKo": "나는 등에 가벼운 통증을 느꼈다.",
+     "exs": [
+      {
+       "en": "I felt mild pain in my back.",
+       "ko": "나는 등에 가벼운 통증을 느꼈다.",
+       "hide": "mild",
+       "tag": null
+      },
+      {
+       "en": "The weather was mild and clear.",
+       "ko": "날씨가 따뜻하고 맑았다.",
+       "hide": "mild",
+       "tag": null
+      },
+      {
+       "en": "He seems to be a mild man.",
+       "ko": "그는 온화한 사람처럼 보인다.",
+       "hide": "mild",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0524",
+     "en": "forward",
+     "ipa": "[fɔ́ːrwərd]",
+     "pos": "adv.",
+     "ko": "앞(쪽)으로",
+     "forms": null,
+     "ex": "She moved the chair forward.",
+     "exKo": "그녀는 그 의자를 앞으로 옮겼다.",
+     "exs": [
+      {
+       "en": "She moved the chair forward.",
+       "ko": "그녀는 그 의자를 앞으로 옮겼다.",
+       "hide": "forward",
+       "tag": null
+      }
+     ],
+     "rel": "반의어 backward 0445"
+    },
+    {
+     "no": "0525",
+     "en": "absent",
+     "ipa": "[ǽbsənt]",
+     "pos": "adj.",
+     "ko": "1. 결석한 2. 없는, 부재의",
+     "forms": null,
+     "ex": "She was absent from school yesterday.",
+     "exKo": "그녀는 어제 학교에 결석했다.",
+     "exs": [
+      {
+       "en": "She was absent from school yesterday.",
+       "ko": "그녀는 어제 학교에 결석했다.",
+       "hide": "absent",
+       "tag": null
+      },
+      {
+       "en": "His name is absent from the list.",
+       "ko": "그의 이름은 명단에 없다.",
+       "hide": "absent",
+       "tag": null
+      }
+     ],
+     "rel": "반의어 present"
+    },
+    {
+     "no": "0526",
+     "en": "be covered with",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "…로 덮여 있다",
+     "forms": null,
+     "ex": "The hill is covered with green grass.",
+     "exKo": "그 언덕은 초록색 풀로 덮여 있다.",
+     "exs": [
+      {
+       "en": "The hill is covered with green grass.",
+       "ko": "그 언덕은 초록색 풀로 덮여 있다.",
+       "hide": "covered with",
+       "tag": "교과서"
+      }
+     ]
+    },
+    {
+     "no": "0527",
+     "en": "hand out",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "…을 나눠주다",
+     "forms": "hand out – handed out – handed out",
+     "ex": "He handed out gifts to us.",
+     "exKo": "그는 우리에게 선물을 나눠주었다.",
+     "exs": [
+      {
+       "en": "He handed out gifts to us.",
+       "ko": "그는 우리에게 선물을 나눠주었다.",
+       "hide": "handed out",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0528",
+     "en": "try one's best",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "최선을 다하다",
+     "forms": "try one's best – tried one's best – tried one's best",
+     "ex": "She tried her best in the race.",
+     "exKo": "그녀는 그 경주에서 최선을 다했다.",
+     "exs": [
+      {
+       "en": "She tried her best in the race.",
+       "ko": "그녀는 그 경주에서 최선을 다했다.",
+       "hide": "tried her best",
+       "tag": null
+      }
+     ],
+     "rel": "do one's best (유의어)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-day23",
+   "label": "12월 21일 · 24단어 + 문장 26",
+   "date": "2026-12-21",
+   "uploadedAt": "2026-12-21",
+   "expiresAt": "2026-12-28",
+   "unit": "DAY 23",
+   "title": "DAY 23",
+   "source": "능률 VOCA · DAY 23 (p.142~147, 0529~0552) — 문장까지 시험 범위",
+   "words": [
+    {
+     "no": "0529",
+     "en": "shoot",
+     "ipa": "[ʃuːt]",
+     "pos": "v.",
+     "ko": "1. (총 등을) 쏘다 2. (농구 등에서) 슛하다",
+     "forms": "shoot – shot – shot",
+     "ex": "He shot a gun at the target.",
+     "exKo": "그는 그 표적을 향해 총을 쏘았다.",
+     "exs": [
+      {
+       "en": "He shot a gun at the target.",
+       "ko": "그는 그 표적을 향해 총을 쏘았다.",
+       "hide": "shot",
+       "tag": null
+      },
+      {
+       "en": "The player shot and scored a goal.",
+       "ko": "그 선수는 슛을 해서 골을 넣었다.",
+       "hide": "shot",
+       "tag": null
+      }
+     ],
+     "rel": "shot 0436 명 (총기의) 발사; (농구 등에서) 슛"
+    },
+    {
+     "no": "0530",
+     "en": "rival",
+     "ipa": "[ráivəl]",
+     "pos": "n.",
+     "ko": "경쟁자, 경쟁 상대",
+     "forms": null,
+     "ex": "He beat his rival in the contest.",
+     "exKo": "그는 그 대회에서 경쟁자를 이겼다.",
+     "exs": [
+      {
+       "en": "He beat his rival in the contest.",
+       "ko": "그는 그 대회에서 경쟁자를 이겼다.",
+       "hide": "rival",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0531",
+     "en": "decision",
+     "ipa": "[disíʒən]",
+     "pos": "n.",
+     "ko": "결정, 결심",
+     "forms": null,
+     "ex": "He made a decision to travel alone.",
+     "exKo": "그는 혼자 여행하기로 결정을 내렸다.",
+     "exs": [
+      {
+       "en": "He made a decision to travel alone.",
+       "ko": "그는 혼자 여행하기로 결정을 내렸다.",
+       "hide": "decision",
+       "tag": null
+      }
+     ],
+     "rel": "decide 0492 동 결정하다, 결심하다"
+    },
+    {
+     "no": "0532",
+     "en": "cancel",
+     "ipa": "[kǽnsəl]",
+     "pos": "v.",
+     "ko": "취소하다",
+     "forms": "cancel – canceled – canceled",
+     "ex": "The game was canceled because of the rain.",
+     "exKo": "그 경기는 비 때문에 취소되었다.",
+     "exs": [
+      {
+       "en": "The game was canceled because of the rain.",
+       "ko": "그 경기는 비 때문에 취소되었다.",
+       "hide": "canceled",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0533",
+     "en": "bump",
+     "ipa": "[bʌmp]",
+     "pos": "v.",
+     "ko": "부딪치다, 충돌하다",
+     "forms": "bump – bumped – bumped",
+     "ex": "She bumped her knee against the bed.",
+     "exKo": "그녀는 침대에 무릎을 부딪쳤다.",
+     "exs": [
+      {
+       "en": "She bumped her knee against the bed.",
+       "ko": "그녀는 침대에 무릎을 부딪쳤다.",
+       "hide": "bumped",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0534",
+     "en": "throat",
+     "ipa": "[θrout]",
+     "pos": "n.",
+     "ko": "목구멍, 목",
+     "forms": null,
+     "ex": "She had a sore throat.",
+     "exKo": "그녀는 목이 아팠다.",
+     "exs": [
+      {
+       "en": "She had a sore throat.",
+       "ko": "그녀는 목이 아팠다.",
+       "hide": "throat",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "clear one's throat",
+       "ko": "목을 가다듬다"
+      }
+     ]
+    },
+    {
+     "no": "0535",
+     "en": "golden",
+     "ipa": "[góuldən]",
+     "pos": "adj.",
+     "ko": "1. 금색의, 금빛의 2. 금으로 된",
+     "forms": null,
+     "ex": "They have golden hair.",
+     "exKo": "그들은 금빛 머리카락을 가지고 있다.",
+     "exs": [
+      {
+       "en": "They have golden hair.",
+       "ko": "그들은 금빛 머리카락을 가지고 있다.",
+       "hide": "golden",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "a golden ring",
+       "ko": "금반지"
+      }
+     ],
+     "rel": "gold 명 금"
+    },
+    {
+     "no": "0536",
+     "en": "swimsuit",
+     "ipa": "[swímsuːt]",
+     "pos": "n.",
+     "ko": "수영복",
+     "forms": null,
+     "ex": "I changed into my swimsuit and went swimming.",
+     "exKo": "나는 수영복으로 갈아입고 수영하러 갔다.",
+     "exs": [
+      {
+       "en": "I changed into my swimsuit and went swimming.",
+       "ko": "나는 수영복으로 갈아입고 수영하러 갔다.",
+       "hide": "swimsuit",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0537",
+     "en": "examination",
+     "ipa": "[igzæ̀mənéiʃən]",
+     "pos": "n.",
+     "ko": "1. 시험 2. 조사, 검토 3. (의료) 검진, 검사",
+     "forms": null,
+     "ex": "I took a science examination.",
+     "exKo": "나는 과학 시험을 봤다.",
+     "exs": [
+      {
+       "en": "I took a science examination.",
+       "ko": "나는 과학 시험을 봤다.",
+       "hide": "examination",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "make a close examination",
+       "ko": "세밀한 조사를 하다"
+      },
+      {
+       "en": "a medical examination",
+       "ko": "진찰"
+      }
+     ]
+    },
+    {
+     "no": "0538",
+     "en": "passion",
+     "ipa": "[pǽʃən]",
+     "pos": "n.",
+     "ko": "열정, 열망",
+     "forms": null,
+     "ex": "He has a passion for his work.",
+     "exKo": "그는 자신의 일에 대한 열정이 있다.",
+     "exs": [
+      {
+       "en": "He has a passion for his work.",
+       "ko": "그는 자신의 일에 대한 열정이 있다.",
+       "hide": "passion",
+       "tag": null
+      }
+     ],
+     "rel": "passionate 형 열렬한",
+     "tip": "passion vs. fashion — passion은 '열정', fashion은 '유행·스타일'. 예) That dress is in fashion these days. (저 드레스는 요즘 유행이다.)"
+    },
+    {
+     "no": "0539",
+     "en": "wheel",
+     "ipa": "[wiːl]",
+     "pos": "n.",
+     "ko": "1. 바퀴 2. (자동차 등의) 핸들",
+     "forms": null,
+     "ex": "Most cars have four wheels.",
+     "exKo": "대부분의 자동차는 바퀴가 4개이다.",
+     "exs": [
+      {
+       "en": "Most cars have four wheels.",
+       "ko": "대부분의 자동차는 바퀴가 4개이다.",
+       "hide": "wheels",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "take the wheel",
+       "ko": "운전대를 잡다"
+      }
+     ]
+    },
+    {
+     "no": "0540",
+     "en": "poem",
+     "ipa": "[póuəm]",
+     "pos": "n.",
+     "ko": "(한 편의) 시(詩), 운문",
+     "forms": null,
+     "ex": "I wrote a poem to express my feelings.",
+     "exKo": "나는 내 감정을 표현하기 위해 시를 썼다.",
+     "exs": [
+      {
+       "en": "I wrote a poem to express my feelings.",
+       "ko": "나는 내 감정을 표현하기 위해 시를 썼다.",
+       "hide": "poem",
+       "tag": null
+      }
+     ],
+     "rel": "poet 명 시인 · poetry 0586 명 시(詩), 시가",
+     "tip": "poem vs. poetry — poem은 한 편의 시, poetry는 시라는 장르 전체를 말해요."
+    },
+    {
+     "no": "0541",
+     "en": "electric",
+     "ipa": "[iléktrik]",
+     "pos": "adj.",
+     "ko": "전기의, 전기로 움직이는",
+     "forms": null,
+     "ex": "I want to drive an electric car.",
+     "exKo": "나는 전기 자동차를 운전하고 싶다.",
+     "exs": [
+      {
+       "en": "I want to drive an electric car.",
+       "ko": "나는 전기 자동차를 운전하고 싶다.",
+       "hide": "electric",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "electric power",
+       "ko": "전력"
+      }
+     ],
+     "rel": "electricity 0593 명 전기"
+    },
+    {
+     "no": "0542",
+     "en": "pole",
+     "ipa": "[poul]",
+     "pos": "n.",
+     "ko": "1. 막대기, 기둥 2. (지구의) 극(極)",
+     "forms": null,
+     "ex": "She told me to stand against a pole.",
+     "exKo": "그녀가 내게 기둥에 기대어 서라고 말했다.",
+     "exs": [
+      {
+       "en": "She told me to stand against a pole.",
+       "ko": "그녀가 내게 기둥에 기대어 서라고 말했다.",
+       "hide": "pole",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "the South Pole",
+       "ko": "남극"
+      }
+     ]
+    },
+    {
+     "no": "0543",
+     "en": "birth",
+     "ipa": "[bəːrθ]",
+     "pos": "n.",
+     "ko": "탄생, 출생",
+     "forms": null,
+     "ex": "Korea has a very low birth rate.",
+     "exKo": "한국은 출생률이 매우 낮다.",
+     "exs": [
+      {
+       "en": "Korea has a very low birth rate.",
+       "ko": "한국은 출생률이 매우 낮다.",
+       "hide": "birth",
+       "tag": null
+      },
+      {
+       "en": "She gave birth to twins.",
+       "ko": "그녀는 쌍둥이를 낳았다.",
+       "hide": "birth",
+       "tag": null
+      }
+     ],
+     "rel": "birthday 명 생일 · 반의어 death 0437 명 죽음"
+    },
+    {
+     "no": "0544",
+     "en": "possible",
+     "ipa": "[pɑ́səbəl]",
+     "pos": "adj.",
+     "ko": "가능한",
+     "forms": null,
+     "ex": "Is it possible to get a train ticket?",
+     "exKo": "기차표를 구하는 것이 가능하니?",
+     "exs": [
+      {
+       "en": "Is it possible to get a train ticket?",
+       "ko": "기차표를 구하는 것이 가능하니?",
+       "hide": "possible",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "as soon as possible",
+       "ko": "가능한 한 빨리"
+      }
+     ],
+     "rel": "반의어 impossible 0579 형 불가능한"
+    },
+    {
+     "no": "0545",
+     "en": "brick",
+     "ipa": "[brik]",
+     "pos": "n.",
+     "ko": "벽돌",
+     "forms": null,
+     "ex": "They built a brick wall around the house.",
+     "exKo": "그들은 집 주위에 벽돌 담을 세웠다.",
+     "exs": [
+      {
+       "en": "They built a brick wall around the house.",
+       "ko": "그들은 집 주위에 벽돌 담을 세웠다.",
+       "hide": "brick",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0546",
+     "en": "chase",
+     "ipa": "[tʃeis]",
+     "pos": "v./n.",
+     "ko": "1. 뒤쫓다, 추적[추격]하다 2. 추적, 추격",
+     "forms": null,
+     "ex": "A cat is chasing a mouse.",
+     "exKo": "고양이가 쥐를 쫓고 있다.",
+     "exs": [
+      {
+       "en": "A cat is chasing a mouse.",
+       "ko": "고양이가 쥐를 쫓고 있다.",
+       "hide": "chasing",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "a car chase",
+       "ko": "자동차 추격"
+      }
+     ]
+    },
+    {
+     "no": "0547",
+     "en": "smooth",
+     "ipa": "[smuːð]",
+     "pos": "adj.",
+     "ko": "1. (표면이) 매끄러운, 부드러운 2. (진행이) 순조로운",
+     "forms": null,
+     "ex": "A baby's skin is very smooth.",
+     "exKo": "아기의 피부는 매우 매끄럽다.",
+     "exs": [
+      {
+       "en": "A baby's skin is very smooth.",
+       "ko": "아기의 피부는 매우 매끄럽다.",
+       "hide": "smooth",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "a smooth flight",
+       "ko": "순조로운 비행"
+      }
+     ],
+     "rel": "반의어 rough 0463 형 거친"
+    },
+    {
+     "no": "0548",
+     "en": "fashionable",
+     "ipa": "[fǽʃənəbəl]",
+     "pos": "adj.",
+     "ko": "1. 유행의, 유행하는 2. 고급의, 상류층이 애용하는",
+     "forms": null,
+     "ex": "The shop sells fashionable clothes.",
+     "exKo": "그 가게는 유행하는 옷을 판다.",
+     "exs": [
+      {
+       "en": "The shop sells fashionable clothes.",
+       "ko": "그 가게는 유행하는 옷을 판다.",
+       "hide": "fashionable",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "a fashionable restaurant",
+       "ko": "고급 음식점"
+      }
+     ],
+     "rel": "fashion 명 유행"
+    },
+    {
+     "no": "0549",
+     "en": "human",
+     "ipa": "[hjúːmən]",
+     "pos": "n./adj.",
+     "ko": "1. 인간, 사람 2. 인간[사람]의",
+     "forms": null,
+     "ex": "People once thought that only humans could use tools.",
+     "exKo": "사람들은 한때 오직 인간만이 도구를 사용할 수 있다고 생각했다.",
+     "exs": [
+      {
+       "en": "People once thought that only humans could use tools.",
+       "ko": "사람들은 한때 오직 인간만이 도구를 사용할 수 있다고 생각했다.",
+       "hide": "humans",
+       "tag": "교과서"
+      }
+     ],
+     "phr": [
+      {
+       "en": "human society",
+       "ko": "인간 사회"
+      }
+     ],
+     "rel": "human being (유의어)"
+    },
+    {
+     "no": "0550",
+     "en": "for the first time",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "처음으로",
+     "forms": null,
+     "ex": "For the first time, I could feel my heart beating fast.",
+     "exKo": "처음으로, 나는 심장이 빠르게 뛰는 것을 느낄 수 있었다.",
+     "exs": [
+      {
+       "en": "For the first time, I could feel my heart beating fast.",
+       "ko": "처음으로, 나는 심장이 빠르게 뛰는 것을 느낄 수 있었다.",
+       "hide": "For the first time",
+       "tag": "교과서"
+      }
+     ]
+    },
+    {
+     "no": "0551",
+     "en": "ask ... for ~",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "…에게 ~을 요청[부탁]하다",
+     "forms": null,
+     "ex": "I asked my teacher for advice.",
+     "exKo": "나는 선생님께 조언을 부탁했다.",
+     "exs": [
+      {
+       "en": "I asked my teacher for advice.",
+       "ko": "나는 선생님께 조언을 부탁했다.",
+       "hide": "asked my teacher for",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0552",
+     "en": "put off",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "미루다, 연기하다",
+     "forms": "put off – put off – put off",
+     "ex": "I will probably put off the work until tomorrow.",
+     "exKo": "나는 아마 그 일을 내일까지 미룰 것이다.",
+     "exs": [
+      {
+       "en": "I will probably put off the work until tomorrow.",
+       "ko": "나는 아마 그 일을 내일까지 미룰 것이다.",
+       "hide": "put off",
+       "tag": null
+      }
+     ],
+     "rel": "delay (유의어)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-day24",
+   "label": "12월 21일 · 24단어 + 문장 38",
+   "date": "2026-12-21",
+   "uploadedAt": "2026-12-21",
+   "expiresAt": "2026-12-28",
+   "unit": "DAY 24",
+   "title": "DAY 24",
+   "source": "능률 VOCA · DAY 24 (p.148~153, 0553~0576) — 문장까지 시험 범위",
+   "words": [
+    {
+     "no": "0553",
+     "en": "neighborhood",
+     "ipa": "[néibərhùd]",
+     "pos": "n.",
+     "ko": "1. (도시의) 지역, 동네 2. ((the ...)) 인근, 근처, 이웃",
+     "forms": null,
+     "ex": "We moved to a quiet neighborhood.",
+     "exKo": "우리는 조용한 지역으로 이사를 갔다.",
+     "exs": [
+      {
+       "en": "We moved to a quiet neighborhood.",
+       "ko": "우리는 조용한 지역으로 이사를 갔다.",
+       "hide": "neighborhood",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "in the neighborhood",
+       "ko": "인근에, 근처에"
+      }
+     ],
+     "rel": "neighbor 0471 명 이웃"
+    },
+    {
+     "no": "0554",
+     "en": "therefore",
+     "ipa": "[ðɛ́ərfɔ̀r]",
+     "pos": "adv.",
+     "ko": "그러므로, 그 결과",
+     "forms": null,
+     "ex": "I am seventeen, and therefore I can't vote.",
+     "exKo": "나는 17살이므로, 투표할 수 없다.",
+     "exs": [
+      {
+       "en": "I am seventeen, and therefore I can't vote.",
+       "ko": "나는 17살이므로, 투표할 수 없다.",
+       "hide": "therefore",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0555",
+     "en": "skin",
+     "ipa": "[skin]",
+     "pos": "n.",
+     "ko": "피부",
+     "forms": null,
+     "ex": "Paper napkins are not good for your skin.",
+     "exKo": "종이 냅킨은 너의 피부에 좋지 않다.",
+     "exs": [
+      {
+       "en": "Paper napkins are not good for your skin.",
+       "ko": "종이 냅킨은 너의 피부에 좋지 않다.",
+       "hide": "skin",
+       "tag": "교과서"
+      }
+     ]
+    },
+    {
+     "no": "0556",
+     "en": "divide",
+     "ipa": "[diváid]",
+     "pos": "v.",
+     "ko": "1. 나누다, 나누다 2. 분배[배분]하다",
+     "forms": "divide – divided – divided",
+     "ex": "We should divide the cake into eight pieces.",
+     "exKo": "우리는 케이크를 8조각으로 나누어야 한다.",
+     "exs": [
+      {
+       "en": "We should divide the cake into eight pieces.",
+       "ko": "우리는 케이크를 8조각으로 나누어야 한다.",
+       "hide": "divide",
+       "tag": null
+      },
+      {
+       "en": "They divided the work between themselves.",
+       "ko": "그들은 그 일을 서로 분배했다.",
+       "hide": "divided",
+       "tag": null
+      }
+     ],
+     "rel": "division 명 분할, 배분"
+    },
+    {
+     "no": "0557",
+     "en": "target",
+     "ipa": "[tɑ́rgit]",
+     "pos": "n./v.",
+     "ko": "1. 목표 2. (공격 등의) 목표물, 표적 3. 목표 대상으로 삼다",
+     "forms": null,
+     "ex": "We reached our sales target.",
+     "exKo": "우리는 판매 목표를 달성했다.",
+     "exs": [
+      {
+       "en": "We reached our sales target.",
+       "ko": "우리는 판매 목표를 달성했다.",
+       "hide": "target",
+       "tag": null
+      },
+      {
+       "en": "The hunter missed his target.",
+       "ko": "그 사냥꾼은 목표물을 놓쳤다.",
+       "hide": "target",
+       "tag": null
+      },
+      {
+       "en": "This event is targeted at teens.",
+       "ko": "이 행사는 십 대들을 대상으로 한다.",
+       "hide": "targeted",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0558",
+     "en": "edge",
+     "ipa": "[edʒ]",
+     "pos": "n.",
+     "ko": "1. 가장자리, 모서리 2. (칼 등의) 날",
+     "forms": null,
+     "ex": "She sat on the edge of the bed.",
+     "exKo": "그녀는 침대 가장자리에 앉았다.",
+     "exs": [
+      {
+       "en": "She sat on the edge of the bed.",
+       "ko": "그녀는 침대 가장자리에 앉았다.",
+       "hide": "edge",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "a knife's edge",
+       "ko": "칼날"
+      }
+     ],
+     "tip": "be on edge — 직역하면 '가장자리에 있다'이지만, 벼랑 끝에 선 것처럼 불안하고 초조한 상태를 뜻해요."
+    },
+    {
+     "no": "0559",
+     "en": "trust",
+     "ipa": "[trʌst]",
+     "pos": "n./v.",
+     "ko": "1. 신뢰 2. (사람을) 신뢰하다 3. (사실 등을) 믿다",
+     "forms": null,
+     "ex": "I put a lot of trust in her.",
+     "exKo": "나는 그녀를 매우 신뢰한다.",
+     "exs": [
+      {
+       "en": "I put a lot of trust in her.",
+       "ko": "나는 그녀를 매우 신뢰한다.",
+       "hide": "trust",
+       "tag": null
+      },
+      {
+       "en": "They didn't trust each other.",
+       "ko": "그들은 서로를 신뢰하지 않았다.",
+       "hide": "trust",
+       "tag": null
+      },
+      {
+       "en": "You can trust his word.",
+       "ko": "너는 그의 말을 믿어도 된다.",
+       "hide": "trust",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0560",
+     "en": "closely",
+     "ipa": "[klóusli]",
+     "pos": "adv.",
+     "ko": "1. 면밀히, 자세히 2. 밀접하게, 긴밀하게",
+     "forms": null,
+     "ex": "The doctor looked at my eye closely.",
+     "exKo": "그 의사는 내 눈을 자세히 봤다.",
+     "exs": [
+      {
+       "en": "The doctor looked at my eye closely.",
+       "ko": "그 의사는 내 눈을 자세히 봤다.",
+       "hide": "closely",
+       "tag": null
+      },
+      {
+       "en": "The two events are closely connected.",
+       "ko": "그 두 사건은 밀접하게 관련되어 있다.",
+       "hide": "closely",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0561",
+     "en": "speed",
+     "ipa": "[spiːd]",
+     "pos": "n./v.",
+     "ko": "1. 속력, 속도 2. (sped-sped) 빨리 가다, 질주하다",
+     "forms": "speed – sped – sped",
+     "ex": "The train runs at a high speed.",
+     "exKo": "그 기차는 고속으로 달린다.",
+     "exs": [
+      {
+       "en": "The train runs at a high speed.",
+       "ko": "그 기차는 고속으로 달린다.",
+       "hide": "speed",
+       "tag": null
+      },
+      {
+       "en": "A car sped along the road.",
+       "ko": "차 한 대가 도로를 따라 질주했다.",
+       "hide": "sped",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0562",
+     "en": "port",
+     "ipa": "[pɔːrt]",
+     "pos": "n.",
+     "ko": "항구",
+     "forms": null,
+     "ex": "The ship is leaving the port.",
+     "exKo": "그 배는 출항하고 있다.",
+     "exs": [
+      {
+       "en": "The ship is leaving the port.",
+       "ko": "그 배는 출항하고 있다.",
+       "hide": "port",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0563",
+     "en": "track",
+     "ipa": "[træk]",
+     "pos": "n./v.",
+     "ko": "1. (밟아서 생긴) 길 2. ((~s)) 자취, 흔적 3. 추적하다",
+     "forms": null,
+     "ex": "Follow the track into the woods.",
+     "exKo": "숲으로 난 길을 따라가라.",
+     "exs": [
+      {
+       "en": "Follow the track into the woods.",
+       "ko": "숲으로 난 길을 따라가라.",
+       "hide": "track",
+       "tag": null
+      },
+      {
+       "en": "A bear left tracks on the ground.",
+       "ko": "곰 한 마리가 땅에 자취를 남겼다.",
+       "hide": "tracks",
+       "tag": null
+      },
+      {
+       "en": "The police tracked the thief.",
+       "ko": "경찰은 그 도둑을 추적했다.",
+       "hide": "tracked",
+       "tag": null
+      }
+     ],
+     "tip": "음악의 track(곡) — 예전에는 각 악기·목소리를 따로 녹음한 하나의 경로(track)로 여겨서, 지금은 앨범의 한 곡을 track이라고 해요."
+    },
+    {
+     "no": "0564",
+     "en": "choice",
+     "ipa": "[tʃɔis]",
+     "pos": "n.",
+     "ko": "1. 선택권 2. 선택(하는 행동)",
+     "forms": null,
+     "ex": "You have a choice of coffee or tea.",
+     "exKo": "너는 커피나 차 중에 선택할 수 있다.",
+     "exs": [
+      {
+       "en": "You have a choice of coffee or tea.",
+       "ko": "너는 커피나 차 중에 선택할 수 있다.",
+       "hide": "choice",
+       "tag": null
+      },
+      {
+       "en": "She will help you make a choice.",
+       "ko": "그녀는 네가 선택하는 것을 도와줄 것이다.",
+       "hide": "choice",
+       "tag": null
+      }
+     ],
+     "rel": "choose 동 선택하다, 고르다"
+    },
+    {
+     "no": "0565",
+     "en": "gradually",
+     "ipa": "[grǽdʒuəli]",
+     "pos": "adv.",
+     "ko": "서서히, 차츰",
+     "forms": null,
+     "ex": "The patient is gradually getting better.",
+     "exKo": "그 환자는 서서히 회복하고 있다.",
+     "exs": [
+      {
+       "en": "The patient is gradually getting better.",
+       "ko": "그 환자는 서서히 회복하고 있다.",
+       "hide": "gradually",
+       "tag": null
+      }
+     ],
+     "rel": "반의어 suddenly 0452 부 갑자기"
+    },
+    {
+     "no": "0566",
+     "en": "peel",
+     "ipa": "[piːl]",
+     "pos": "v.",
+     "ko": "1. (과일 등의) 껍질을 벗기다 2. 벗겨지다",
+     "forms": "peel – peeled – peeled",
+     "ex": "Peel two onions and cut them up.",
+     "exKo": "양파 두 개의 껍질을 벗기고 그것들을 잘라라.",
+     "exs": [
+      {
+       "en": "Peel two onions and cut them up.",
+       "ko": "양파 두 개의 껍질을 벗기고 그것들을 잘라라.",
+       "hide": "Peel",
+       "tag": null
+      },
+      {
+       "en": "The paint began to peel.",
+       "ko": "페인트칠이 벗겨지기 시작했다.",
+       "hide": "peel",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0567",
+     "en": "educate",
+     "ipa": "[édʒəkèit]",
+     "pos": "v.",
+     "ko": "교육하다",
+     "forms": "educate – educated – educated",
+     "ex": "She was educated abroad.",
+     "exKo": "그녀는 외국에서 교육받았다.",
+     "exs": [
+      {
+       "en": "She was educated abroad.",
+       "ko": "그녀는 외국에서 교육받았다.",
+       "hide": "educated",
+       "tag": null
+      }
+     ],
+     "rel": "education 0828 명 교육"
+    },
+    {
+     "no": "0568",
+     "en": "quietly",
+     "ipa": "[kwáiətli]",
+     "pos": "adv.",
+     "ko": "조용히, 살짝",
+     "forms": null,
+     "ex": "He quietly closed the door.",
+     "exKo": "그는 조용히 문을 닫았다.",
+     "exs": [
+      {
+       "en": "He quietly closed the door.",
+       "ko": "그는 조용히 문을 닫았다.",
+       "hide": "quietly",
+       "tag": null
+      }
+     ],
+     "rel": "quiet 형 조용한, 고요한 · 반의어 loudly"
+    },
+    {
+     "no": "0569",
+     "en": "beside",
+     "ipa": "[bisáid]",
+     "pos": "prep.",
+     "ko": "… 옆에",
+     "forms": null,
+     "ex": "He sat down beside her.",
+     "exKo": "그는 그녀의 옆에 앉았다.",
+     "exs": [
+      {
+       "en": "He sat down beside her.",
+       "ko": "그는 그녀의 옆에 앉았다.",
+       "hide": "beside",
+       "tag": null
+      }
+     ],
+     "rel": "next to (유의어)"
+    },
+    {
+     "no": "0570",
+     "en": "unfortunately",
+     "ipa": "[ʌnfɔ́ːrtʃənətli]",
+     "pos": "adv.",
+     "ko": "불행하게도, 유감스럽게도",
+     "forms": null,
+     "ex": "Unfortunately, he failed the exam.",
+     "exKo": "유감스럽게도, 그는 그 시험에 떨어졌다.",
+     "exs": [
+      {
+       "en": "Unfortunately, he failed the exam.",
+       "ko": "유감스럽게도, 그는 그 시험에 떨어졌다.",
+       "hide": "Unfortunately",
+       "tag": null
+      }
+     ],
+     "rel": "반의어 fortunately 0458 부 운 좋게, 다행히"
+    },
+    {
+     "no": "0571",
+     "en": "clearly",
+     "ipa": "[klíərli]",
+     "pos": "adv.",
+     "ko": "1. 명확하게, 분명히 2. 또렷하게",
+     "forms": null,
+     "ex": "That was clearly your mistake.",
+     "exKo": "그것은 분명히 너의 잘못이었다.",
+     "exs": [
+      {
+       "en": "That was clearly your mistake.",
+       "ko": "그것은 분명히 너의 잘못이었다.",
+       "hide": "clearly",
+       "tag": null
+      },
+      {
+       "en": "Can you speak more clearly?",
+       "ko": "좀 더 또렷하게 말씀해 주시겠어요?",
+       "hide": "clearly",
+       "tag": null
+      }
+     ],
+     "rel": "clear 형 명확한, 분명한"
+    },
+    {
+     "no": "0572",
+     "en": "repeat",
+     "ipa": "[ripíːt]",
+     "pos": "v.",
+     "ko": "1. 다시 말하다[쓰다] 2. 반복[되풀이]하다",
+     "forms": "repeat – repeated – repeated",
+     "ex": "Would you repeat that?",
+     "exKo": "그것을 다시 말씀해 주시겠어요?",
+     "exs": [
+      {
+       "en": "Would you repeat that?",
+       "ko": "그것을 다시 말씀해 주시겠어요?",
+       "hide": "repeat",
+       "tag": null
+      },
+      {
+       "en": "Switch your legs and repeat the exercise.",
+       "ko": "다리를 바꾸고 그 운동을 반복해라.",
+       "hide": "repeat",
+       "tag": "교과서"
+      }
+     ]
+    },
+    {
+     "no": "0573",
+     "en": "switch",
+     "ipa": "[switʃ]",
+     "pos": "n./v.",
+     "ko": "1. 스위치 2. 변경, 전환 3. 바꾸다, 전환하다",
+     "forms": null,
+     "ex": "The light switch is on the wall.",
+     "exKo": "그 전등 스위치는 벽에 있다.",
+     "exs": [
+      {
+       "en": "The light switch is on the wall.",
+       "ko": "그 전등 스위치는 벽에 있다.",
+       "hide": "switch",
+       "tag": null
+      },
+      {
+       "en": "She easily switched from English to German.",
+       "ko": "그녀는 영어에서 독일어로 쉽게 바꿔 말했다.",
+       "hide": "switched",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "make a switch",
+       "ko": "변경하다"
+      }
+     ]
+    },
+    {
+     "no": "0574",
+     "en": "day by day",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "나날이, 서서히",
+     "forms": null,
+     "ex": "I get more tired day by day.",
+     "exKo": "나는 나날이 더 피로해지고 있다.",
+     "exs": [
+      {
+       "en": "I get more tired day by day.",
+       "ko": "나는 나날이 더 피로해지고 있다.",
+       "hide": "day by day",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0575",
+     "en": "turn ... into ~",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "…을 ~로 바꾸다",
+     "forms": "turn ... into – turned ... into – turned ... into",
+     "ex": "They turned the prison into a hotel.",
+     "exKo": "그들은 그 교도소를 호텔로 바꾸었다.",
+     "exs": [
+      {
+       "en": "They turned the prison into a hotel.",
+       "ko": "그들은 그 교도소를 호텔로 바꾸었다.",
+       "hide": "turned the prison into",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0576",
+     "en": "roll away",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "(세월이) 흘러가 버리다",
+     "forms": "roll away – rolled away – rolled away",
+     "ex": "Another year has rolled away.",
+     "exKo": "또 한 해가 흘러가 버렸다.",
+     "exs": [
+      {
+       "en": "Another year has rolled away.",
+       "ko": "또 한 해가 흘러가 버렸다.",
+       "hide": "rolled away",
+       "tag": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-day25",
+   "label": "12월 21일 · 24단어 + 문장 29",
+   "date": "2026-12-21",
+   "uploadedAt": "2026-12-21",
+   "expiresAt": "2026-12-28",
+   "unit": "DAY 25",
+   "title": "DAY 25",
+   "source": "능률 VOCA · DAY 25 (p.154~159, 0577~0600) — 문장까지 시험 범위",
+   "words": [
+    {
+     "no": "0577",
+     "en": "goods",
+     "ipa": "[gudz]",
+     "pos": "n.",
+     "ko": "상품, 제품",
+     "forms": null,
+     "ex": "The store sells a lot of cheap goods.",
+     "exKo": "그 가게는 저렴한 제품을 많이 판다.",
+     "exs": [
+      {
+       "en": "The store sells a lot of cheap goods.",
+       "ko": "그 가게는 저렴한 제품을 많이 판다.",
+       "hide": "goods",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0578",
+     "en": "announce",
+     "ipa": "[ənáuns]",
+     "pos": "v.",
+     "ko": "발표하다, 알리다",
+     "forms": "announce – announced – announced",
+     "ex": "The singer announced her wedding.",
+     "exKo": "그 가수는 자신의 결혼을 발표했다.",
+     "exs": [
+      {
+       "en": "The singer announced her wedding.",
+       "ko": "그 가수는 자신의 결혼을 발표했다.",
+       "hide": "announced",
+       "tag": null
+      }
+     ],
+     "rel": "announcer 명 방송 진행자, 아나운서 · announcement 명 발표"
+    },
+    {
+     "no": "0579",
+     "en": "impossible",
+     "ipa": "[impɑ́səbəl]",
+     "pos": "adj.",
+     "ko": "불가능한",
+     "forms": null,
+     "ex": "It was impossible for him to catch any fish.",
+     "exKo": "그가 물고기를 잡는 것은 불가능했다.",
+     "exs": [
+      {
+       "en": "It was impossible for him to catch any fish.",
+       "ko": "그가 물고기를 잡는 것은 불가능했다.",
+       "hide": "impossible",
+       "tag": "교과서"
+      }
+     ],
+     "rel": "반의어 possible 0544 형 가능한"
+    },
+    {
+     "no": "0580",
+     "en": "public",
+     "ipa": "[pʌ́blik]",
+     "pos": "adj./n.",
+     "ko": "1. 대중의 2. 공공의 3. ((the ...)) 대중",
+     "forms": null,
+     "ex": "The president decided to follow public opinion.",
+     "exKo": "그 대통령은 대중의 의견을 따르기로 결정했다.",
+     "exs": [
+      {
+       "en": "The president decided to follow public opinion.",
+       "ko": "그 대통령은 대중의 의견을 따르기로 결정했다.",
+       "hide": "public",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "a public library",
+       "ko": "공공 도서관"
+      },
+      {
+       "en": "the general public",
+       "ko": "일반 대중"
+      }
+     ],
+     "rel": "반의어 private 0642"
+    },
+    {
+     "no": "0581",
+     "en": "ancient",
+     "ipa": "[éinʃənt]",
+     "pos": "adj.",
+     "ko": "1. 고대의 2. 아주 오래된",
+     "forms": null,
+     "ex": "I like ancient history classes.",
+     "exKo": "나는 고대사 수업을 좋아한다.",
+     "exs": [
+      {
+       "en": "I like ancient history classes.",
+       "ko": "나는 고대사 수업을 좋아한다.",
+       "hide": "ancient",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "an ancient tradition",
+       "ko": "아주 오래된 전통"
+      }
+     ],
+     "rel": "반의어 modern 0519 형 현대의"
+    },
+    {
+     "no": "0582",
+     "en": "storm",
+     "ipa": "[stɔːrm]",
+     "pos": "n.",
+     "ko": "폭풍, 폭풍우",
+     "forms": null,
+     "ex": "Many trees fell down in the storm.",
+     "exKo": "많은 나무들이 그 폭풍에 쓰러졌다.",
+     "exs": [
+      {
+       "en": "Many trees fell down in the storm.",
+       "ko": "많은 나무들이 그 폭풍에 쓰러졌다.",
+       "hide": "storm",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0583",
+     "en": "wire",
+     "ipa": "[wáiər]",
+     "pos": "n.",
+     "ko": "1. 철사 2. (전화 등의) 선, 전선",
+     "forms": null,
+     "ex": "I need a tool to cut this wire.",
+     "exKo": "나는 이 철사를 자를 도구가 필요하다.",
+     "exs": [
+      {
+       "en": "I need a tool to cut this wire.",
+       "ko": "나는 이 철사를 자를 도구가 필요하다.",
+       "hide": "wire",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "a telephone wire",
+       "ko": "전화선"
+      }
+     ]
+    },
+    {
+     "no": "0584",
+     "en": "landmark",
+     "ipa": "[lǽndmɑ̀rk]",
+     "pos": "n.",
+     "ko": "주요 지형지물, 랜드마크",
+     "forms": null,
+     "ex": "That tall building is a landmark in this city.",
+     "exKo": "저 높은 건물이 이 도시의 랜드마크이다.",
+     "exs": [
+      {
+       "en": "That tall building is a landmark in this city.",
+       "ko": "저 높은 건물이 이 도시의 랜드마크이다.",
+       "hide": "landmark",
+       "tag": null
+      }
+     ],
+     "tip": "랜드마크 — 어떤 지역을 대표하거나 다른 지역과 구별되는 지형·시설물. 원래 항해사나 여행자가 특정 장소를 다시 찾도록 만든 표식이었지만, 오늘날에는 건물·조형물·문화유산·지형 등 특정 장소를 상징하는 대상(에펠탑, 자유의 여신상, 남산 타워 등)을 뜻해요."
+    },
+    {
+     "no": "0585",
+     "en": "introduce",
+     "ipa": "[ìntrədúːs]",
+     "pos": "v.",
+     "ko": "소개하다",
+     "forms": "introduce – introduced – introduced",
+     "ex": "Please introduce yourself.",
+     "exKo": "자기 소개를 부탁드립니다.",
+     "exs": [
+      {
+       "en": "Please introduce yourself.",
+       "ko": "자기 소개를 부탁드립니다.",
+       "hide": "introduce",
+       "tag": "교과서"
+      }
+     ],
+     "rel": "introduction 명 소개"
+    },
+    {
+     "no": "0586",
+     "en": "poetry",
+     "ipa": "[póuətri]",
+     "pos": "n.",
+     "ko": "시(詩), 시가",
+     "forms": null,
+     "ex": "I like poetry more than novels.",
+     "exKo": "나는 소설보다 시를 더 좋아한다.",
+     "exs": [
+      {
+       "en": "I like poetry more than novels.",
+       "ko": "나는 소설보다 시를 더 좋아한다.",
+       "hide": "poetry",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "modern poetry",
+       "ko": "현대시"
+      }
+     ],
+     "rel": "poem 0540 명 (한 편의) 시(詩), 운문"
+    },
+    {
+     "no": "0587",
+     "en": "dust",
+     "ipa": "[dʌst]",
+     "pos": "n.",
+     "ko": "먼지, 티끌",
+     "forms": null,
+     "ex": "My desk is covered with dust.",
+     "exKo": "내 책상은 먼지로 덮여 있다.",
+     "exs": [
+      {
+       "en": "My desk is covered with dust.",
+       "ko": "내 책상은 먼지로 덮여 있다.",
+       "hide": "dust",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0588",
+     "en": "wave",
+     "ipa": "[weiv]",
+     "pos": "n./v.",
+     "ko": "1. 파도, 물결 2. (손을) 흔들다 3. 흔들다, 흔들리다",
+     "forms": null,
+     "ex": "We played in the waves.",
+     "exKo": "우리는 파도를 타며 놀았다.",
+     "exs": [
+      {
+       "en": "We played in the waves.",
+       "ko": "우리는 파도를 타며 놀았다.",
+       "hide": "waves",
+       "tag": null
+      },
+      {
+       "en": "Someone is waving at us.",
+       "ko": "누군가 우리에게 손을 흔들고 있다.",
+       "hide": "waving",
+       "tag": null
+      },
+      {
+       "en": "The leaves waved in the wind.",
+       "ko": "나뭇잎들이 바람에 흔들렸다.",
+       "hide": "waved",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0589",
+     "en": "nor",
+     "ipa": "[nɔːr]",
+     "pos": "conj.",
+     "ko": "…도 또한 아니다",
+     "forms": null,
+     "ex": "It's neither hot nor cold today.",
+     "exKo": "오늘은 덥지도 춥지도 않다.",
+     "exs": [
+      {
+       "en": "It's neither hot nor cold today.",
+       "ko": "오늘은 덥지도 춥지도 않다.",
+       "hide": "nor",
+       "tag": null
+      }
+     ],
+     "tip": "neither A nor B — 'A도 아니고 B도 아니다'. 예) Neither my brother nor I like broccoli. (내 동생도 나도 브로콜리를 좋아하지 않는다.)"
+    },
+    {
+     "no": "0590",
+     "en": "chemical",
+     "ipa": "[kémikəl]",
+     "pos": "adj./n.",
+     "ko": "1. 화학의, 화학적인 2. (-s) 화학 물질",
+     "forms": null,
+     "ex": "The factory makes chemical products.",
+     "exKo": "그 공장은 화학 제품을 만든다.",
+     "exs": [
+      {
+       "en": "The factory makes chemical products.",
+       "ko": "그 공장은 화학 제품을 만든다.",
+       "hide": "chemical",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "dangerous chemicals",
+       "ko": "위험한 화학 물질"
+      }
+     ]
+    },
+    {
+     "no": "0591",
+     "en": "fake",
+     "ipa": "[feik]",
+     "pos": "adj./n.",
+     "ko": "1. 가짜의 2. 위조[모조]의 3. 가짜, 모조[위조]품",
+     "forms": null,
+     "ex": "Can you spot fake news?",
+     "exKo": "당신은 가짜 뉴스를 알아챌 수 있나요?",
+     "exs": [
+      {
+       "en": "Can you spot fake news?",
+       "ko": "당신은 가짜 뉴스를 알아챌 수 있나요?",
+       "hide": "fake",
+       "tag": "교과서"
+      },
+      {
+       "en": "The painting was a fake.",
+       "ko": "그 그림은 가짜였다.",
+       "hide": "fake",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "fake luxury goods",
+       "ko": "위조 명품"
+      }
+     ],
+     "rel": "false (유의어)"
+    },
+    {
+     "no": "0592",
+     "en": "rapidly",
+     "ipa": "[rǽpidli]",
+     "pos": "adv.",
+     "ko": "빨리, 급속히",
+     "forms": null,
+     "ex": "The boy is breathing rapidly.",
+     "exKo": "그 소년은 빠르게 숨을 쉬고 있다.",
+     "exs": [
+      {
+       "en": "The boy is breathing rapidly.",
+       "ko": "그 소년은 빠르게 숨을 쉬고 있다.",
+       "hide": "rapidly",
+       "tag": null
+      }
+     ],
+     "rel": "rapid 형 빠른"
+    },
+    {
+     "no": "0593",
+     "en": "electricity",
+     "ipa": "[ilèktrisəti]",
+     "pos": "n.",
+     "ko": "전기",
+     "forms": null,
+     "ex": "Wind can be used to create electricity.",
+     "exKo": "바람은 전기를 만드는 데 이용될 수 있다.",
+     "exs": [
+      {
+       "en": "Wind can be used to create electricity.",
+       "ko": "바람은 전기를 만드는 데 이용될 수 있다.",
+       "hide": "electricity",
+       "tag": null
+      }
+     ],
+     "rel": "electric 0541 형 전기의, 전기로 움직이는"
+    },
+    {
+     "no": "0594",
+     "en": "garage",
+     "ipa": "[gərɑ́ːʒ]",
+     "pos": "n.",
+     "ko": "차고",
+     "forms": null,
+     "ex": "She put her car in the garage.",
+     "exKo": "그녀는 자신의 차를 차고에 넣었다.",
+     "exs": [
+      {
+       "en": "She put her car in the garage.",
+       "ko": "그녀는 자신의 차를 차고에 넣었다.",
+       "hide": "garage",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0595",
+     "en": "plain",
+     "ipa": "[plein]",
+     "pos": "n./adj.",
+     "ko": "1. 평원, 평야 2. 분명한, 명백한 3. 꾸미지 않은",
+     "forms": null,
+     "ex": "It is plain that he is lying.",
+     "exKo": "그가 거짓말을 하고 있는 것이 분명하다.",
+     "exs": [
+      {
+       "en": "It is plain that he is lying.",
+       "ko": "그가 거짓말을 하고 있는 것이 분명하다.",
+       "hide": "plain",
+       "tag": null
+      },
+      {
+       "en": "That dress is plain but elegant.",
+       "ko": "저 드레스는 꾸밈이 없지만 우아하다.",
+       "hide": "plain",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "the Great Plains",
+       "ko": "(미국의) 대평원"
+      }
+     ]
+    },
+    {
+     "no": "0596",
+     "en": "bother",
+     "ipa": "[bɑ́ðər]",
+     "pos": "v.",
+     "ko": "귀찮게 하다, 괴롭히다",
+     "forms": "bother – bothered – bothered",
+     "ex": "Taking pictures in hospitals may bother other people.",
+     "exKo": "병원에서 사진을 찍는 것은 다른 사람들을 귀찮게 할 수 있다.",
+     "exs": [
+      {
+       "en": "Taking pictures in hospitals may bother other people.",
+       "ko": "병원에서 사진을 찍는 것은 다른 사람들을 귀찮게 할 수 있다.",
+       "hide": "bother",
+       "tag": "교과서"
+      }
+     ]
+    },
+    {
+     "no": "0597",
+     "en": "victory",
+     "ipa": "[víktəri]",
+     "pos": "n.",
+     "ko": "승리",
+     "forms": null,
+     "ex": "You led our team to victory.",
+     "exKo": "네가 우리 팀을 승리로 이끌었다.",
+     "exs": [
+      {
+       "en": "You led our team to victory.",
+       "ko": "네가 우리 팀을 승리로 이끌었다.",
+       "hide": "victory",
+       "tag": null
+      }
+     ],
+     "phr": [
+      {
+       "en": "achieve a victory",
+       "ko": "승리를 거두다"
+      }
+     ]
+    },
+    {
+     "no": "0598",
+     "en": "check out",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "1. …을 보다, 구경하다 2. (호텔에서) 나가다, 체크아웃하다",
+     "forms": "check out – checked out – checked out",
+     "ex": "I went to the store to check out the new products.",
+     "exKo": "나는 새 제품들을 구경하러 그 가게에 갔다.",
+     "exs": [
+      {
+       "en": "I went to the store to check out the new products.",
+       "ko": "나는 새 제품들을 구경하러 그 가게에 갔다.",
+       "hide": "check out",
+       "tag": null
+      },
+      {
+       "en": "They checked out of the hotel.",
+       "ko": "그들은 호텔에서 체크아웃했다.",
+       "hide": "checked out",
+       "tag": null
+      }
+     ]
+    },
+    {
+     "no": "0599",
+     "en": "more and more",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "점점 더 (많이)",
+     "forms": null,
+     "ex": "Big data will play a more and more important role in our lives.",
+     "exKo": "빅데이터는 우리 삶에서 점점 더 중요한 역할을 할 것이다.",
+     "exs": [
+      {
+       "en": "Big data will play a more and more important role in our lives.",
+       "ko": "빅데이터는 우리 삶에서 점점 더 중요한 역할을 할 것이다.",
+       "hide": "more and more",
+       "tag": "교과서"
+      }
+     ]
+    },
+    {
+     "no": "0600",
+     "en": "get together",
+     "ipa": null,
+     "pos": "phr.",
+     "ko": "모이다, 만나다",
+     "forms": "get together – got together – gotten together",
+     "ex": "They get together every weekend.",
+     "exKo": "그들은 주말마다 모인다.",
+     "exs": [
+      {
+       "en": "They get together every weekend.",
+       "ko": "그들은 주말마다 모인다.",
+       "hide": "get together",
+       "tag": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-adv1",
+   "label": "심화 ① 원서 필수 어휘 · 20단어",
+   "date": "2026-12-12",
+   "unit": "",
+   "title": "Vocabulary Test · 원서 필수 심화 어휘",
+   "words": [
+    {
+     "en": "curious",
+     "pos": "adj.",
+     "ko": "호기심이 많은",
+     "forms": null,
+     "ex": "The curious girl opened the box to see what was inside.",
+     "exKo": "그 호기심 많은 소녀는 안에 무엇이 있는지 보려고 상자를 열었다."
+    },
+    {
+     "en": "mysterious",
+     "pos": "adj.",
+     "ko": "신비로운, 수수께끼 같은",
+     "forms": null,
+     "ex": "A mysterious light came from the empty house.",
+     "exKo": "빈집에서 신비로운 빛이 새어 나왔다."
+    },
+    {
+     "en": "determined",
+     "pos": "adj.",
+     "ko": "단단히 마음먹은, 결심한",
+     "forms": null,
+     "ex": "She was determined to finish the race in the rain.",
+     "exKo": "그녀는 비가 오는데도 경주를 끝내기로 단단히 마음먹었다."
+    },
+    {
+     "en": "magnificent",
+     "pos": "adj.",
+     "ko": "장엄한, 아주 멋진",
+     "forms": null,
+     "ex": "A magnificent castle stood on top of the hill.",
+     "exKo": "언덕 위에 장엄한 성이 서 있었다."
+    },
+    {
+     "en": "extraordinary",
+     "pos": "adj.",
+     "ko": "비범한, 대단히 특별한",
+     "forms": null,
+     "ex": "The Wild Robot had an extraordinary way of learning.",
+     "exKo": "와일드 로봇은 대단히 특별한 방식으로 배웠다."
+    },
+    {
+     "en": "vanish",
+     "pos": "v.",
+     "ko": "사라지다",
+     "forms": "vanish – vanished – vanished",
+     "ex": "The rabbit vanished behind the tall grass.",
+     "exKo": "토끼가 키 큰 풀 뒤로 사라졌다."
+    },
+    {
+     "en": "hesitate",
+     "pos": "v.",
+     "ko": "망설이다, 주저하다",
+     "forms": "hesitate – hesitated – hesitated",
+     "ex": "Don't hesitate to ask me for help.",
+     "exKo": "도움이 필요하면 주저하지 말고 나에게 물어봐."
+    },
+    {
+     "en": "observe",
+     "pos": "v.",
+     "ko": "관찰하다, 지켜보다",
+     "forms": "observe – observed – observed",
+     "ex": "He observed the ants for a long time.",
+     "exKo": "그는 오랫동안 개미를 관찰했다."
+    },
+    {
+     "en": "discover",
+     "pos": "v.",
+     "ko": "발견하다",
+     "forms": "discover – discovered – discovered",
+     "ex": "We discovered a secret path behind the school.",
+     "exKo": "우리는 학교 뒤에서 비밀스러운 길을 발견했다."
+    },
+    {
+     "en": "courage",
+     "pos": "n.",
+     "ko": "용기",
+     "forms": null,
+     "ex": "It takes courage to say sorry first.",
+     "exKo": "먼저 미안하다고 말하는 데는 용기가 필요하다."
+    },
+    {
+     "en": "fragile",
+     "pos": "adj.",
+     "ko": "깨지기 쉬운, 연약한",
+     "forms": null,
+     "ex": "Please be careful with that fragile glass.",
+     "exKo": "그 깨지기 쉬운 유리잔을 조심해 주세요."
+    },
+    {
+     "en": "peculiar",
+     "pos": "adj.",
+     "ko": "이상한, 독특한",
+     "forms": null,
+     "ex": "There was a peculiar smell in the old attic.",
+     "exKo": "낡은 다락방에서 이상한 냄새가 났다."
+    },
+    {
+     "en": "shimmer",
+     "pos": "v.",
+     "ko": "(빛이) 반짝반짝 빛나다",
+     "forms": "shimmer – shimmered – shimmered",
+     "ex": "The lake shimmered in the moonlight.",
+     "exKo": "호수가 달빛 아래 반짝반짝 빛났다."
+    },
+    {
+     "en": "whisper",
+     "pos": "v.",
+     "ko": "속삭이다",
+     "forms": "whisper – whispered – whispered",
+     "ex": "She whispered a secret in my ear.",
+     "exKo": "그녀는 내 귀에 비밀을 속삭였다."
+    },
+    {
+     "en": "glimpse",
+     "pos": "n.",
+     "ko": "흘끗 봄, 잠깐 보기",
+     "forms": null,
+     "ex": "I caught a glimpse of a deer in the forest.",
+     "exKo": "나는 숲에서 사슴을 흘끗 보았다."
+    },
+    {
+     "en": "tremble",
+     "pos": "v.",
+     "ko": "떨다",
+     "forms": "tremble – trembled – trembled",
+     "ex": "My hands trembled with cold.",
+     "exKo": "내 손이 추위에 떨렸다."
+    },
+    {
+     "en": "abandon",
+     "pos": "v.",
+     "ko": "버리다, 두고 떠나다",
+     "forms": "abandon – abandoned – abandoned",
+     "ex": "They had to abandon the old car in the snow.",
+     "exKo": "그들은 눈 속에 낡은 차를 두고 떠나야 했다."
+    },
+    {
+     "en": "urge",
+     "pos": "v.",
+     "ko": "재촉하다, 강하게 권하다",
+     "forms": "urge – urged – urged",
+     "ex": "My mom urged me to wear a warm coat.",
+     "exKo": "엄마는 나에게 따뜻한 코트를 입으라고 재촉했다."
+    },
+    {
+     "en": "cautious",
+     "pos": "adj.",
+     "ko": "조심하는, 신중한",
+     "forms": null,
+     "ex": "Be cautious when you walk on the icy road.",
+     "exKo": "길이 얼어 있을 때는 조심해서 걸어야 한다."
+    },
+    {
+     "en": "ridiculous",
+     "pos": "adj.",
+     "ko": "터무니없는, 우스운",
+     "forms": null,
+     "ex": "The clown wore a ridiculous purple hat.",
+     "exKo": "그 광대는 우스운 보라색 모자를 쓰고 있었다."
+    }
+   ],
+   "level": "advanced",
+   "tab": "① 원서"
+  },
+  {
+   "id": "2026-12-12-adv2",
+   "label": "심화 ② 생각·감정·성격 · 20단어",
+   "date": "2026-12-12",
+   "unit": "",
+   "title": "Vocabulary Test · 생각·감정·성격 표현",
+   "words": [
+    {
+     "en": "anxious",
+     "pos": "adj.",
+     "ko": "불안한, 걱정스러운",
+     "forms": null,
+     "ex": "She felt anxious before the piano concert.",
+     "exKo": "그녀는 피아노 연주회 전에 불안했다."
+    },
+    {
+     "en": "confident",
+     "pos": "adj.",
+     "ko": "자신감 있는",
+     "forms": null,
+     "ex": "He answered with a confident smile.",
+     "exKo": "그는 자신감 있는 미소로 대답했다."
+    },
+    {
+     "en": "frustrated",
+     "pos": "adj.",
+     "ko": "답답한, 좌절한",
+     "forms": null,
+     "ex": "I felt frustrated when the computer stopped again.",
+     "exKo": "컴퓨터가 또 멈춰서 나는 답답했다."
+    },
+    {
+     "en": "grateful",
+     "pos": "adj.",
+     "ko": "감사하는",
+     "forms": null,
+     "ex": "I am grateful for all your help.",
+     "exKo": "나는 네 모든 도움에 감사하고 있어."
+    },
+    {
+     "en": "stubborn",
+     "pos": "adj.",
+     "ko": "고집 센",
+     "forms": null,
+     "ex": "My little sister is too stubborn to change her mind.",
+     "exKo": "내 여동생은 고집이 너무 세서 마음을 바꾸지 않는다."
+    },
+    {
+     "en": "enthusiastic",
+     "pos": "adj.",
+     "ko": "열정적인, 열의가 넘치는",
+     "forms": null,
+     "ex": "The class was enthusiastic about the science project.",
+     "exKo": "우리 반은 과학 프로젝트에 열정적이었다."
+    },
+    {
+     "en": "embarrassed",
+     "pos": "adj.",
+     "ko": "부끄러운, 당황한",
+     "forms": null,
+     "ex": "I felt embarrassed when I fell in front of everyone.",
+     "exKo": "나는 모두 앞에서 넘어져서 부끄러웠다."
+    },
+    {
+     "en": "disappointed",
+     "pos": "adj.",
+     "ko": "실망한",
+     "forms": null,
+     "ex": "She was disappointed that the trip was canceled.",
+     "exKo": "그녀는 여행이 취소되어 실망했다."
+    },
+    {
+     "en": "relieved",
+     "pos": "adj.",
+     "ko": "안심한, 안도하는",
+     "forms": null,
+     "ex": "I was relieved to hear that the puppy was safe.",
+     "exKo": "나는 강아지가 무사하다는 말을 듣고 안심했다."
+    },
+    {
+     "en": "jealous",
+     "pos": "adj.",
+     "ko": "부러운, 질투하는",
+     "forms": null,
+     "ex": "He was jealous of his friend's new bike.",
+     "exKo": "그는 친구의 새 자전거가 부러웠다."
+    },
+    {
+     "en": "patient",
+     "pos": "adj.",
+     "ko": "참을성 있는, 끈기 있는",
+     "forms": null,
+     "ex": "You must be patient when you learn to swim.",
+     "exKo": "수영을 배울 때는 참을성이 있어야 한다."
+    },
+    {
+     "en": "generous",
+     "pos": "adj.",
+     "ko": "관대한, 잘 베푸는",
+     "forms": null,
+     "ex": "She is generous with her time and her toys.",
+     "exKo": "그녀는 시간도 장난감도 기꺼이 나눠 준다."
+    },
+    {
+     "en": "honest",
+     "pos": "adj.",
+     "ko": "정직한",
+     "forms": null,
+     "ex": "An honest friend always tells you the truth.",
+     "exKo": "정직한 친구는 언제나 너에게 진실을 말해 준다."
+    },
+    {
+     "en": "nervous",
+     "pos": "adj.",
+     "ko": "긴장한, 초조한",
+     "forms": null,
+     "ex": "He gets nervous when he speaks in front of the class.",
+     "exKo": "그는 반 앞에서 말할 때 긴장한다."
+    },
+    {
+     "en": "lonely",
+     "pos": "adj.",
+     "ko": "외로운",
+     "forms": null,
+     "ex": "The new student felt lonely at first.",
+     "exKo": "그 전학생은 처음에 외로움을 느꼈다."
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "ko": "자랑스러운",
+     "forms": null,
+     "ex": "My dad said he was proud of me.",
+     "exKo": "아빠는 나를 자랑스러워한다고 말씀하셨다."
+    },
+    {
+     "en": "admire",
+     "pos": "v.",
+     "ko": "존경하다, 감탄하며 보다",
+     "forms": "admire – admired – admired",
+     "ex": "I admire how hard you practice every day.",
+     "exKo": "나는 네가 매일 얼마나 열심히 연습하는지 존경해."
+    },
+    {
+     "en": "comfort",
+     "pos": "v.",
+     "ko": "위로하다",
+     "forms": "comfort – comforted – comforted",
+     "ex": "She comforted her friend with a warm hug.",
+     "exKo": "그녀는 따뜻한 포옹으로 친구를 위로했다."
+    },
+    {
+     "en": "apologize",
+     "pos": "v.",
+     "ko": "사과하다",
+     "forms": "apologize – apologized – apologized",
+     "ex": "He apologized for breaking my pencil.",
+     "exKo": "그는 내 연필을 부러뜨린 것을 사과했다."
+    },
+    {
+     "en": "encourage",
+     "pos": "v.",
+     "ko": "격려하다, 용기를 북돋우다",
+     "forms": "encourage – encouraged – encouraged",
+     "ex": "My coach encouraged me to try again.",
+     "exKo": "내 코치는 나에게 다시 해 보라고 격려했다."
+    }
+   ],
+   "level": "advanced",
+   "tab": "② 감정"
+  },
+  {
+   "id": "2026-12-12-adv3",
+   "label": "심화 ③ 과학·세상·논리 · 20단어",
+   "date": "2026-12-12",
+   "unit": "",
+   "title": "Vocabulary Test · 과학·세상·논리 핵심 어휘",
+   "words": [
+    {
+     "en": "evidence",
+     "pos": "n.",
+     "ko": "증거",
+     "forms": null,
+     "ex": "The police found evidence in the garden.",
+     "exKo": "경찰은 정원에서 증거를 찾았다."
+    },
+    {
+     "en": "experiment",
+     "pos": "n.",
+     "ko": "실험",
+     "forms": null,
+     "ex": "We did an experiment with water and salt.",
+     "exKo": "우리는 물과 소금으로 실험을 했다."
+    },
+    {
+     "en": "environment",
+     "pos": "n.",
+     "ko": "환경",
+     "forms": null,
+     "ex": "We should keep our environment clean.",
+     "exKo": "우리는 환경을 깨끗하게 지켜야 한다."
+    },
+    {
+     "en": "consequence",
+     "pos": "n.",
+     "ko": "결과, 결말",
+     "forms": null,
+     "ex": "Every choice has a consequence.",
+     "exKo": "모든 선택에는 결과가 따른다."
+    },
+    {
+     "en": "compare",
+     "pos": "v.",
+     "ko": "비교하다",
+     "forms": "compare – compared – compared",
+     "ex": "Let's compare the two pictures.",
+     "exKo": "두 그림을 비교해 보자."
+    },
+    {
+     "en": "predict",
+     "pos": "v.",
+     "ko": "예측하다",
+     "forms": "predict – predicted – predicted",
+     "ex": "Can you predict what will happen next?",
+     "exKo": "다음에 무슨 일이 일어날지 예측할 수 있니?"
+    },
+    {
+     "en": "conclude",
+     "pos": "v.",
+     "ko": "결론을 내리다",
+     "forms": "conclude – concluded – concluded",
+     "ex": "We concluded that the plant needs more light.",
+     "exKo": "우리는 그 식물에 빛이 더 필요하다는 결론을 내렸다."
+    },
+    {
+     "en": "prove",
+     "pos": "v.",
+     "ko": "증명하다",
+     "forms": "prove – proved – proved",
+     "ex": "The test proved that the water was clean.",
+     "exKo": "그 검사는 물이 깨끗하다는 것을 증명했다."
+    },
+    {
+     "en": "require",
+     "pos": "v.",
+     "ko": "필요로 하다, 요구하다",
+     "forms": "require – required – required",
+     "ex": "This game requires two players.",
+     "exKo": "이 게임은 선수 두 명이 필요하다."
+    },
+    {
+     "en": "surface",
+     "pos": "n.",
+     "ko": "표면",
+     "forms": null,
+     "ex": "Small waves moved across the surface of the lake.",
+     "exKo": "작은 파도가 호수 표면을 가로질러 움직였다."
+    },
+    {
+     "en": "oxygen",
+     "pos": "n.",
+     "ko": "산소",
+     "forms": null,
+     "ex": "Trees give us the oxygen we breathe.",
+     "exKo": "나무는 우리가 숨 쉬는 산소를 준다."
+    },
+    {
+     "en": "gravity",
+     "pos": "n.",
+     "ko": "중력",
+     "forms": null,
+     "ex": "Gravity pulls the apple down to the ground.",
+     "exKo": "중력은 사과를 땅으로 끌어내린다."
+    },
+    {
+     "en": "temperature",
+     "pos": "n.",
+     "ko": "온도, 기온",
+     "forms": null,
+     "ex": "The temperature falls at night in winter.",
+     "exKo": "겨울에는 밤에 기온이 떨어진다."
+    },
+    {
+     "en": "resource",
+     "pos": "n.",
+     "ko": "자원",
+     "forms": null,
+     "ex": "Clean water is a precious resource.",
+     "exKo": "깨끗한 물은 소중한 자원이다."
+    },
+    {
+     "en": "theory",
+     "pos": "n.",
+     "ko": "이론, 가설",
+     "forms": null,
+     "ex": "His theory explains why the sky is blue.",
+     "exKo": "그의 이론은 하늘이 왜 파란지 설명한다."
+    },
+    {
+     "en": "measure",
+     "pos": "v.",
+     "ko": "재다, 측정하다",
+     "forms": "measure – measured – measured",
+     "ex": "We measured the desk with a ruler.",
+     "exKo": "우리는 자로 책상 길이를 쟀다."
+    },
+    {
+     "en": "accurate",
+     "pos": "adj.",
+     "ko": "정확한",
+     "forms": null,
+     "ex": "Is that clock accurate?",
+     "exKo": "그 시계는 정확하니?"
+    },
+    {
+     "en": "examine",
+     "pos": "v.",
+     "ko": "조사하다, 살펴보다",
+     "forms": "examine – examined – examined",
+     "ex": "The doctor examined my throat carefully.",
+     "exKo": "의사 선생님은 내 목을 꼼꼼히 살펴보았다."
+    },
+    {
+     "en": "adapt",
+     "pos": "v.",
+     "ko": "적응하다",
+     "forms": "adapt – adapted – adapted",
+     "ex": "Animals adapt to their homes over time.",
+     "exKo": "동물들은 시간이 지나며 사는 곳에 적응한다."
+    },
+    {
+     "en": "supply",
+     "pos": "v.",
+     "ko": "공급하다",
+     "forms": "supply – supplied – supplied",
+     "ex": "The farm supplies fresh milk every morning.",
+     "exKo": "그 농장은 매일 아침 신선한 우유를 공급한다."
+    }
+   ],
+   "level": "advanced",
+   "tab": "③ 과학"
+  },
+  {
+   "id": "2026-12-12-adv4",
+   "label": "심화 ④ 구동사·연결어 · 20단어",
+   "date": "2026-12-12",
+   "unit": "",
+   "title": "Vocabulary Test · 동사·구동사·연결어 심화",
+   "words": [
+    {
+     "en": "figure out",
+     "pos": "phr.",
+     "ko": "알아내다, 이해해 내다",
+     "forms": "figure out – figured out – figured out",
+     "ex": "I finally figured out how to open the box.",
+     "exKo": "나는 마침내 상자를 여는 방법을 알아냈다."
+    },
+    {
+     "en": "give up",
+     "pos": "phr.",
+     "ko": "포기하다",
+     "forms": "give up – gave up – given up",
+     "ex": "Never give up, even when it feels hard.",
+     "exKo": "힘들게 느껴져도 절대 포기하지 마."
+    },
+    {
+     "en": "look forward to",
+     "pos": "phr.",
+     "ko": "기대하다",
+     "forms": "look forward to – looked forward to – looked forward to",
+     "ex": "I look forward to seeing you at the party.",
+     "exKo": "나는 파티에서 너를 만나기를 기대하고 있어."
+    },
+    {
+     "en": "come up with",
+     "pos": "phr.",
+     "ko": "생각해 내다",
+     "forms": "come up with – came up with – come up with",
+     "ex": "She came up with a clever idea.",
+     "exKo": "그녀는 기발한 생각을 떠올렸다."
+    },
+    {
+     "en": "run out of",
+     "pos": "phr.",
+     "ko": "다 써 버리다, 떨어지다",
+     "forms": "run out of – ran out of – run out of",
+     "ex": "We ran out of milk this morning.",
+     "exKo": "오늘 아침 우리는 우유가 다 떨어졌다."
+    },
+    {
+     "en": "put off",
+     "pos": "phr.",
+     "ko": "미루다",
+     "forms": "put off – put off – put off",
+     "ex": "Don't put off your homework until later.",
+     "exKo": "숙제를 나중으로 미루지 마."
+    },
+    {
+     "en": "take care of",
+     "pos": "phr.",
+     "ko": "돌보다, 책임지다",
+     "forms": "take care of – took care of – taken care of",
+     "ex": "I take care of my little sister after school.",
+     "exKo": "나는 방과 후에 여동생을 돌본다."
+    },
+    {
+     "en": "get along with",
+     "pos": "phr.",
+     "ko": "사이좋게 지내다",
+     "forms": "get along with – got along with – got along with",
+     "ex": "I get along with my new classmates.",
+     "exKo": "나는 새 반 친구들과 사이좋게 지낸다."
+    },
+    {
+     "en": "deal with",
+     "pos": "phr.",
+     "ko": "다루다, 대처하다",
+     "forms": "deal with – dealt with – dealt with",
+     "ex": "He learned how to deal with his anger.",
+     "exKo": "그는 화를 다스리는 방법을 배웠다."
+    },
+    {
+     "en": "make up for",
+     "pos": "phr.",
+     "ko": "만회하다",
+     "forms": "make up for – made up for – made up for",
+     "ex": "She practiced all week to make up for her mistake.",
+     "exKo": "그녀는 실수를 만회하려고 일주일 내내 연습했다."
+    },
+    {
+     "en": "despite",
+     "pos": "prep.",
+     "ko": "~에도 불구하고",
+     "forms": null,
+     "ex": "Despite the rain, we played soccer outside.",
+     "exKo": "비가 왔는데도 우리는 밖에서 축구를 했다."
+    },
+    {
+     "en": "therefore",
+     "pos": "adv.",
+     "ko": "그러므로, 따라서",
+     "forms": null,
+     "ex": "It was very cold; therefore, we stayed inside.",
+     "exKo": "날씨가 아주 추웠다. 따라서 우리는 실내에 머물렀다."
+    },
+    {
+     "en": "otherwise",
+     "pos": "adv.",
+     "ko": "그렇지 않으면, 다른 방법으로",
+     "forms": null,
+     "ex": "Hurry up, otherwise we will be late for school.",
+     "exKo": "서둘러, 그렇지 않으면 우리 학교에 늦을 거야."
+    },
+    {
+     "en": "instead",
+     "pos": "adv.",
+     "ko": "그 대신에",
+     "forms": null,
+     "ex": "There was no bread, so we ate rice instead.",
+     "exKo": "빵이 없어서 그 대신 밥을 먹었다."
+    },
+    {
+     "en": "although",
+     "pos": "conj.",
+     "ko": "비록 ~이지만",
+     "forms": null,
+     "ex": "Although he was tired, he finished the book.",
+     "exKo": "그는 피곤했지만 그 책을 끝까지 읽었다."
+    },
+    {
+     "en": "unless",
+     "pos": "conj.",
+     "ko": "~하지 않으면",
+     "forms": null,
+     "ex": "You can't go out unless you finish your homework.",
+     "exKo": "숙제를 끝내지 않으면 밖에 나갈 수 없다."
+    },
+    {
+     "en": "meanwhile",
+     "pos": "adv.",
+     "ko": "그동안에, 한편",
+     "forms": null,
+     "ex": "I cleaned my room; meanwhile, my sister set the table.",
+     "exKo": "나는 내 방을 청소했고, 그동안 여동생은 식탁을 차렸다."
+    },
+    {
+     "en": "actually",
+     "pos": "adv.",
+     "ko": "실제로, 사실은",
+     "forms": null,
+     "ex": "Actually, I have never seen snow.",
+     "exKo": "사실은 나는 눈을 한 번도 본 적이 없다."
+    },
+    {
+     "en": "eventually",
+     "pos": "adv.",
+     "ko": "결국, 마침내",
+     "forms": null,
+     "ex": "The slow turtle eventually won the race.",
+     "exKo": "느린 거북이가 결국 경주에서 이겼다."
+    },
+    {
+     "en": "besides",
+     "pos": "prep.",
+     "ko": "~외에도, 게다가",
+     "forms": null,
+     "ex": "Besides math, I like science.",
+     "exKo": "수학 외에도 나는 과학을 좋아한다."
+    }
+   ],
+   "level": "advanced",
+   "tab": "④ 구동사"
+  }
+ ]
 }
